@@ -1,0 +1,27 @@
+# NeuScript-Agent Dependencies (API backend)
+# python 3.11.13
+#
+# Core: LangGraph pipeline
+langgraph>=1.1.8
+langchain>=1.2.0
+langchain-core>=1.3.0
+langchain-community>=0.4.0
+
+# LLM backend — API mode (DeepSeek / OpenAI-compatible)
+langchain-openai>=0.3.0
+# Optional local writing backend (also requires a compatible PyTorch build)
+# transformers>=5.6.0
+# accelerate>=1.0.0
+# langchain-huggingface>=1.2.0
+
+# Local retrieval and embeddings
+chromadb>=1.5.0
+sentence-transformers>=5.4.0
+langchain-huggingface>=1.2.0
+numpy>=2.0.0
+
+# Sparse retrieval with BM25
+rank_bm25>=0.2.2
+
+# Data
+jq>=1.11.0

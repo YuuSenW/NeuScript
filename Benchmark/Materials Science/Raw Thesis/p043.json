@@ -1,0 +1,41 @@
+{
+  "title": "Enhancement of densification and mechanical property of (Hf0.2Zr0.2Ti0.2Nb0.2Ta0.2)N high-entropy bulk ceramic via silicon carbide addition",
+  "authors": [
+    "Wuyang Song",
+    "Youjun Lu",
+    "Lutong Yang",
+    "Maohui Li",
+    "Xiao Zhang",
+    "Bo Ma",
+    "Chuyun Wang",
+    "Yanmin Wang",
+    "Jinfeng Li",
+    "Xiang Liu"
+  ],
+  "journal": "Journal of Advanced Ceramics",
+  "year": 2025,
+  "volume": "14",
+  "issue": "1",
+  "article_id": "9221004",
+  "abstract": "In this work, high-entropy composite bulk ceramic of (Hf0.2Zr0.2Ti0.2Nb0.2Ta0.2)N/silicon carbide (HEN-SiC) was fabricated via spark plasma sintering (SPS) at 2100 °C with submicron-sized single-phase (Hf0.2Zr0.2Ti0.2Nb0.2Ta0.2)N (HEN) powder as a raw material and SiC particles as a sintering aid. The crystal structure, phase composition, and grain size/morphology of the composite were characterized by X-ray diffraction, scanning electron microscopy, transmission electron microscopy, and energy dispersive spectroscopy. The relative density and mechanical properties (i.e., bending strength, Vickers hardness, and fracture toughness) of the composite bulk ceramics were analyzed. The results show that the relative density of the composite bulk ceramics with increasing SiC particle content from 0 to 10.0 wt% increases from 93.08% ± 0.13% to 99.12% ± 0.12%. The high-entropy composite bulk ceramic with SiC particle content of 10.0 wt% exhibits the optimum mechanical properties (i.e., Vickers hardness of 23.34 ± 0.67 GPa, fracture toughness of 4.35 ± 0.13 MPa·m1/2, and bending strength of 409 ± 11 MPa) compared with the ceramic without SiC particles (i.e., Vickers hardness of 19.16 ± 0.56 GPa, fracture toughness of 3.78 ± 0.09 MPa·m1/2, and bending strength of 335 ± 11 MPa). These results indicate that SiC particles can be distributed and fill the HEN grain boundaries in the ceramic matrix, promoting composite densification via pinning grain boundaries and inhibiting grain growth. The enhanced fracture toughness can be due mainly to fine-grain toughening in addition to lamellar/chain structure toughening. The use of SiC as a sintering aid can promote the densification and fracture toughness of high-entropy nitride bulk ceramics, providing a promising approach for the preparation of high-density, high-performance high-entropy nitride bulk ceramics.",
+  "keywords": [
+    "high-entropy nitride ceramic",
+    "composite ceramic",
+    "fine-grain toughening",
+    "mechanical properties"
+  ],
+  "sections": {
+    "introduction": "High-entropy ceramics (HECs) are an emerging class of single-phase solid solution ceramic materials composed of multiple near-equimolar principal elements initially reported in 2015. High-entropy non-oxide ceramics have broad application prospects in extreme engineering environments because of their superior physical and chemical properties. This work investigates the effects of SiC particle content on the densification, microstructure, and mechanical properties of HEN-SiC bulk ceramics.",
+    "experimental": {
+      "materials": "Micron-sized powders of HfO2, ZrO2, TiO2, Nb2O5, Ta2O5, and Si3N4 were used as raw materials for synthesizing high-entropy nitride ceramics, and alpha-SiC powder was used as a sintering aid.",
+      "preparation": "(Hf0.2Zr0.2Ti0.2Nb0.2Ta0.2)N high-entropy ceramic powder was synthesized by a soft mechanochemistry-assisted nitride thermal reduction method. Bulk composite ceramics were prepared by mixing HEN powder with different mass contents of SiC (0 to 20.0 wt%) and sintering via spark plasma sintering (SPS) up to 2100 °C.",
+      "characterizations": "Phase composition, morphology, crystal structure, particle size, bulk density, relative density, microhardness, fracture toughness, and bending strength were analyzed using standard testing methods and equations."
+    },
+    "results_and_discussion": {
+      "high_entropy_composite_bulk_ceramic": "The crystallinity and average grain size of HEN bulk ceramics increase with sintering temperature. Adding SiC particles up to 10.0 wt% helps disperse them uniformly at grain boundaries, reducing porosity and inhibiting abnormal grain growth, whereas higher contents lead to agglomeration.",
+      "relative_density": "The relative density increases from 93.08% ± 0.13% to 99.12% ± 0.12% as the SiC particle content increases from 0 to 10.0 wt%, then decreases at higher contents due to agglomeration.",
+      "mechanical_properties": "Hardness, fracture toughness, and bending strength all improve significantly with an optimum 10.0 wt% SiC addition, reaching 23.34 GPa, 4.35 MPa·m1/2, and 409 MPa, respectively, largely attributed to fine-grain toughening, second-phase pull-out, and crack deflection mechanisms."
+    },
+    "conclusions": "High-entropy composite bulk ceramics of (Hf0.2Zr0.2Ti0.2Nb0.2Ta0.2)N/SiC were successfully prepared via SPS at 2100 °C. An optimum SiC content of 10.0 wt% yields maximum relative density and superior mechanical properties by effectively pinning grain boundaries, refining grain size, and preventing pore encapsulation during sintering."
+  }
+}

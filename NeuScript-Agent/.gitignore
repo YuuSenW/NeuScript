@@ -1,0 +1,17 @@
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Interpreter caches and generated data
+__pycache__/
+*.py[cod]
+PaperReference/
+Result/
+*.log
+
+# Local configuration backups
+/config_backup.py
+/config.py.bak

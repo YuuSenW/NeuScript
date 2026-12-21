@@ -1,0 +1,36 @@
+{
+  "title": "Synergistic toughening effect of SiC whiskers and particles in ZrO2-Al2O3-SiC ceramics",
+  "authors": [
+    "Tianbin Zhu",
+    "Weijie Guo",
+    "Jie Zhang",
+    "Shaobai Sang",
+    "Yawei Li",
+    "Zhipeng Xie",
+    "Xiong Liang",
+    "Heng Wang",
+    "Yao Han"
+  ],
+  "abstract": "Zirconia ceramics have a good application prospect in the high-tech fields, whereas their potential utilization is highly limited by their mechanical properties. To fabricate zirconia based ceramics with superior mechanical properties, SiC whiskers (SiCw) and SiC particles (SiCp) were selected as the toughening phases for the preparation of ZrO2-Al2O3-SiC ceramics, and an advanced sintering technique called as oscillatory pressure sintering (OPS) was applied in the present work. The mechanical properties of such ceramics with 5 vol% SiCw and 10 vol% SiCp were significantly improved. The Vickers hardness increased to 15.26 GPa while the bending strength reached 917 MPa, and the fracture toughness rose to 6.83 MPa·m1/2. The toughness of the ceramics was improved by synergistic toughening effects including whisker toughening, stress-induced phase transformation toughening and particle dispersion toughening. Furthermore, SiCp and ZrO2, Al2O3 and SiCp, ZrO2 and SiCw as well as Al2O3 and SiCw formed a well-matched coherent phase boundary. The semi-coherent relationship was also generated at the phase boundary of SiCp and SiCw.",
+  "sections": {
+    "introduction": "In 1977, tetragonal polycrystalline zirconia (TZP) ceramics with superior mechanical properties were proposed by Gupta. Since then, there has been a major breakthrough in the applications of zirconia ceramics, which have superior hardness, strength, wear resistance, high temperature properties and corrosion resistance. Currently, how to avoid weaknesses to achieve the strengthening and toughening of zirconia ceramics is a huge challenge for researchers. In this paper, SiC particles and SiC whiskers were added simultaneously to zirconia-based ceramics for the preparation of ZrO2-Al2O3-SiC ceramics using the oscillatory pressure sintering (OPS) technique.",
+    "experimental": {
+      "raw_materials": "The ZrO2-20 wt% Al2O3 powder (TZ-3YS20A, TOSOH, Japan) was used as the main material. SiC whiskers and particles were used as reinforcement phases with purities >99.9 wt%.",
+      "preparation_of_composite_powders": "SiC whiskers, SiC particles, dispersant ethanolamine (MEA, 0.5 wt%), and anhydrous ethanol were mixed, sonicated, ball milled at 300 rpm for 24 h, and then dried and sieved to obtain ZrO2-Al2O3-15 vol%SiC composite powders.",
+      "preparation_of_ceramics": "A self-developed oscillatory pressure sintering equipment was used. Cylindrical graphite molds were used to heat composite powders under pre-pressing, tempering, and vacuum sintering at 1600 °C with a constant load of 30 MPa and an oscillatory load of -5~5 MPa for 1 h.",
+      "testing_methods": "Relative density was measured by Archimedes' principle. Microstructure was observed via SEM and TEM. Phase compositions were obtained using XRD. Mechanical properties including bending strength (three-point bending test), Vickers hardness, and fracture toughness were evaluated."
+    },
+    "results": {
+      "phase_compositions": "No chemical reaction occurred between raw materials. As SiC whisker content increased, m-ZrO2 peak values and volume fraction gradually increased from 3.22 vol% to 50.91 vol%.",
+      "mechanical_properties": "Relative density varied with composition, showing the highest density in specimen W5P10. Flexural strength increased from 461 MPa to 1102 MPa, and Vickers hardness increased from 13.01 GPa to 15.30 GPa. Fracture toughness and crack length showed opposite growth trends."
+    },
+    "discussion": {
+      "phase_analysis": "The increase in SiC whiskers promoted the phase transition of t-ZrO2 to m-ZrO2 due to thermal expansion coefficient mismatches and stress distribution.",
+      "mechanical_properties_analysis": "Porosity influenced bending strength and hardness. Whisker pull-out, stress-induced phase transformation, and particle dispersion toughening jointly enhanced fracture toughness. HRTEM images confirmed well-matched coherent and semi-coherent phase boundaries."
+    },
+    "conclusions": [
+      "5 vol% SiC whiskers and 10 vol% SiC particles enhanced mechanical properties of ZrO2-Al2O3-SiC composites, achieving a Vickers hardness of 15.26 GPa, bending strength of 917 MPa, and fracture toughness of 6.83 MPa·m1/2 via synergistic toughening effects.",
+      "Coherent phase boundaries between SiCp and ZrO2, Al2O3 and SiCp, ZrO2 and SiCw, and Al2O3 and SiCw, alongside a semi-coherent relationship between SiCp and SiCw, enhanced resistance to intergranular fracture and improved fracture toughness."
+    ]
+  }
+}

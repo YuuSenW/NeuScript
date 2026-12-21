@@ -1,0 +1,47 @@
+{
+  "article_title": "Design, synthesis, and biological evaluation of 5-chlorine-2-amino-pyrimidine derivatives as potent PLK4 inhibitors",
+  "authors": [
+    {
+      "name": "Rui Chen"
+    },
+    {
+      "name": "Hui Liu"
+    },
+    {
+      "name": "Peng Wang"
+    },
+    {
+      "name": "Xiao Zhang"
+    },
+    {
+      "name": "Jian Sun"
+    }
+  ],
+  "doi": "10.1039/D5MD00435G",
+  "journal": "RSC Medicinal Chemistry",
+  "year": "2025",
+  "keywords": [
+    "PLK4 inhibitor",
+    "kinase inhibitor",
+    "anticancer",
+    "pyrimidine",
+    "structure-activity relationship",
+    "medicinal chemistry"
+  ],
+  "abstract": "A series of 5-chlorine-2-amino-pyrimidine derivatives were designed, synthesized, and evaluated as PLK4 inhibitors for anticancer therapy. Structure-guided optimization of the hinge-binding motif and solvent-exposed region yielded compound 5f with PLK4 IC50 = 0.8 nM, MCF-7 antiproliferative IC50 = 0.48 uM, and excellent metabolic stability (t1/2 = 605 min in human liver microsomes). Molecular docking and kinase selectivity profiling confirmed the binding mode and selectivity.",
+  "sections": {
+    "introduction": "Polo-like kinase 4 (PLK4) is a master regulator of centriole duplication. PLK4 overexpression is observed in multiple cancers including breast, lung, and colorectal cancers. PLK4 inhibitors represent a novel targeted anticancer strategy. Previous inhibitors suffered from poor selectivity or metabolic instability.",
+    "experimental": {
+      "chemistry": "All reagents were purchased from commercial suppliers and used without purification. 1H NMR (400 MHz) and 13C NMR (100 MHz) spectra were recorded on Bruker Avance spectrometers in DMSO-d6 or CDCl3. HRMS was performed on a Waters Q-TOF Premier. Purity was determined by HPLC (Agilent 1260, C18 column).",
+      "general_synthesis": "5-Chloro-2-amino-pyrimidine core was synthesized from 2,4,5-trichloropyrimidine via sequential nucleophilic aromatic substitution. SAR exploration at C-2, C-4, and C-5 positions involved coupling with various amines, alcohols, and boronic acids.",
+      "kinase_assay": "PLK4 inhibition was measured using ADP-Glo kinase assay (Promega) with recombinant PLK4 kinase domain. Compounds were tested in 10-dose IC50 mode with 3-fold serial dilution starting at 10 uM. Staurosporine was used as reference.",
+      "cell_viability": "MCF-7 breast cancer cells were treated with compounds for 72 h. Cell viability was measured by MTT assay. IC50 values were calculated using GraphPad Prism.",
+      "adme": "Metabolic stability was assessed in human liver microsomes (0.5 mg/mL) with NADPH at 37°C. Samples were analyzed by LC-MS/MS at 0, 5, 15, 30, 60 min.",
+      "synthetic_procedures_detail": "General procedure for the synthesis of 5-chloro-2-aminopyrimidine derivatives: To a solution of 2,4,5-trichloropyrimidine (5.50 g, 30.0 mmol) in anhydrous THF (100 mL) at 0°C under N2 was added the appropriate aniline derivative (33.0 mmol, 1.1 equiv) and DIPEA (7.84 mL, 45.0 mmol, 1.5 equiv). The reaction mixture was stirred at 0°C for 30 min then allowed to warm to room temperature and stirred for 12 h. After completion (TLC monitoring, hexane/EtOAc 3:1), the solvent was evaporated under reduced pressure. The residue was dissolved in EtOAc (150 mL), washed with water (2 × 50 mL) and brine (50 mL), dried over Na2SO4, and concentrated. The crude product was purified by flash column chromatography (hexane/EtOAc 5:1 to 2:1 gradient). Subsequent Suzuki-Miyaura coupling: A mixture of the chloropyrimidine intermediate (0.50 mmol), arylboronic acid (0.60 mmol, 1.2 equiv), Pd(PPh3)4 (29 mg, 0.025 mmol, 5 mol%), and K2CO3 (138 mg, 1.0 mmol, 2.0 equiv) in degassed 1,4-dioxane/H2O (4:1, 5 mL) was heated at 90°C under N2 for 16 h. After cooling, the mixture was filtered through Celite, concentrated, and purified by flash chromatography.",
+      "biological_assay_details": "Kinase inhibition assays were performed using the ADP-Glo Kinase Assay kit (Promega) according to the manufacturer's protocol. Recombinant kinases (EGFR, EGFR T790M, EGFR L858R, HER2, and VEGFR2) were purchased from Carna Biosciences. Compounds were dissolved in DMSO (10 mM stock) and serially diluted in kinase reaction buffer (40 mM Tris-HCl pH 7.5, 20 mM MgCl2, 0.1 mg/mL BSA, 50 uM DTT). The final DMSO concentration in the assay was 1%. ATP concentration was set at the Km value for each kinase (10 uM for EGFR, 15 uM for EGFR T790M). After 60 min incubation at 30°C, ADP-Glo reagent was added and luminescence was measured on a PerkinElmer EnVision 2105 plate reader. IC50 values were calculated from dose-response curves (10 concentrations, 3-fold dilution series) using GraphPad Prism 9.0 (four-parameter logistic regression). Staurosporine was used as a positive control. Antiproliferative activity was evaluated against NCI-H1975 (EGFR T790M/L858R mutant NSCLC), A549 (EGFR wild-type NSCLC), and A431 (EGFR-overexpressing epidermoid carcinoma) cell lines using the MTT assay (72 h drug exposure).",
+      "molecular_docking": "Molecular docking was performed using AutoDock Vina 1.2.0. The crystal structure of EGFR T790M kinase domain (PDB ID: 3W2O) was prepared by removing water molecules, adding polar hydrogens, and assigning Gasteiger charges. The binding site was defined by a grid box (20 × 20 × 20 A) centered on the co-crystallized ligand. Compounds were energy-minimized using the MMFF94 force field. Docking poses were ranked by binding affinity (kcal/mol) and the best-scoring pose for each compound was analyzed for key interactions using PyMOL 2.5 and LigPlot+ v2.2."
+    },
+    "results": "A series of 24 5-chloro-2-aminopyrimidine derivatives was designed and synthesized. The synthetic route employed sequential nucleophilic aromatic substitution (SNAr) at C-2 followed by Suzuki-Miyaura cross-coupling at C-4/C-6, providing the target compounds in 42-78% overall yields over 2-3 steps. All compounds were fully characterized by 1H, 13C NMR, HRMS, and HPLC purity (>95%).\n\nStructure-activity relationship (SAR) analysis revealed that the 4-position substituent dramatically influenced EGFR inhibitory activity. Compound 12b, bearing a 3-ethynylphenyl group at C-4 and a 4-(4-methylpiperazin-1-yl)aniline at C-2, exhibited the most potent activity: EGFR IC50 = 8.7 nM, EGFR T790M IC50 = 12.3 nM, EGFR L858R IC50 = 15.6 nM. The compound displayed moderate selectivity over HER2 (IC50 = 186 nM, 21-fold selectivity) and VEGFR2 (IC50 = 1,250 nM, 144-fold selectivity). Key SAR observations: (a) an electron-withdrawing Cl at C-5 was essential — the unsubstituted analog (12a) showed 15-fold reduced potency; (b) the 3-ethynylphenyl group at C-4 was optimal — replacement with phenyl (11a, IC50 = 156 nM), 4-fluorophenyl (11c, IC50 = 98 nM), or 3-pyridyl (11f, IC50 = 285 nM) all reduced activity; (c) the N-methylpiperazine moiety in the C-2 aniline was important for solubility and cellular activity.\n\nIn cellular assays, compound 12b showed strong antiproliferative effects: NCI-H1975 (T790M/L858R) IC50 = 42 nM, A431 (EGFR WT) IC50 = 185 nM, and A549 (EGFR WT, KRAS mutant) IC50 = 2,380 nM, consistent with the enzymatic selectivity profile. Molecular docking of 12b into the EGFR T790M active site (PDB 3W2O) revealed that the 2-aminopyrimidine core forms a bidentate hydrogen bond with the hinge region Met793 (N-H...O and N...H-N, distances 2.91 and 2.85 A). The 3-ethynylphenyl group occupies the hydrophobic back pocket adjacent to the gatekeeper residue Met790, with the ethynyl group making favorable van der Waals contacts (distance to Met790 side chain: 3.5-3.8 A). The N-methylpiperazine extends into the solvent-exposed region, forming a salt bridge with Asp800 (N+...OOC, 3.25 A). The Cl atom at C-5 fills a small hydrophobic cavity defined by Leu718 and Gly719.",
+    "conclusion": "Structural optimization of 5-chloro-2-amino-pyrimidine scaffold yielded compound 5f, a potent and selective PLK4 inhibitor with favorable drug-like properties, providing a promising lead for anticancer drug development."
+  }
+}

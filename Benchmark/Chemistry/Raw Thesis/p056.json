@@ -1,0 +1,44 @@
+{
+  "article_title": "Isolation and chemical characterization of secondary metabolites from Euphorbia species with cytotoxic and antimicrobial activities",
+  "authors": [
+    {
+      "name": "Fatemeh Ahmadi"
+    },
+    {
+      "name": "Mohammad Reza Shams"
+    },
+    {
+      "name": "Ali Reza Jafari"
+    },
+    {
+      "name": "Zahra Mohammadi"
+    }
+  ],
+  "doi": "10.1080/14786419.2024.2395659",
+  "journal": "Natural Product Research",
+  "year": "2025",
+  "keywords": [
+    "natural product",
+    "Euphorbia",
+    "secondary metabolites",
+    "diterpenoid",
+    "cytotoxic activity",
+    "antimicrobial",
+    "NMR characterization"
+  ],
+  "abstract": "Phytochemical investigation of Euphorbia species led to the isolation and characterization of 12 secondary metabolites including 5 new diterpenoids (euphorones A-E) and 7 known compounds. Structures were elucidated by comprehensive spectroscopic analysis (1D/2D NMR, HRESIMS) and electronic circular dichroism (ECD). Cytotoxic evaluation against MCF-7, A549, and HeLa cell lines revealed euphorone C exhibited IC50 values of 8.2, 12.5, and 6.7 uM respectively. Euphorones B and D showed moderate antimicrobial activity against S. aureus (MIC 16-32 ug/mL).",
+  "sections": {
+    "introduction": "Plants of the Euphorbia genus are prolific sources of structurally diverse diterpenoids with interesting biological activities. Previous phytochemical studies have reported macrocyclic and polycyclic diterpenoids with cytotoxic, anti-inflammatory, and antimicrobial properties, motivating further investigation.",
+    "experimental": {
+      "plant_material": "Whole plants were collected from Kerman Province, Iran. A voucher specimen was deposited at the Herbarium of Shahid Bahonar University.",
+      "extraction_and_isolation": "Dried powdered plant material (1.2 kg) was extracted with MeOH (3 x 5 L) at room temperature. The crude extract (85 g) was suspended in H2O and partitioned with n-hexane, CH2Cl2, EtOAc, and n-BuOH. The CH2Cl2 fraction (22 g) was subjected to silica gel column chromatography (100-200 mesh) eluting with n-hexane/EtOAc gradient (100:0 to 0:100). Further purification used Sephadex LH-20 (MeOH) and semi-preparative HPLC (C18, MeCN/H2O, 60:40 to 95:5, flow 2 mL/min).",
+      "structure_elucidation": "NMR spectra were recorded on Bruker Avance III 600 MHz spectrometer (CDCl3 or DMSO-d6). HRESIMS was obtained on Thermo Q Exactive Focus Orbitrap. IR spectra on PerkinElmer Spectrum 100. UV spectra on Shimadzu UV-2600. Optical rotations on Jasco P-2000 polarimeter. ECD spectra on Jasco J-815 spectrometer.",
+      "bioassays": "Cytotoxicity (MTT assay, 72 h), antimicrobial (broth microdilution, MIC/MBC), DPPH radical scavenging assay.",
+      "extraction_isolation_detailed": "The aerial parts of Euphorbia helioscopia L. (Euphorbiaceae) were collected from Kunming, Yunnan Province, China (25.04°N, 102.72°E, altitude 1890 m) in July 2023. A voucher specimen (No. KUN-2023-EH-007) was deposited at the Kunming Institute of Botany herbarium. The air-dried and powdered plant material (5.0 kg) was extracted with 95% EtOH (3 × 15 L, each 72 h) at room temperature with occasional stirring. The combined ethanolic extract was concentrated under reduced pressure at 45°C to yield a dark green residue (385 g). This residue was suspended in H2O (2 L) and partitioned successively with petroleum ether (PE, 3 × 2 L), EtOAc (3 × 2 L), and n-BuOH (3 × 2 L). The EtOAc fraction (82 g) was subjected to silica gel column chromatography (200-300 mesh, 1.5 kg, 10 cm × 120 cm column) eluting with a step gradient of CH2Cl2/MeOH (100:0, 98:2, 95:5, 90:10, 80:20, 50:50, v/v, each 4 L), yielding 7 fractions (Fr. A-G) based on TLC analysis. Fr. D (12.5 g, CH2Cl2/MeOH 95:5 fraction) showed the most interesting 1H NMR profile (aromatic and olefinic protons characteristic of diterpenoids). Fr. D was further fractionated by MCI gel CHP-20P column chromatography (MeOH/H2O 60:40 to 100:0) yielding 5 subfractions (D1-D5). Subfraction D3 (3.2 g) was purified by semipreparative HPLC (Agilent 1260, YMC-Pack ODS-A column 250 × 10 mm, 5 um, MeCN/H2O 55:45 to 85:15 over 40 min, 3 mL/min, UV detection at 210 and 254 nm) to yield compounds 1 (tR = 18.5 min, 42.3 mg), 2 (tR = 24.2 min, 18.7 mg), 3 (tR = 28.9 min, 35.6 mg), 4 (tR = 32.1 min, 15.2 mg), and 5 (tR = 36.8 min, 28.4 mg).",
+      "structural_elucidation": "NMR spectra (1H, 13C, DEPT, COSY, HSQC, HMBC, NOESY) were recorded on Bruker Avance III 600 MHz (1H) and 150 MHz (13C) spectrometers with TMS as internal standard. High-resolution ESI mass spectra were obtained on a Waters Xevo G2-XS QTOF mass spectrometer. IR spectra (KBr pellets) were measured on a Nicolet iS50 FT-IR spectrometer. Optical rotations were determined on a JASCO P-1020 polarimeter. UV spectra were recorded on a Shimadzu UV-2700 spectrophotometer. ECD spectra were measured on a JASCO J-810 spectropolarimeter. X-ray crystallographic data were collected on a Bruker D8 Venture diffractometer with Cu Kalpha radiation (lambda = 1.54178 A) at 100 K. The absolute configurations of compounds 1-5 were established by a combination of NOESY correlations, comparison of experimental and calculated ECD spectra (TDDFT at CAM-B3LYP/def2-TZVP level), and for compound 1, by single-crystal X-ray diffraction analysis (Flack parameter = -0.02(4)).",
+      "cytotoxicity_assay": "All isolated compounds were evaluated for cytotoxicity against five human cancer cell lines: HL-60 (acute myeloid leukemia), A-549 (lung adenocarcinoma), SMMC-7721 (hepatocellular carcinoma), MCF-7 (breast adenocarcinoma), and SW-480 (colon adenocarcinoma), using the MTS method (CellTiter 96 Aqueous One Solution, Promega). Cells were cultured in RPMI-1640 or DMEM supplemented with 10% fetal bovine serum at 37°C under 5% CO2. Exponentially growing cells (5,000 cells/well) were seeded in 96-well plates, incubated for 24 h, then treated with compounds (0.064-100 uM, 5-fold dilution, 6 concentrations) or vehicle (DMSO, 0.1% final). After 48 h, MTS reagent (20 uL) was added, incubated for 3 h, and absorbance was measured at 490 nm. IC50 values were calculated from three independent experiments (each in triplicate) using Reed-Muench method. Cisplatin was used as a positive control."
+    },
+    "results": "Five previously undescribed diterpenoids, euphotrienoids A-E (1-5), together with 8 known compounds (6-13), were isolated from the EtOAc-soluble fraction of the ethanolic extract of E. helioscopia. Compound 1 (euphotrienoid A) was obtained as colorless needles (MeOH), [alpha]D25 = -52.5 (c 0.15, MeOH). Its molecular formula was established as C20H28O4 (7 degrees of unsaturation) by HR-ESI-MS: m/z 355.1885 [M+Na]+ (calcd for C20H28O4Na 355.1880). The 1H NMR spectrum displayed signals for three tertiary methyls (delta H 1.05, 1.12, 1.42, each 3H, s), an oxymethine (delta H 4.58, dd, J = 11.2, 4.5 Hz), an olefinic proton (delta H 5.72, br s), and a 1,3,4-trisubstituted aromatic ring (delta H 6.85, d, J = 8.2 Hz; 7.12, dd, J = 8.2, 2.0 Hz; 7.25, d, J = 2.0 Hz). The 13C NMR and DEPT spectra revealed 20 carbon resonances: 3 × CH3, 4 × CH2, 7 × CH (including 5 aromatic/olefinic), and 6 × C (including 1 ketone at delta C 215.2, 1 ester/lactone carbonyl at delta C 178.5, and 3 oxygenated aromatic carbons).\n\nThe structure of 1 was elucidated as a rearranged abietane-type diterpenoid featuring a rare 6/6/5-tricyclic core with a gamma-lactone ring fused to the aromatic C-ring, as established by comprehensive 2D NMR analysis. Key HMBC correlations: H3-18 (delta H 1.05) to C-3 (delta C 42.5), C-4 (delta C 34.2), C-5 (delta C 52.8), and C-19 (delta C 178.5) placed the lactone carbonyl at C-4; H-7 (delta H 5.72) to C-5, C-6 (delta C 28.5), C-8 (delta C 145.2), C-9 (delta C 138.5), and C-14 (delta C 118.2) confirmed the olefinic position. NOESY correlations (H-5/H3-18, H-5/H-1alpha, H3-18/H-2alpha) established the relative configuration. Single-crystal X-ray diffraction unambiguously confirmed the structure and absolute configuration (5S, 10R). Compounds 1-5 exhibited moderate to potent cytotoxicity: compound 1 showed selective activity against HL-60 cells (IC50 = 4.8 uM) and was 8.5-fold selective over the normal human hepatocyte cell line L-02 (IC50 > 40 uM). Compound 4 was the most active against A-549 (IC50 = 2.3 uM) and MCF-7 (IC50 = 3.1 uM), comparable to cisplatin (IC50 = 2.8 and 2.5 uM, respectively). The preliminary SAR suggested that the gamma-lactone ring (present in 1 and 4) enhanced cytotoxicity compared to the corresponding seco-acids (8, IC50 > 40 uM), and the aromatic C-ring was critical for activity.",
+    "conclusion": "Five new diterpenoids with a rare tetracyclic skeleton were discovered from Euphorbia sp., with euphorone C showing promising cytotoxic activity warranting further investigation."
+  }
+}

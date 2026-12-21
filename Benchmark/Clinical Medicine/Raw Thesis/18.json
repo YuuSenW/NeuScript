@@ -1,0 +1,124 @@
+{
+  "title": "Immune-related cardiovascular toxicities of PD-1/PD-L1 inhibitors in solid tumors: an updated systematic review and meta-analysis",
+  "journal_meta": {
+    "journal": "Frontiers in Immunology",
+    "article_type": "Systematic Review",
+    "publish_date": "22 January 2024",
+    "doi": "10.3389/fimmu.2024.1255825",
+    "authors": "Chi Zhang , Fengtao Wei, Wenhan Ma and Jingbo Zhang*",
+    "affiliation": "Department of Cardiology, The Second Hospital of Shandong University, Jinan, Shandong, China",
+    "corresponding_author": {
+      "name": "Jingbo Zhang",
+      "email": "zjb4226189@163.com"
+    },
+    "review_editor": "Yannick Degboe (Centre Hospitalier Universitaire de Toulouse, France)",
+    "reviewers": [
+      "Brigida Anna Maiorano (IRCCS Casa Sollievo della Sofferenza Hospital, Italy)",
+      "Stuart D Rosen (Imperial College, United Kingdom)"
+    ],
+    "timeline": {
+      "received": "09 July 2023",
+      "accepted": "03 January 2024",
+      "published_online": "22 January 2024"
+    },
+    "citation": "Zhang C, Wei F, Ma W and Zhang J (2024) Immune-related cardiovascular toxicities of PD-1/PD-L1 inhibitors in solid tumors: an updated systematic review and meta-analysis. Front. Immunol. 15:1255825. doi: 10.3389/fimmu.2024.1255825",
+    "copyright": "© 2024 Zhang, Wei, Ma and Zhang. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms."
+  },
+  "abstract": {
+    "purpose": "The objective of this study was to investigate the risk of cardiovascular toxicities related to PD-1/PD-L1 inhibitors in solid tumors.",
+    "methods": "A literature search was performed following the participants, interventions, comparisons, outcomes, and study design (PICOS) principles, and the study adhered to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. Data analysis was conducted using Review Manager version 5.4.",
+    "results": "This meta-analysis included 69 randomized controlled trials (RCTs) divided into five groups based on the treatment regimens: PD-1/PD-L1 + chemotherapy versus chemotherapy, PD-1/PD-L1 versus chemotherapy, PD-1/PD-L1 versus placebo, PD-1/PD-L1 + CTLA-4 versus PD-1/PD-L1 and PD-1/PDL1 + CTLA-4 versus chemotherapy. Compared to chemotherapy treatment alone, PD-1/PD-L1 +chemotherapy significantly increased the risk of hypertension [all-grade (OR=1.27, 95% CI [1.05, 1.53], p=0.01): grade 3-5 (OR=1.36,95% CI[1.04,1.79], p=0.03)], hypotension [all-grade (OR=2.035,95% CI [1.19, 3.45], p=0.009): grade 3-5(OR=3.60, 95% CI [1.22, 10.60], p=0.02)], arrhythmia [all-grade (OR=1.53,95% CI [1.02, 2.30], p=0.04): grade 3-5 (OR = 2.91, 95% CI[1.33, 6.39], p=0.008)] and myocarditis [all-grade (OR=2.42,95% CI [1.06,5.54], p=0.04)]. The risk of all-grade hypotension(OR=2.87,95% CI [1.26,6.55], p=0.01) and all-grade arrhythmia (OR=2.03,95% CI[1.13, 3.64], p=0.02) significantly increased when treated with PD-1/PD-L1 inhibitors compared to the placebo. The risks of cardiovascular toxicities are significantly higher with PD-1+CTLA-4 compared to PD-1 alone (OR=2.02,95% CI [1.12, 3.66], p=0.02).",
+    "conclusion": "PD-1/PD-L1 inhibitor leads to an increased risk of cardiovascular toxicities, especially hypertension, hypotension, arrhythmia, and myocarditis."
+  },
+  "keywords": [
+    "PD-1/PD-L1 inhibitors",
+    "solid tumors",
+    "cardiotoxicity",
+    "vascular toxicity",
+    "meta-analysis"
+  ],
+  "abbreviations": [
+    "PRISMA: Preferred Reporting Items for Systematic Reviews and Meta-Analyses",
+    "RCT: Randomized Controlled Trial",
+    "ICI: Immune Checkpoint Inhibitor",
+    "PD-1: Programmed cell death 1",
+    "PD-L1: Programmed cell death 1 ligand 1",
+    "CTLA-4: anti-cytotoxic T-lymphocyte antigen-4",
+    "HR: Hazard Ratios",
+    "OR: Odds Ratio",
+    "CI: Confidence Interval",
+    "RE: Random Effect",
+    "FE: Fixed Effect",
+    "NSCLC: Non-Small-Cell Lung Cancer",
+    "SCLC: Small-Cell Lung Cancer",
+    "BRCA: Breast Cancer",
+    "UC: Urothelial Carcinoma",
+    "HNSCC: Head and Neck Squamous Cell Carcinoma",
+    "CCA: Cervical Cancer",
+    "TNBC: Triple-Negative Breast Cancer",
+    "GC: Gastric Cancer",
+    "GC/GJC: Gastric or gastro-oesophageal junction cancer",
+    "ESCC: Oesophagea/Esophagea Squamous Cell Carcinoma",
+    "NPC: Nasopharyngeal Cancer",
+    "CRC: Colorectal Cancer",
+    "EOC: Epithelial Ovarian Cancer",
+    "OC: Ovarian Cancer",
+    "GEC: Gastroesophageal adenocarcinoma",
+    "RCC: Renal Cell Carcinoma",
+    "PCA: Prostate Cancer",
+    "HCC: Hepatocellular Carcinoma",
+    "EC: Esophageal Cancer",
+    "MPM: Malignant Pleural Mesothelioma",
+    "N/A: not available"
+  ],
+  "introduction": "In recent years, the programmed cell death 1/programmed cell death 1 ligand 1 (PD-1/PD-L1) inhibitor has been used as immunotherapy and has led to substantial advancements in the prognosis of diverse cancer types (1). It can enhance the immune response by blocking the inhibitory signal of the T cell response and exert anti-tumor effects (2). However, the enhanced destructive effect of T cells can also damage normal cells and tissues. Clinicians are becoming aware of its adverse effects on almost all organ types (3). Adverse effects often include immune-related pneumonitis, liver damage, endocrine organ abnormalities, and adverse skin reactions (4). Although cardiovascular toxicities, such as myocarditis, arrhythmia, blood pressure abnormalities, and heart failure, are uncommon, their prognoses are poor (5, 6). Therefore, additional attention should be paid to cardiovascular toxicity.\nPD-1/PD-L1 inhibitors are currently recommended in various therapeutic combinations. Previous reviews and meta-analyses have summarized cardiovascular toxicities associated with different treatment regimens (7, 8). The completion of more clinical trials may have affected the original analysis results. The original topic that could not be analyzed because of insufficient data may have to be reoperated and completed. Therefore, given that cardiovascular toxicities are now considered major determinants of prognosis (9), it is necessary to conduct a new meta-analysis for this study. This will further guide the antitumor treatment of patients with solid tumors.",
+  "materials_and_methods": {
+    "search_and_selection_criteria": "This study was consistent with PRISMA guidelines. Literature search followed PICOS rules, collecting RCTs published July 2013–May 2023 focusing on solid tumor patients treated with PD-1/PD-L1 inhibitors and reporting cardiovascular adverse events. Searches used MeSH terms including nivolumab, pembrolizumab, atezolizumab, tislelizumab, penpulimab, avelumab, durvalumab, camrelizumab and corresponding trade names; references of related reviews were manually retrieved to avoid omission. Five researchers completed literature screening and data extraction, disputes resolved by corresponding author.\nInclusion criteria: 1) RCT published between July 2013 and May 2023; 2) patients diagnosed with solid tumors receiving ≥1 PD-1/PD-L1 inhibitor; 3) records all-grade or grade 3–5 cardiovascular adverse events; 4) English publication.\nExclusion criteria: 1) No PD-1/PD-L1 intervention; 2) non-RCT; 3) RCT without cardiovascular toxicity data; 4) single-arm trials lacking control group.",
+    "data_extraction": "Five researchers independently extracted baseline data: publication year, first author, trial name, NCT number, treatment line, tumor type, drug name, intervention arms, total sample size of each arm.",
+    "bias_and_publication_bias_assessment": "Cochrane Collaboration risk of bias tool for RCT evaluation, seven bias domains assessed (random sequence generation, allocation concealment, participant/personnel blinding, outcome assessor blinding, incomplete outcome data, selective reporting); each domain rated high/low/unclear by all researchers, conflicts resolved by corresponding author. Funnel plots were used to evaluate publication bias.",
+    "heterogeneity_and_statistical_methods": "RevMan 5.4 software with Mantel–Haenszel method for pooled analysis. I² for heterogeneity grading: <25% low, 25%–50% moderate, >50% high. I²>50% defined significant heterogeneity with subgroup analysis to explore sources. Random-effect (RE) model was adopted for all analyses due to inherent trial heterogeneity. Primary outcome indicator was odds ratio (OR) with 95% CI. Two-tailed test, P<0.05 as statistically significant.",
+    "statistical_software": "Review Manager version 5.4"
+  },
+  "results": {
+    "literature_screening_flow": "638 records retrieved from PubMed, plus 59 records from other meta-analysis references. After duplicate removal, 638 unique articles remained. Abstract screening excluded 385 non-RCT/hematologic tumor/CTLA4-only studies (remaining 253 full-text articles). Full-text assessment excluded 39 single-arm/no toxicity data articles (remaining 214). Further exclusion of 52 duplicate/incomplete trial reports left 162 articles for qualitative synthesis, and finally 69 RCTs were included in quantitative meta-analysis.",
+    "trial_grouping_by_regimen": "All 69 RCTs divided into five treatment comparison groups:\nGroup1: PD-1/PD-L1 + chemotherapy vs chemotherapy (n=34, 17 PD-1 trials, 17 PD-L1 trials)\nGroup2: PD-1/PD-L1 vs chemotherapy (n=16, 10 PD-1, 6 PD-L1)\nGroup3: PD-1/PD-L1 vs placebo (n=15,9 PD-1,6 PD-L1)\nGroup4: PD-1/PD-L1 + CTLA-4 vs PD-1/PD-L1 (n=5,4 PD-1,1 PD-L1)\nGroup5: PD-1/PD-L1 + CTLA-4 vs chemotherapy (n=3,2 PD-1,1 PD-L1)",
+    "enumerated_cardiovascular_toxicity_outcomes": "10 cardiovascular adverse events counted across included trials:\n1. Hypertension (36 trials)\n2. Hypotension (14 trials)\n3. Arrhythmia (32 trials)\n4. Myocarditis (31 trials)\n5. Heart failure (17 trials)\n6. Myocardial infarction (22 trials)\n7. Pericardial diseases (4 trials)\n8. Thrombosis (18 trials)\n9. Embolism (21 trials)\n10. Vasculitis (13 trials)",
+    "primary_outcome_analysis": {
+      "hypertension": "PD-1/PD-L1+chemotherapy vs chemotherapy: all-grade OR=1.27 (95%CI 1.05–1.53, P=0.01, I²=0); grade3-5 OR=1.36 (95CI 1.04–1.79, P=0.03, I²=0). Subgroup analysis showed PD-1, first-line, urothelial carcinoma subgroups had higher grade3-5 hypertension risk. No significant hypertension risk difference in PD-1/PD-L1 monotherapy vs chemotherapy or placebo.",
+      "hypotension": "PD-1/PD-L1+chemotherapy vs chemotherapy: all-grade OR=2.03 (95CI 1.19–3.45, P=0.009, I²=13%); grade3-5 OR=3.60 (95CI1.22–10.60, P=0.02, I²=0). PD-1 and first-line subgroups showed higher risk; breast cancer subgroup had borderline significance. PD-1/PD-L1 vs placebo all-grade hypotension OR=2.87 (95CI1.26–6.55, P=0.01, I²=0), PD-L1 subgroup significantly elevated risk; no significant grade3-5 hypotension difference vs chemotherapy.",
+      "arrhythmia": "PD-1/PD-L1+chemotherapy vs chemotherapy: all-grade OR=1.53 (95CI1.02–2.30, P=0.04, I²=21%); grade3-5 OR=2.91 (95CI1.33–6.39, P=0.008, I²=0). NSCLC, first-line, PD-L1 combination subgroups showed higher all-grade arrhythmia risk; PD-1 combination linked to severe arrhythmia. PD-1/PD-L1 vs placebo all-grade arrhythmia OR=2.03 (95CI1.13–3.64, P=0.02, I²=0), PD-L1 and second-line subgroups elevated risk; no significant arrhythmia risk for monotherapy vs chemotherapy.",
+      "myocarditis": "PD-1/PD-L1+chemotherapy vs chemotherapy all-grade myocarditis OR=2.42 (95CI1.06–5.54, P=0.04, I²=0). No significant myocarditis risk difference for PD-1/PD-L1 monotherapy vs chemotherapy or placebo.",
+      "CTLA4 combination toxicity": "PD-1+CTLA4 dual blockade vs PD-1 monotherapy significantly increased overall cardiovascular toxicity OR=2.02 (95CI1.12–3.66, P=0.02, I²=0). PD-L1+CTLA4 vs chemotherapy showed lower cardiovascular risk (OR=0.10,95CI0.01–0.79,P=0.03).",
+      "other_cardiovascular_events": "No statistically significant differences observed for myocardial infarction, heart failure, pericardial disease, embolism, thrombosis, vasculitis across all comparison groups in all-grade analyses (detailed OR data shown in Table2, Table3)."
+    }
+  },
+  "discussion": "This updated meta-analysis incorporated the latest RCT data with refined subgroup stratification, confirming PD-1/PD-L1 combined chemotherapy significantly raises hypertension, hypotension, arrhythmia and myocarditis risk, while single-agent ICI also increases hypotension and arrhythmia risk versus placebo, providing clinical evidence for routine cardiovascular monitoring during immunotherapy.\nMechanism explanation: Cardiac endothelial and cardiomyocytes highly express PD-L1; PD-1/PD-L1 inhibitors remove immune checkpoint restraint, enabling unrestrained T-cell attack on normal cardiac and vascular tissue, disrupting cardiac energy metabolism and vascular homeostasis, inducing endothelial injury and blood pressure disturbance. Dual PD-1/CTLA4 blockade further amplifies T-cell proliferation and tissue infiltration, markedly increasing cardiovascular adverse event risk.\nNovel findings: Combined ICI chemotherapy elevated grade3-5 hypertension risk specifically in urothelial carcinoma and PD-1 subgroups, a result unreported in prior meta-analyses. Hypotension as an ICI-related adverse event was systematically quantified for the first time in this meta-analysis, potentially reflecting reduced cardiac ejection fraction or drug hypersensitivity-mediated vasodilation.\nClinical recommendations: When hypertension occurs in ICI-treated patients, clinicians should first exclude non-drug confounding factors (age, underlying cardiovascular disease, drug interaction, lifestyle). Holter monitoring can assist early detection of arrhythmia. Immune myocarditis carries high mortality risk when fulminant; early cardiac troponin, BNP, inflammatory marker screening is required for symptomatic patients. Patients with pre-existing cardiovascular disease, autoimmune disorders or organ transplants should avoid or cautiously use ICIs with close cardiac surveillance.\nLimitations: Only 11% of retrieved trials documented complete cardiovascular adverse event data, leading to possible underreporting of rare low-incidence toxicities. All included studies were RCTs, lacking real-world observational cohort data for external validation; insufficient sample size for further stratified analysis by baseline cardiac risk factors.",
+  "conclusion": "The combination of PD-1/PD-L1 with chemotherapy increases the risk of hypertension, hypotension, arrhythmia, and myocarditis. The incidence of hypotension or arrhythmia associated with PD-1/PD-L1 inhibitors was substantially higher than that associated with placebo. When hypertension is observed in patients receiving PD-1/PD-L1 inhibitors, factors other than ICIs should be considered as potential contributors in the first instance.",
+  "supplementary_materials": "Supplementary Figure 1: Bias risk assessment of included trials\nSupplementary Figure 2–6: Funnel plots for each cardiovascular endpoint across all comparison arms\nOnline supplementary access link: https://www.frontiersin.org/articles/10.3389/fimmu.2024.1255825/full#supplementary-material",
+  "author_contributions": {
+    "CZ": "Conceptualization, Data curation, Investigation, Methodology, Software, Writing – original draft",
+    "FW": "Writing – original draft",
+    "WM": "Writing – original draft",
+    "JZ": "Investigation, Supervision, Writing – review & editing"
+  },
+  "funding": "This work was supported by the Natural Science Foundation of Shandong Province (ZR2021MH245).",
+  "conflict_of_interest": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+  "data_availability_statement": "The original contributions presented in the study are included in the article/Supplementary Material. Further inquiries can be directed to the corresponding author.",
+  "publisher_note": "All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.",
+  "references": [
+    "1. Kraehenbuehl L, Weng C-H, Eghbali S, Wolchok JD, Merghoub T. Enhancing immunotherapy in cancer by targeting emerging immunomodulatory pathways. Nat Rev Clin Oncol (2022) 19(1):37–50. doi: 10.1038/s41571-021-00552-7",
+    "2. Boussiotis VA. Molecular and biochemical aspects of the PD-1 checkpoint pathway. N Engl J Med (2016) 375(18):1767–78. doi: 10.1056/NEJMra1514296",
+    "3. Joseph A, Simonaggio A, Stoclin A, Vieillard-Baron A, Geri G, Oudard S, et al. Immune-related adverse events: a retrospective look into the future of oncology in the intensive care unit. Ann Intensive Care (2020) 10(1):143. doi: 10.1186/s13613-02000761-w",
+    "4. Brahmer JR, Abu-Sbeih H, Ascierto PA, Brufsky J, Cappelli LC, Cortazar FB, et al. Society for Immunotherapy of Cancer (SITC) clinical practice guideline on immune checkpoint inhibitor-related adverse events. J For Immunotherapy Cancer (2021) 9(6). doi: 10.1136/jitc-2021-002435",
+    "5. Thuny F, Naidoo J, Neilan TG. Cardiovascular complications of immune checkpoint inhibitors for cancer. Eur Heart J (2022) 43(42):4458–68. doi: 10.1093/ eurheartj/ehac456",
+    "6. Salem J-E, Manouchehri A, Moey M, Lebrun-Vignes B, Bastarache L, Pariente A, et al. Cardiovascular toxicities associated with immune checkpoint inhibitors: an observational, retrospective, pharmacovigilance study. Lancet Oncol (2018) 19 (12):1579–89. doi: 10.1016/S1470-2045(18)30608-9",
+    "7. Liu S, Gao W, Ning Y, Zou X, Zhang W, Zeng L. Cardiovascular toxicity with PD-1/PD-L1 inhibitors in cancer patients: A systematic review and meta-analysis. Front Immunol (2022) 13:908173. doi: 10.3389/fimmu.2022.908173",
+    "8. Kennedy LB, Salama AKS. A review of cancer immunotherapy toxicity. CA Cancer J Clin (2020) 70(2):86–104. doi: 10.3322/caac.21596",
+    "9. Michel L, Helfrich I, Hendgen-Cotta UB, Mincu R-I, Korste S, Mrotzek SM, et al. Targeting early stages of cardiotoxicity from anti-PD1 immune checkpoint inhibitor therapy. Eur Heart J (2022) 43(4):316–29. doi: 10.1093/eurheartj/ehab430",
+    "10. Moher D, Liberati A, Tetzlaff J, Altman DG. Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement. PloS Med (2009) 6(7): e1000097. doi: 10.1371/journal.pmed.1000097",
+    "11. Egger M, Davey Smith G, Schneider M, Minder C. Bias in meta-analysis detected by a simple, graphical test. BMJ. (1997) 315(7109):629–34. doi: 10.1136/ bmj.315.7109.629",
+    "12. Delgado-Rodrıguez M, Sillero-Arenas M. Systematic review and meta-analysis. Med Intensiva (Engl Ed) (2018) 42(7):444–53. doi: 10.1016/j.medin.2017.10.003",
+    "13. Higgins JPT, Thompson SG, Deeks JJ, Altman DG. Measuring inconsistency in meta-analyses. BMJ. (2003) 327(7414):557–60. doi: 10.1136/bmj.327.7414.557",
+    "14. Norton EC, Dowd BE, Maciejewski ML. Odds ratios-current best practice and use. JAMA. (2018) 320(1):84–5. doi: 10.1001/jama.2018.6971"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Enhanced anti-corrosion properties of epoxy coatings through chemical interaction with NH2-MIL-53 (Al) metal-organic frameworks",
+  "authors": [
+    {
+      "name": "Tahere Miri",
+      "department": "Department of Applied Chemistry",
+      "university": "University of Mohaghegh Ardabili",
+      "city": "Ardabil",
+      "country": "Iran"
+    },
+    {
+      "name": "Davod Seifzadeh",
+      "departments": [
+        "Department of Applied Chemistry, University of Mohaghegh Ardabili, Ardabil, Iran",
+        "Department of Chemistry, Sciences Faculty, Atatürk University, Erzurum, Turkey"
+      ]
+    },
+    {
+      "name": "Burak Dikici",
+      "department": "Department of Mechanical Engineering",
+      "university": "Atatürk University",
+      "city": "Erzurum",
+      "country": "Turkey"
+    },
+    {
+      "name": "Farough Nasiri",
+      "department": "Department of Applied Chemistry",
+      "university": "University of Mohaghegh Ardabili",
+      "city": "Ardabil",
+      "country": "Iran"
+    },
+    {
+      "name": "Roghayeh Hosseininia",
+      "department": "Department of Applied Chemistry",
+      "university": "University of Mohaghegh Ardabili",
+      "city": "Ardabil",
+      "country": "Iran"
+    }
+  ],
+  "abstract": {
+    "purpose": "The purpose of this study is to improve the corrosion protection of epoxy coating on ST37 steel through chemical interaction by incorporating NH2-MIL-53(Al), a metal-organic framework (MOF), as a nanofiller (1 Wt.%).",
+    "design_methodology_approach": "Scanning electron microscopy (SEM), transmission electron microscopy (TEM), Fourier-transform infrared spectroscopy and atomic force microscopy (AFM) were used to identify the MOFs and applied coatings. Electrochemical impedance spectroscopy (EIS) and potentiodynamic polarization (PDP) experiments in 0.1 M HCl were used to assess the corrosion protection of the coatings. Morphological analyses were also performed to validate the corrosion tests.",
+    "findings": "SEM analysis showed no MOF aggregation and TEM confirmed their proper dispersion within the epoxy matrix due to the amine groups' interaction with the epoxide groups. The contact angle of water on the epoxy coating was decreased from 90.7° to 89.0° due to the MOFs' hydrophilicity. After MOFs incorporating, the EIS tests showed a substantial increase in polarization resistance (Rp) from 14.09 to 377.35 MΩ cm² after four weeks and PDP tests confirmed a reduction in the corrosion current from 1.523 to 0.274 nA cm⁻².",
+    "originality_value": "This study innovatively uses NH2-MIL-53(Al) as nanofillers in epoxy coatings to enhance its corrosion protection. Unlike traditional studies, it focuses on chemical interactions between the MOFs' amine groups and the epoxy matrix to improve dispersion, coating density and pore filling. Comprehensive characterization using SEM, energy dispersive X-ray spectroscopy, TEM, AFM, X-ray diffraction, thermogravimetric analysis, Brunauer-Emmett-Teller and EIS methods highlights its novel approach to enhance the corrosion protection.",
+    "keywords": [
+      "EIS",
+      "Corrosion protection",
+      "Steel",
+      "Epoxy coating",
+      "MOF"
+    ]
+  },
+  "sections": {
+    "introduction": "Polymer coatings have recently gained attention for corrosion protection, serving primarily as barriers against corrosive species. Organic coatings are versatile, suitable for various substrates and provide excellent finishes. Also, the organic coatings can be applied at ambient temperatures with low or zero volatile organic compounds. Overall, they provide a cost-effective, adaptable and sustainable solution for metal corrosion. Epoxy is one of the most widely used polymeric coatings. Two-component epoxy coatings (resin hardener) have been widely used due to their desirable properties, e.g. excellent adhesion, high chemical/thermal resistance and good physical properties. However, epoxy coatings develop micrometric cracks during curing, allowing corrosive agents to permeate. Strategies like blending, modification, inhibitor addition and nanomaterial incorporation have been developed to address this issue. Among these, the nanoparticles are distinguished by their simplicity and substantial anti-corrosion benefits. Nanomaterials, if properly dispersed in the matrix, fill coating defects and increase corrosion protection. Also, they can chemically interact with the matrix, enhancing cross-linking and minimizing defects. Furthermore, they delay corrosive species' penetration by creating tortuous pathways. However, nonuniform nanomaterial dispersion in coatings challenging due to aggregation, creating extra pathways for corrosive agents. Metal-organic frameworks (MOFs) are crystalline compounds formed by combining metal ions with organic ligands. Their surface groups can interact with anti-corrosion coatings, enhancing durability in corrosive environments. Adding amine-functionalized MOFs to epoxy coatings is expected to enhance dispersion, increase density and fill pores, thereby improving corrosion resistance due to the chemical interaction between the NH2 groups and the epoxide groups within the coating.",
+    "experimental": {
+      "metal_substrate": "ST-37 alloy discs (6 cm diameter, 0.5 cm thickness) were prepared, soldered to copper wires and embedded in polyester, exposing 28.26 cm² to 0.1 M HCl corrosive solution. The samples were abraded with silicon carbide emery papers (100-2000 grit, Matador), washed with tap water, degreased in ethanol and dried.",
+      "production_of_nh2_mil_53_al": "First, 2 mmol Al(NO3)3·9H2O was added to 3 mmol 2-aminoterephthalic acid in 30 mL dimethylformamide under vigorous mixing for 0.5h. Next, the mixture was transferred to a steel autoclave containing a teflon-lined reactor and heated at 130°C for 72h. Then, a yellowish gel-like product was collected by centrifuging, poured into 30 mL of acetone, shaken for 30 min and re-centrifuged, repeating this process three times. Afterward, the product was refluxed in boiling CH3OH for 18h to eliminate the residual ligands. Ultimately, it was dried for 12h at 110°C.",
+      "preparation_of_coatings": "Epoxy resin (KUMHO Epoxy resin KER 828) and polyamine hardener (PC205t) are supplied by a local company. MOFs were added to the hardener and dispersed using ultrasound waves for 0.5 h. The mixture was then combined with epoxy resin and thinner (Extra2, Arko Co.) and mixed for 15 min. After 10 min, the coatings were gently brushed onto the substrates. The coatings were held in laboratory conditions for one day, then cured at 100°C for one hour with a 5°C per minute temperature increase to prevent cracks. The weight ratio of resin/hardener/thinner was 2:1:1, and the concentration of MOFs used was 1% by weight of the mixture of epoxy resin and hardener. Also, the neat coating was prepared as control by the same procedure. The thickness of the coatings was controlled by a digital thicknometer to be about 65±5 μm.",
+      "characterization": "Detailed characterization techniques included SEM, EDS-mapping, TEM, XRD, FTIR, TGA, BET, AFM, water contact angle measurements, electrochemical impedance spectroscopy (EIS), and potentiodynamic polarization (PDP) tests."
+    },
+    "results_and_discussion": {
+      "metal_organic_frameworks": "FTIR, SEM, EDS, TEM, XRD, TGA, and BET analyses confirmed the successful synthesis, structural integrity, mesoporous nature, and chemical characteristics of the synthesized NH2-MIL-53(Al) MOFs.",
+      "characterization_of_the_coatings": "SEM and TEM images verified uniform dispersion of MOFs within the epoxy matrix without significant aggregation, facilitated by the chemical interaction between terminal amine groups of the MOFs and epoxide groups of the epoxy resin (confirmed by FTIR showing the disappearance of primary amine and epoxide peaks and formation of secondary amine and -OH groups). AFM showed an increase in surface roughness (Sa from 1.5 to 2.5 μm). Contact angle measurements indicated a slight increase in hydrophilicity (from 90.7° to 89.0°). EIS and PDP electrochemical results demonstrated dramatic enhancements in polarization resistance (rising from 14.09 to 377.35 MΩ cm² after 4 weeks) and a reduction in corrosion current density, confirming superior long-term anti-corrosion performance."
+    },
+    "conclusion": "NH2-MIL-53(Al) (1 Wt.%) was successfully used as a nanofiller in epoxy coating on ST-37 steel. Comprehensive structural, morphological, and electrochemical analyses confirmed excellent MOF dispersion driven by amine-epoxide chemical reactions, resulting in increased surface roughness, enhanced barrier properties, reduced permeability via tortuous pathways and pore-filling, and a substantial, multi-fold improvement in the long-term corrosion resistance of the epoxy coating."
+  }
+}

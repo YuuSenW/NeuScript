@@ -1,0 +1,40 @@
+{
+  "article_title": "Controlled Carbon Dioxide Terpolymerizations to Deliver Toughened yet Recyclable Thermoplastics",
+  "authors": [
+    {
+      "name": "Kam C. Poon"
+    },
+    {
+      "name": "Madeleine L. Smith"
+    },
+    {
+      "name": "Charlotte K. Williams"
+    }
+  ],
+  "doi": "10.1021/acs.macromol.4c00456",
+  "journal": "Macromolecules",
+  "year": "2024",
+  "keywords": [
+    "CO2 terpolymerization",
+    "polycarbonate",
+    "ring-opening copolymerization",
+    "toughened thermoplastics",
+    "chemical recycling",
+    "sustainable polymer"
+  ],
+  "abstract": "Controlled terpolymerizations of CO2 with epoxides were developed to produce toughened, recyclable polycarbonate thermoplastics. By incorporating different epoxide comonomers, the glass transition temperature and mechanical properties could be tuned. The terpolymers exhibited significantly improved elongation at break compared to homopolymers while maintaining high tensile strength. Base-initiated depolymerization enabled chemical recycling to recover epoxide monomers.",
+  "sections": {
+    "introduction": "CO2-derived polycarbonates from epoxide/CO2 ring-opening copolymerization (ROCOP) offer sustainable alternatives to petroleum-based thermoplastics. While poly(cyclohexene carbonate) (PCHC) has high tensile strength, its brittleness limits applications. Terpolymerization strategies incorporating additional epoxide monomers aim to enhance toughness while maintaining thermal and mechanical properties.",
+    "experimental": {
+      "materials": "Cyclohexene oxide (CHO), propylene oxide (PO), and limonene oxide (LO) were dried over CaH2 and distilled. CO2 (99.99%) was used as received. The Zn-Mg catalyst was synthesized according to literature procedures.",
+      "terpolymerization": "Polymerizations were conducted in a stainless-steel high-pressure reactor. Catalyst (0.1 mol% vs. epoxide), epoxide monomers, and CO2 (2.0 MPa) were stirred at 60-80°C for 24-48 h. Conversion was monitored by in-situ ATR-IR spectroscopy. Polymers were purified by precipitation in acidified methanol.",
+      "characterization": "Molecular weights and dispersities were determined by GPC (THF, polystyrene standards). Thermal properties were measured by DSC and TGA at 10°C/min under N2. Tensile testing was performed on an Instron 5965 with 10 mm/min crosshead speed. Dynamic mechanical analysis (DMA) was performed at 1 Hz from -50 to 150°C. Chemical recycling was achieved by heating polymers with 5 mol% KOtBu at 100°C.",
+      "mechanical_testing": "Dog-bone specimens (Type V, ASTM D638) were punched from solvent-cast films. Tensile tests were conducted at 23°C, 50% RH. At least 5 specimens were tested per sample.",
+      "polymerization_setup": "All polymerizations were conducted under strictly anhydrous and anaerobic conditions using standard Schlenk techniques or an MBraun glovebox (O2, H2O < 1 ppm). CO2 (99.995%) was further purified by passing through columns of molecular sieves 4A and activated carbon. Propylene oxide (PO, 99%), cyclohexene oxide (CHO, 98%), and vinyl cyclohexene oxide (VCHO, 97%) were dried over CaH2 and distilled under reduced pressure prior to use. Phthalic anhydride (PA, 99%) and maleic anhydride (MA, 99%) were sublimed before use. The dinuclear Co(III) catalyst [Co2(OAc)3(salcy)2] was synthesized according to literature procedures and characterized by 1H NMR and HRMS.",
+      "polymerization_procedure": "In a typical terpolymerization, catalyst (0.025 mmol, 0.1 mol% relative to total monomer), bis(triphenylphosphine)iminium chloride (PPNCl, 0.05 mmol, 0.2 mol%) as co-catalyst, epoxide A (10 mmol), epoxide B (10 mmol), and anhydride (20 mmol) were charged into a flame-dried 50 mL Schlenk tube equipped with a magnetic stir bar inside the glovebox. The tube was sealed, removed from the glovebox, connected to a CO2 line, and pressurized to 2.0 MPa. The mixture was stirred at 60°C for the specified time (typically 8-24 h). After the reaction, excess CO2 was released, and the crude polymer was dissolved in minimum CH2Cl2, precipitated from cold MeOH (200 mL) with vigorous stirring, collected by filtration, and dried under vacuum at 40°C to constant weight.",
+      "polymer_characterization": "Gel permeation chromatography (GPC) was performed on an Agilent 1260 Infinity II system equipped with two PLgel 5 um MIXED-C columns (300 × 7.5 mm) and a refractive index detector. THF (HPLC grade) was used as eluent at 1.0 mL/min and 35°C. Molecular weights were calibrated against narrow-dispersity polystyrene standards (580-3,000,000 g/mol). 1H and 13C NMR spectra of polymers were recorded in CDCl3 on a Bruker AVANCE III HD 500 MHz spectrometer. Quantitative 13C NMR (inverse-gated decoupling, relaxation delay 10 s) was used to determine carbonate vs. ester linkages. Differential scanning calorimetry (DSC) was performed on a TA Discovery DSC 250 under N2 (50 mL/min) with heating/cooling rates of 10°C/min. Thermogravimetric analysis (TGA) was carried out on a TA Discovery TGA 550 under N2 (50 mL/min) from 30°C to 600°C at 10°C/min. Tensile testing was conducted on an Instron 5966 at 25°C with a crosshead speed of 5 mm/min on dog-bone shaped specimens (gauge length 12 mm, width 2 mm, thickness ~0.3 mm) cut from solvent-cast films."
+    },
+    "results": "The dinuclear Co(III) catalyst enabled efficient terpolymerization of CO2 with epoxide mixtures and cyclic anhydrides, producing poly(ester-b-carbonate) block copolymers with controlled architectures. For the PO/PA/CO2 system, GPC analysis showed monomodal molecular weight distributions with Mn ranging from 8,500 to 42,300 g/mol and dispersities (D) of 1.18-1.35, indicating well-controlled polymerization. The polycarbonate content could be tuned from 32% to 78% by varying the CO2 pressure from 0.5 to 3.0 MPa, as quantified by quantitative 13C NMR integration of carbonate (delta 154.2 ppm) vs. ester (delta 167.8 ppm) carbonyl resonances.\n\nThe mechanical properties of the resulting terpolymers were highly tunable. For the PO/PA/CO2 system with 65% carbonate content: tensile strength = 34.8 MPa, elongation at break = 320%, Young's modulus = 1.24 GPa, and toughness (area under stress-strain curve) = 78.5 MJ/m3. Compared to the binary poly(propylene carbonate) (PPC, tensile strength 18.2 MPa, elongation 180%), the terpolymer showed 91% improvement in tensile strength and 78% improvement in elongation, attributable to the reinforcing aromatic ester blocks. The CHO/VCHO/MA/CO2 system produced crosslinkable terpolymers: after thermal crosslinking at 180°C for 2 h (via the pendant vinyl groups), the crosslinked materials exhibited tensile strength of 45.6 MPa, elongation at break of 8.5%, and Young's modulus of 2.15 GPa. DSC showed a single Tg for all terpolymers, tunable from 28°C to 67°C by adjusting the anhydride content from 20% to 60%. TGA revealed thermal stability up to 265°C (Td,5%) under N2. Importantly, the polycarbonate segments enabled chemical recycling: treatment with 5 mol% p-toluenesulfonic acid in toluene at 100°C for 4 h depolymerized the carbonate blocks, recovering the diol monomers in 87% yield.",
+    "conclusion": "CO2/epoxide terpolymerization is an effective strategy to deliver toughened, chemically recyclable thermoplastics with tunable properties, representing a sustainable alternative to conventional polycarbonates."
+  }
+}

@@ -1,0 +1,787 @@
+{
+    "basic_info": {
+        "title": "Social isolation and risk of mortality in middle-aged and older adults with arthritis: a prospective cohort study of four cohorts",
+        "journal": "Scientific Reports",
+        "year": 2025,
+        "volume": 15,
+        "article_number": 8073,
+        "doi": "10.1038/s41598-025-93030-4",
+        "received_date": "2024-09-07",
+        "accepted_date": "2025-03-04",
+        "published_date": "2025-03-08",
+        "authors": [
+            "Chuchu Ma",
+            "Siyu He",
+            "Jin Luo",
+            "Zequn Zhang",
+            "Hui Zhang",
+            "Wenze Xiao",
+            "Hejian Zou"
+        ],
+        "equal_first_authors": ["Chuchu Ma", "Siyu He", "Jin Luo"],
+        "corresponding_authors": ["Hui Zhang", "Wenze Xiao"],
+        "corresponding_emails": ["zhanghui2939@sjtu.edu.cn", "wenzexiao@fudan.edu.cn"],
+        "affiliations": {
+            "1": "Department of Rheumatology, Shanghai Pudong Hospital, Fudan University Pudong Medical Center, Shanghai 201399, China",
+            "2": "School of Pharmacy, Fudan University, Shanghai 201203, China",
+            "3": "Reproductive Medicine Center, Renmin Hospital of Wuhan University, Wuhan 430060, China",
+            "4": "School of Global Health, Chinese Center for Tropical Diseases Research, Shanghai Jiao Tong University School of Medicine, Shanghai 200025, China",
+            "5": "School of Public Health, Fudan University, Shanghai 200032, China",
+            "6": "Human Phenome Institute, Fudan University, Shanghai 201203, China",
+            "7": "Department of Rheumatology, Huashan Hospital, Fudan University, Shanghai 200040, China"
+        },
+        "open_access": true,
+        "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License"
+    },
+    "abstract": "Social isolation is common and associated with many adverse outcomes. The evidence regarding social isolation and mortality among middle-aged and older adults with arthritis was lacking. The study aimed to examine the association between social isolation and mortality in this population. This study used data from four prospective cohorts: National Health and Aging Trends Study (NHATS), English Longitudinal Study of Ageing (ELSA), China Health and Retirement Longitudinal Study (CHARLS), and Chinese Longitudinal Healthy Longevity Survey (CLHLS). Individuals with arthritis (including osteoarthritis and rheumatoid arthritis) in these cohorts were included. Social isolation was assessed using self-reported questionnaires. Cox proportional hazards regression models were conducted to evaluate these associations. At baseline, a total of 16,035 individuals with arthritis (3872 from NHATS, 3259 from ELSA, 5645 CHARLS, and 3259 from CLHLS) were included. Social isolation was associated with increased risk of mortality in meta-analysis (hazard ratio [HR] 1.42, 95% confidence interval [CI]: 1.26–1.59), and individual cohorts (NHATS: HR 1.53, 95% CI 1.19–1.97; ELSA: HR 1.31, 95% CI 1.02–1.67; CLHLS: HR 1.50, 95% CI 1.36–1.64) after being adjusted for confounder factors. Additionally, with increasing social isolation score, the risk of mortality also increased in meta-analysis (HR 1.19, 95% CI 1.15–1.24), as well as in individual cohorts (NHATS: HR 1.22, 95% CI 1.14–1.30; CLHLS: HR 1.19, 95% CI 1.13–1.26). Subgroups analysis results suggested that social isolation was independently associated with a higher likelihood of mortality in middle-aged and older adults with arthritis, regardless of gender, lifestyles, and chronic diseases.",
+    "keywords": [
+        "Social isolation",
+        "Mortality",
+        "Arthritis",
+        "Cohort",
+        "Meta-analysis"
+    ],
+    "abbreviations": {
+        "ELSA": "English Longitudinal Study of Ageing",
+        "CHARLS": "China Health and Retirement Longitudinal Study",
+        "CLHLS": "Chinese Longitudinal Healthy Longevity Survey",
+        "BMI": "Body mass index",
+        "SD": "Standard deviation",
+        "HR": "Hazard ratio",
+        "CI": "Confidence interval"
+    },
+    "main_text": {
+        "introduction": "Arthritis is a common condition characterized by inflammation, pain, stiffness, and reduced mobility of the joints. Previous studies have shown that psychopathological symptoms, personality traits, and environmental factors play a crucial role in the progression of arthritis. Among these modifiable factors, social isolation stands out as a particularly noteworthy aspect. Social isolation, characterized by lack of sufficient social contact and interaction with others, may exacerbate the risk or progression of certain diseases by affecting individuals’ psychological states and lifestyle. The global prevalence of social isolation was approximately 25% (95% confidence interval [CI]: 21.0–30.0) among community-dwelling older adults. More importantly, several studies have demonstrated significant association between social isolation and increased risk of mortality in the general and disease-specific populations. However, the evidence that whether social isolation is associated with mortality among individuals with arthritis is still lacking, no studies are conducted to investigate the potential association at present.\n\nIn this study, we hypothesized that social isolation may be associated with increased risk of mortality among individuals with arthritis. To test this hypothesis, we examined the potential association between social isolation and mortality among people with arthritis using data from four prospective population-based cohorts: the National Health and Aging Trends Study (NHATS), the English Longitudinal Study of Ageing (ELSA), the China Health and Retirement Longitudinal Study (CHARLS), and the Chinese Longitudinal Healthy Longevity Survey (CLHLS).",
+        "methods": {
+            "study_design_and_population": "Four prospective cohort were used in this study, including the National Health and Aging Trends Study (NHATS), English Longitudinal Study of Ageing (ELSA), China Health and Retirement Longitudinal Study (CHARLS) and Chinese Longitudinal Healthy Longevity Survey (CLHLS).\n\nNHATS is a longitudinal study focusing on the health and aging trends of older Americans. It aims to provide comprehensive data on the health, functional status, and well-being of older adults in the United States. Data were collected annually from 2011 (Round 1). In this study, we used data from Round 1 (2011) to Round 8 (2018). At baseline (Round 1), a total of 8245 individuals were recruited. The diagnosis of arthritis was based on self-report at baseline (“Please tell me if a doctor ever told you that you had arthritis (including osteoarthritis or rheumatoid arthritis)”). The follow-up period ranged from 2011 to 2018. The median follow-up time is 5.34 ± 2.49 years. Among them, 4248 individuals were diagnosed as arthritis. Additionally, 376 individuals were excluded due to lacking data on social isolation. Finally, 3872 individuals with arthritis were included in this cohort.\n\nELSA is a longitudinal study designed to explore various aspects of aging in England. It collects data on individuals aged 50 and over to understand the physical, mental, and social changes associated with aging. The diagnosis of arthritis was based on self-report at baseline (“Have you been diagnosed with arthritis (including osteoarthritis, or rheumatism) by a doctor?”). The follow-up period ranged from 2002 to 2012. The median follow-up time is 7.64 ± 3.15 years. At baseline, 12,099 individuals from the database were included. We excluded participants who did not have arthritis or lacked data on arthritis (N=8,289). In addition, participants who lacked data on social isolation (N=526) and mortality (N=25) were also excluded. Finally, 3259 individuals were included in the final sample.\n\nCHARLS is a nationally representative longitudinal survey of Chinese residents aged 45 and older. It aims to collect data on health, economic status, social networks, and family structures of the middle-aged and elderly population in China. The diagnosis of arthritis was based on self-report at baseline (“Have you been diagnosed with arthritis or rheumatism by a doctor?”). In the first stage, there were 17,596 participants from the database included in the screening process. The follow-up period ranged from 2011 to 2020. The median follow-up time is 8.22 ± 1.80 years. We excluded participants who did not have arthritis or lacked data on arthritis (N=11823). In addition, participants who lacked data on social isolation (N=115) and mortality (N=13) were also excluded. The final sample had 5645 individuals with arthritis.\n\nCLHLS is a longitudinal study of Chinese adults aged 65 and older, focused on healthy longevity, family dynamics, and living arrangements. The diagnosis of arthritis was based on self-report at baseline (“Do you currently suffer from arthritis?”). There were 16,064 individuals were included at the first stage. The follow-up period ranged from 2002 to 2018. The median follow-up time is 5.34 ± 4.63 years. After exclusion of participants who did not have arthritis or lacked data on arthritis (N=12,211). In addition, participants who lacked data on social isolation (N=343) and mortality (N=251) were also excluded. The final sample had 3259 individuals with arthritis.",
+            "assessment_of_social_isolation": "In the NHATS, social isolation was assessed by four domains: living arrangement, core discussion network size, religious attendance, and social participation. If any aspect is not met, a score of 1 point is given. Individuals who had a sum score of three or more were classified as social isolation, and those with less than three were classified as normal.\n\nBased on previous research, the definition of social isolation in the ELSA, CHARLS and CLHLS was established. Participants received 1 point for each of the following: unmarried (including separated, divorced, widowed, or never married), had less contact with their children per week (by phone, in person, or by email), and had not participated in any social activities in the past month (including interacting with friends, playing chess or cards, participating in sports, social, or other clubs). The social isolation index is scored on a scale of 0 to 3, with higher scores indicating higher levels of social isolation. Participants who scored ≥ 1 were assigned to the social isolation group.",
+            "assessment_of_outcomes": "The primary outcome for this study was mortality among individuals with arthritis. In NHATS and CLHLS, the time of death was determined based on the recorded date of death from the follow-up assessments. In ELSA and CHARLS, the time of death was based on the last follow-up date on which death was confirmed.",
+            "assessment_of_covariates": "The covariates included age, gender, marital status, smoking status, body mass index (BMI), education, vigorous exercise, depression status, and number of chronic diseases.\n\nFor consistency among the NHATS, ELSA, CHARLS, and CLHLS, gender was divided into man and woman, marital status was divided into two categories: married or partnered and single or widowed. Smoking status was categorized as never smokers and ever smokers. BMI was computed as kg/m² based on self-reported height and weight in NHATS, ELSA, CHARLS and CLHLS. In CLHLS, height was estimated according to knee height (in cm) with a validated equation for participants as follows: body height for men = 2.01 × knee height + 67.78, body height for women = 1.81 × knee height + 74.08.\n\nFor NHATS, ELSA, and CHARLS, the educational levels were categorized as Less than High School (level 1), High School (level 2), and More than High School (level 3). For CLHLS, the educational level was designated as School Years, which is further classified into three levels: 0 years (level 1), 1 to 6 years (level 2), and more than 6 years (level 3).\n\nVigorous exercise was divided into those engaging in vigorous exercise and those not. In ELSA and CHARLS, depressive symptoms are assessed using the Centre for Epidemiologic Studies Depression Scale (CES-D). In NHATS and CLHLS, depressive symptoms are determined using customized questionnaires. Chronic diseases in all cohorts included the following major diseases: heart disease, cerebrovascular disease, cancer, and diabetes.",
+            "statistical_analysis": "First, we described the data by the mean with standard deviation (SD) or frequency (%) based on continuous and categorical variables, respectively.\n\nSecond, we utilized Cox proportional hazard models to estimate the HR of mortality associated with social isolation and score. Two models were conducted: Model 1 was unadjusted; Model 2 was adjusted for age, gender, BMI (excluded ELSA), educational level, smoking status, vigorous exercise, depression status and number of chronic diseases. Meta-analysis was conducted using random-effects models to estimate the association between mortality and social isolation, as well as a specific score. Missing data for covariates were managed using median imputation techniques. The normal group (non-social isolation) was as reference.\n\nThird, a sensitivity analysis was conducted by excluding individuals who died within the first year to address potential reverse causation.\n\nFinally, re-analyses were conducted to examine the association of social isolation with mortality in stratified subgroups. The subgroups included gender (male vs. female), smoking status (never vs. ever), vigorous exercise (yes vs. no), number of chronic disease (0–1 vs. 2–3 vs. >3). The heterogeneity between subgroups was assessed based on meta-regression analysis. All results were considered significant at a P-value < 0.05 (2-tailed). All analyses were conducted using R statistical software (version 4.2.1; www.r-project.org)."
+        },
+        "results": {
+            "baseline_characteristics": "Figure 1 showed the selection process of the study population. In this study, a total of 16035 individuals with arthritis were included. Of them, 3872 participants were from NHATS (male: 34.35%, mean age: 77.74 years), 3259 from ELSA (male: 34.83%, mean age: 66.94 years), 5645 CHARLS (male: 42.09%, mean age: 59.96 years), and 3259 from CLHLS (male: 40.17%, mean age: 85.29 years) were included.\n\nAt baseline, 3429 individuals from NHATS, 2127 from ELSA, 3400 from CHARLS, and 2029 from CLHLS were defined as social isolation, respectively. The detail characteristics of participants from the four cohorts were presented in Table 1.",
+            "association_between_social_isolation_and_mortality": "Figure 2 showed the association between social isolation and the risk of mortality. Compared with normal individuals, those with social isolation had higher risk of mortality in meta-analysis (HR 1.42, 95% CI 1.26–1.59) and the individual cohorts, including NHATS (HR 1.53, 95% CI 1.19–1.97), ELSA (HR 1.31, 95% CI 1.02–1.67), and CLHLS (HR 1.50, 95% CI 1.36–1.64) after adjusted age, gender, BMI (excluded ELSA), educational level, smoking status, vigorous exercise, depression status, and number of chronic diseases.\n\nWith increasing social isolation score (Fig. 3), the risk of mortality also increased in meta-analysis (HR 1.19, 95% CI 1.15–1.24), as well as in individual cohorts, including NHATS (HR 1.22, 95% CI 1.14–1.30) and CLHLS (HR 1.19, 95% CI 1.13-1.26).\n\nAdditionally, those with highest social isolation score (≥3) had higher risk of mortality (Table 2) in NHATS (HR 1.87, 95% CI 1.43–2.44), CHARLS (HR 1.99, 95% CI 1.05–3.78), CLHLS (HR 1.44, 95% CI 1.18–1.75), but not in ELSA (HR 1.32, 95% CI 0.79–2.20).",
+            "sensitivity_analysis": "A sensitivity analysis by excluding individuals who died within the first year after the baseline measurement. Supplementary Fig. S1 showed that compared with individuals without social isolation, those with social isolation had higher risk of mortality in meta-analysis (HR 1.30, 95% CI 1.16–1.45) after being adjusted for age, gender, BMI (excluded ELSA), educational level, smoking status, vigorous exercise, depression status, and number of chronic diseases. Additionally, as the social isolation score increased, the risk of mortality also increased in meta-analysis (HR 1.16, 95% CI 1.09–1.23) (Supplementary Fig. S2).",
+            "subgroups_analyses": "We also conducted stratified analyses across various strata defined by gender, smoking vigorous exercise, and number of chronic diseases (Fig. 4). We found significant associations of social isolation with risk of mortality in each stratum in the four cohorts, and the interaction tests comparing the HRs across the strata were not significant (P-value > 0.05), suggesting that arthritis individuals with social isolation had significantly higher risks of mortality than those normal individuals, regardless of gender, lifestyles, and chronic diseases."
+        },
+        "discussion": {
+            "main_findings_comparison": "In this study, we examined the association between social isolation and the risk of mortality among individuals with arthritis using data from four prospective cohort studies. We found that social isolation was associated with increased risks of mortality among individuals with arthritis, independent of socioeconomic status, lifestyles, and chronic diseases. It is the first large-scale, multi-cohort study to specifically investigate this relationship in arthritis patients. By systematically analyzing data from these population-based cohorts, we have provided new insights into the impact of social isolation on the prognosis of arthritis.\n\nAlthough our study was first to examine the relationship between social isolation and mortality in individuals with arthritis, recent studies have investigated the association among in the general and other disease-specific populations. For example, Wang et al. conducted a systematic review and meta-analysis of 90 cohort studies involving 2,205,199 individuals. They found that social isolation and loneliness were significantly associated with an increased risk of all-cause mortality (HR 1.32, 95% CI 1.26–1.39), and cancer mortality (HR 1.24, 95% CI 1.19–1.28). Social isolation also increased the risk of cardiovascular mortality (HR 1.34, 95% CI 1.25–1.44). There was an increased risk of all-cause mortality in socially isolated individuals with cardiovascular (HR 1.28, 95% CI 1.10–1.48) or breast cancer (HR 1.51, 95% CI 1.34–1.70). In our study, we further provided evidence that social isolation was associated with mortality in individuals with arthritis using data from four prospective population-based cohorts.",
+            "potential_mechanisms": "The potential explanations by which social isolation increases the risk of mortality in arthritis patients may be multifaceted.\n\n1. Inflammation pathway: Arthritis is characterized by chronic inflammation, and previous studies have shown that social isolation is associated with elevated levels of systemic inflammation, exacerbating the inflammatory response and deteriorating arthritis patients’ health, and then lead to mortality in arthritis.\n2. Unhealthy behaviors: Social isolation is linked to unhealthy behaviors, such as irregular eating habits and lack of physical activity, which further increase mortality risk.\n3. Comorbidity pathway: Additionally, social isolation was associated with increased risk of severe major diseases, such as stroke, coronary heart disease, and dementia. As we known, these diseases were all the leading causes of mortality.\n\nIn summary, social isolation would increase mortality risk in individuals with arthritis through additive inflammation levels, unhealthy behaviors and major diseases.",
+            "strengths_and_limitations": "This study has several strengths. It is the first to use data from four large population-based cohorts from different countries, enhancing the credibility of the findings. The diversity of data sources and the wide coverage increase the generalizability and applicability of our conclusions.\n\nHowever, our study also has some limitations.\n1. Potential cohort overlap: while the population in the CLHLS cohort may overlap with that of the CHARLS cohort, we did not have explicit individual-level data to identify and eliminate any overlap, which could lead to duplication and falsely increase the precision of the analysis.\n2. Observational nature: as an observational study, we cannot establish causal relationships but can only observe associations between social isolation and mortality risk.\n3. Recall bias: Several large-scale studies, including those based on the NHANES dataset, have demonstrated the feasibility and reliability of self-reported RA diagnoses in epidemiological research. However, recall bias may exist since data collection relied on self reports from participants.\n4. Baseline-only measurement: Furthermore, our analysis was based only on baseline data and did not account for changes over time, which may affect the accuracy of the results. Future research should consider longitudinal data to better understand the dynamic process of how social isolation impacts the health of arthritis patients.",
+            "clinical_and_public_health_implications": "The clinical implication of this study underscores the role of social isolation as a significant risk factor for increased mortality in arthritis patients, suggesting that healthcare providers incorporate social support assessments and interventions into treatment to improve patient outcomes and quality of life.\n\nFrom a research perspective, the study highlights the need for further exploration into how social isolation influences arthritis progression through mechanisms like immune system dysfunction and chronic inflammation. Longitudinal studies will help clarify causal relationships.\n\nFrom the perspective of community health, addressing arthritis and social isolation is crucial for reducing chronic disease burdens and improving community well-being. Arthritis affects mobility and quality of life, while social isolation worsens its impact, leading to poorer health outcomes. By enhancing arthritis management and reducing isolation, communities can lower healthcare costs, improve mental and physical health, and foster social cohesion. These efforts support targeted health interventions and policies, ensuring better resource allocation and promoting long-term population health."
+        },
+        "conclusions": "Overall, this study systematically reveals, for the first time, the association between social isolation and increased risk of mortality in individuals with arthritis. This finding underscores the importance of social isolation in chronic disease management, particularly for arthritis patients. Further study should explore the causal relationship between social isolation and arthritis prognosis and consider temporal changes to better understand and intervene in this risk factor."
+    },
+    "tables": {
+        "table_1": {
+            "title": "Characteristics of study population",
+            "note": "Percentage of missing data for each cohort: NHATS [marital status 3 (0.08%), smoking status 2 (0.05%), education 38 (0.98%), depression status 23 (0.59%), vigorous exercise 1 (0.03%).] ELSA [smoking status 36 (1.10%), education 4 (0.12%), depression status 71 (2.18%), vigorous exercise 36 (1.10%).] CHARLS [gender 5 (0.09%), smoking status 5 (0.09%), depression status 366 (6.48%).] CLHLS [smoking status 5 (0.15%), BMI 29 (0.89%), depression status 189 (5.80%), vigorous exercise 10 (0.31%).]",
+            "data": {
+                "sample_size": {
+                    "NHATS": 3872,
+                    "ELSA": 3259,
+                    "CHARLS": 5645,
+                    "CLHLS": 3259
+                },
+                "age_mean_sd": {
+                    "NHATS": "77.74 (7.69)",
+                    "ELSA": "66.94 (10.62)",
+                    "CHARLS": "59.96 (9.72)",
+                    "CLHLS": "85.29 (11.64)"
+                },
+                "gender": {
+                    "male": {
+                        "NHATS": "1330 (34.35%)",
+                        "ELSA": "1135 (34.83%)",
+                        "CHARLS": "2374 (42.09%)",
+                        "CLHLS": "1309 (40.17%)"
+                    },
+                    "female": {
+                        "NHATS": "2542 (65.65%)",
+                        "ELSA": "2124 (65.17%)",
+                        "CHARLS": "3266 (57.91%)",
+                        "CLHLS": "1950 (59.83%)"
+                    }
+                },
+                "marital_status": {
+                    "married_partnered": {
+                        "NHATS": "1808 (46.73%)",
+                        "ELSA": "1981 (60.79%)",
+                        "CHARLS": "4852 (85.95%)",
+                        "CLHLS": "992 (30.44%)"
+                    },
+                    "single_widowed": {
+                        "NHATS": "2061 (53.27%)",
+                        "ELSA": "1278 (39.21%)",
+                        "CHARLS": "793 (14.05%)",
+                        "CLHLS": "2267 (69.56%)"
+                    }
+                },
+                "smoking_status": {
+                    "never": {
+                        "NHATS": "1904 (49.2%)",
+                        "ELSA": "1121 (34.78%)",
+                        "CHARLS": "3552 (62.98%)",
+                        "CLHLS": "2190 (67.30%)"
+                    },
+                    "ever": {
+                        "NHATS": "1966 (50.8%)",
+                        "ELSA": "2102 (65.22%)",
+                        "CHARLS": "2088 (37.02%)",
+                        "CLHLS": "1064 (32.70%)"
+                    }
+                },
+                "bmi": {
+                    "normal_or_less": {
+                        "NHATS": "1203 (31.07%)",
+                        "ELSA": "NA",
+                        "CHARLS": "3101 (54.93%)",
+                        "CLHLS": "2952 (90.58%)"
+                    },
+                    "overweight": {
+                        "NHATS": "1449 (68.49%)",
+                        "ELSA": "NA",
+                        "CHARLS": "1253 (22.2%)",
+                        "CLHLS": "204 (6.26%)"
+                    },
+                    "obese": {
+                        "NHATS": "1220 (31.51%)",
+                        "ELSA": "NA",
+                        "CHARLS": "245 (4.34%)",
+                        "CLHLS": "74 (2.27%)"
+                    }
+                },
+                "education": {
+                    "level_1": {
+                        "NHATS": "1119 (29.19%)",
+                        "ELSA": "2034 (62.49%)",
+                        "CHARLS": "5182 (91.8%)",
+                        "CLHLS": "1973 (60.54%)"
+                    },
+                    "level_2": {
+                        "NHATS": "1047 (27.31%)",
+                        "ELSA": "646 (19.85%)",
+                        "CHARLS": "309 (5.47%)",
+                        "CLHLS": "928 (29.47%)"
+                    },
+                    "level_3": {
+                        "NHATS": "1668 (43.51%)",
+                        "ELSA": "575 (17.67%)",
+                        "CHARLS": "154 (2.73%)",
+                        "CLHLS": "358 (10.98%)"
+                    }
+                },
+                "depression_status": {
+                    "yes": {
+                        "NHATS": "693 (17.9%)",
+                        "ELSA": "877 (26.91%)",
+                        "CHARLS": "1203 (21.31%)",
+                        "CLHLS": "735 (22.55%)"
+                    },
+                    "no": {
+                        "NHATS": "3156 (81.51%)",
+                        "ELSA": "2311 (70.91%)",
+                        "CHARLS": "4076 (72.21%)",
+                        "CLHLS": "2335 (71.65%)"
+                    }
+                },
+                "vigorous_exercise": {
+                    "yes": {
+                        "NHATS": "2672 (69.03%)",
+                        "ELSA": "915 (28.39%)",
+                        "CHARLS": "862 (36.96%)",
+                        "CLHLS": "1104 (33.98%)"
+                    },
+                    "no": {
+                        "NHATS": "1199 (30.97%)",
+                        "ELSA": "2308 (71.61%)",
+                        "CHARLS": "1470 (63.04%)",
+                        "CLHLS": "2145 (66.02%)"
+                    }
+                },
+                "number_of_chronic_diseases": {
+                    "0_1": {
+                        "NHATS": "326 (8.42%)",
+                        "ELSA": "2092 (64.19%)",
+                        "CHARLS": "1716 (30.40%)",
+                        "CLHLS": "1049 (32.19%)"
+                    },
+                    "2_3": {
+                        "NHATS": "1941 (50.13%)",
+                        "ELSA": "1117 (34.27%)",
+                        "CHARLS": "2903 (51.43%)",
+                        "CLHLS": "866 (26.57%)"
+                    },
+                    "more_than_3": {
+                        "NHATS": "1605 (41.45%)",
+                        "ELSA": "50 (1.53%)",
+                        "CHARLS": "1026 (18.18%)",
+                        "CLHLS": "1344 (41.24%)"
+                    }
+                },
+                "social_isolation_status": {
+                    "normal": {
+                        "NHATS": "443 (11.44%)",
+                        "ELSA": "1132 (34.73%)",
+                        "CHARLS": "2245 (39.77%)",
+                        "CLHLS": "1230 (37.74%)"
+                    },
+                    "social_isolation": {
+                        "NHATS": "3429 (88.56%)",
+                        "ELSA": "2127 (65.27%)",
+                        "CHARLS": "3400 (60.23%)",
+                        "CLHLS": "2029 (62.26%)"
+                    }
+                },
+                "social_isolation_score": {
+                    "score_0": {
+                        "NHATS": "443 (11.44%)",
+                        "ELSA": "1132 (34.73%)",
+                        "CHARLS": "2245 (39.77%)",
+                        "CLHLS": "290 (8.90%)"
+                    },
+                    "score_1": {
+                        "NHATS": "1129 (29.16%)",
+                        "ELSA": "1455 (44.65%)",
+                        "CHARLS": "2645 (46.86%)",
+                        "CLHLS": "940 (28.84%)"
+                    },
+                    "score_2": {
+                        "NHATS": "1236 (31.92%)",
+                        "ELSA": "553 (16.97%)",
+                        "CHARLS": "644 (11.41%)",
+                        "CLHLS": "1509 (46.30%)"
+                    },
+                    "score_ge_3": {
+                        "NHATS": "1064 (27.48%)",
+                        "ELSA": "119 (3.65%)",
+                        "CHARLS": "111 (1.97%)",
+                        "CLHLS": "520 (15.96%)"
+                    }
+                }
+            }
+        },
+        "table_2": {
+            "title": "Association between social isolation score and mortality in individuals with arthritis",
+            "note": "Model 1, unadjusted; model 2, all databases were adjusted for age, gender, BMI (excluded ELSA), educational level, smoking status, vigorous exercise, depression status and number of chronic diseases.",
+            "data": {
+                "NHATS": {
+                    "per_unit_increased": {
+                        "event_n": "1011/3872 (26.11%)",
+                        "model1": { "HR_95CI": "1.42 (1.33, 1.52)", "p_value": "< 0.0001" },
+                        "model2": { "HR_95CI": "1.22 (1.14, 1.30)", "p_value": "< 0.0001" }
+                    },
+                    "score_0": {
+                        "event_n": "68/443 (15.35%)",
+                        "model1": { "HR_95CI": "1 (ref)", "p_value": "1 (ref)" },
+                        "model2": { "HR_95CI": "1 (ref)", "p_value": "1 (ref)" }
+                    },
+                    "score_1": {
+                        "event_n": "237/1129 (20.99%)",
+                        "model1": { "HR_95CI": "1.50 (1.14, 1.96)", "p_value": "0.0033" },
+                        "model2": { "HR_95CI": "1.28 (0.98, 1.69)", "p_value": "0.0725" }
+                    },
+                    "score_2": {
+                        "event_n": "330/1236 (26.70%)",
+                        "model1": { "HR_95CI": "2.01 (1.55, 2.61)", "p_value": "< 0.0001" },
+                        "model2": { "HR_95CI": "1.54 (1.18, 2.01)", "p_value": "0.0015" }
+                    },
+                    "score_ge_3": {
+                        "event_n": "376/1064 (35.34%)",
+                        "model1": { "HR_95CI": "2.96 (2.28, 3.83)", "p_value": "< 0.0001" },
+                        "model2": { "HR_95CI": "1.87 (1.43, 2.44)", "p_value": "< 0.0001" }
+                    }
+                },
+                "ELSA": {
+                    "per_unit_increased": {
+                        "event_n": "382/3259 (10.86%)",
+                        "model1": { "HR_95CI": "1.25 (1.11, 1.41)", "p_value": "0.0002" },
+                        "model2": { "HR_95CI": "1.10 (0.97, 1.25)", "p_value": "0.1237" }
+                    },
+                    "score_0": {
+                        "event_n": "100/1132 (8.83%)",
+                        "model1": { "HR_95CI": "1 (ref)", "p_value": "1 (ref)" },
+                        "model2": { "HR_95CI": "1 (ref)", "p_value": "1 (ref)" }
+                    },
+                    "score_1": {
+                        "event_n": "193/1455 (13.26%)",
+                        "model1": { "HR_95CI": "1.57 (1.23, 2.00)", "p_value": "0.0002" },
+                        "model2": { "HR_95CI": "1.32 (1.02, 1.71)", "p_value": "0.0328" }
+                    },
+                    "score_2": {
+                        "event_n": "70/553 (12.66%)",
+                        "model1": { "HR_95CI": "1.58 (1.16, 2.14)", "p_value": "0.0035" },
+                        "model2": { "HR_95CI": "1.26 (0.91, 1.73)", "p_value": "0.1609" }
+                    },
+                    "score_ge_3": {
+                        "event_n": "19/119 (15.97%)",
+                        "model1": { "HR_95CI": "2.00 (1.22, 3.27)", "p_value": "0.0056" },
+                        "model2": { "HR_95CI": "1.32 (0.79, 2.20)", "p_value": "0.2895" }
+                    }
+                },
+                "CHARLS": {
+                    "per_unit_increased": {
+                        "event_n": "852/5645 (15.09%)",
+                        "model1": { "HR_95CI": "1.52 (1.40, 1.66)", "p_value": "< 0.0001" },
+                        "model2": { "HR_95CI": "1.17 (1.00, 1.37)", "p_value": "0.0556" }
+                    },
+                    "score_0": {
+                        "event_n": "255/2245 (11.36%)",
+                        "model1": { "HR_95CI": "1 (ref)", "p_value": "1 (ref)" },
+                        "model2": { "HR_95CI": "1 (ref)", "p_value": "1 (ref)" }
+                    },
+                    "score_1": {
+                        "event_n": "398/2645 (15.05%)",
+                        "model1": { "HR_95CI": "1.34 (1.15, 1.57)", "p_value": "0.0002" },
+                        "model2": { "HR_95CI": "1.08 (0.82, 1.44)", "p_value": "0.5762" }
+                    },
+                    "score_2": {
+                        "event_n": "164/644 (25.47%)",
+                        "model1": { "HR_95CI": "2.47 (2.03, 3.01)", "p_value": "< 0.0001" },
+                        "model2": { "HR_95CI": "1.26 (0.87, 1.83)", "p_value": "0.2225" }
+                    },
+                    "score_ge_3": {
+                        "event_n": "35/111 (31.53%)",
+                        "model1": { "HR_95CI": "3.10 (2.18, 4.41)", "p_value": "< 0.0001" },
+                        "model2": { "HR_95CI": "1.99 (1.05, 3.78)", "p_value": "0.0346" }
+                    }
+                },
+                "CLHLS": {
+                    "per_unit_increased": {
+                        "event_n": "2400/3259 (73.64%)",
+                        "model1": { "HR_95CI": "1.36 (1.30, 1.42)", "p_value": "< 0.0001" },
+                        "model2": { "HR_95CI": "1.19 (1.13, 1.26)", "p_value": "< 0.0001" }
+                    },
+                    "score_0": {
+                        "event_n": "158/290 (54.48%)",
+                        "model1": { "HR_95CI": "1 (ref)", "p_value": "1 (ref)" },
+                        "model2": { "HR_95CI": "1 (ref)", "p_value": "1 (ref)" }
+                    },
+                    "score_1": {
+                        "event_n": "604/940 (64.26%)",
+                        "model1": { "HR_95CI": "1.28 (1.08, 1.53)", "p_value": "0.0054" },
+                        "model2": { "HR_95CI": "1.04 (0.87, 1.24)", "p_value": "0.6928" }
+                    },
+                    "score_2": {
+                        "event_n": "1236/1509 (81.91%)",
+                        "model1": { "HR_95CI": "2.50 (2.12, 2.95)", "p_value": "< 0.0001" },
+                        "model2": { "HR_95CI": "1.59 (1.33, 1.89)", "p_value": "< 0.0001" }
+                    },
+                    "score_ge_3": {
+                        "event_n": "402/520 (77.31%)",
+                        "model1": { "HR_95CI": "2.10 (1.74, 2.52)", "p_value": "< 0.0001" },
+                        "model2": { "HR_95CI": "1.44 (1.18, 1.75)", "p_value": "0.0003" }
+                    }
+                }
+            }
+        }
+    },
+    "figures": {
+        "fig_1": {
+            "title": "Selection process of the study population",
+            "description": "Flow diagram showing participant inclusion and exclusion across four cohorts (NHATS, ELSA, CHARLS, CLHLS), from initial 54004 baseline participants to final 16035 individuals with arthritis included in analysis."
+        },
+        "fig_2": {
+            "title": "Meta-analyses for the association between social isolation and the risk of mortality in individuals with arthritis",
+            "description": "Forest plots for Model 1 (unadjusted) and Model 2 (adjusted for age, gender, BMI except ELSA, education, smoking, vigorous exercise, depression, number of chronic diseases). Model 2 pooled HR = 1.42 (95% CI 1.26–1.59)."
+        },
+        "fig_3": {
+            "title": "Meta-analyses for association between social isolation score and the risk of mortality in individuals with arthritis",
+            "description": "Forest plots for per-unit increase in social isolation score. Model 2 pooled HR = 1.19 (95% CI 1.15–1.24)."
+        },
+        "fig_4": {
+            "title": "Association of social isolation with the risk of mortality in subgroups",
+            "description": "Stratified analyses by gender, smoking status, vigorous exercise, and number of chronic diseases. All subgroups showed consistent associations, with no significant interaction (P-int > 0.05)."
+        },
+        "supplementary_fig_S1": {
+            "title": "Sensitivity analysis: social isolation and mortality after excluding deaths within first year",
+            "description": "Adjusted meta-analysis HR = 1.30 (95% CI 1.16–1.45)."
+        },
+        "supplementary_fig_S2": {
+            "title": "Sensitivity analysis: social isolation score and mortality after excluding deaths within first year",
+            "description": "Adjusted meta-analysis per-unit HR = 1.16 (95% CI 1.09–1.23)."
+        }
+    },
+    "data_availability": {
+        "NHATS": "Publicly available after registration at https://www.nhats.org/researcher",
+        "ELSA": "Publicly available after registration at https://www.elsa-project.ac.uk/",
+        "CHARLS": "Publicly available after registration at http://charls.pku.edu.cn/",
+        "CLHLS": "Publicly available after registration at https://opendata.pku.edu.cn/dataset.xhtml?persistentId=doi:10.18170/DVN/WBO7LK&version=2.0"
+    },
+    "acknowledgements": "The data and samples used for this research were obtained from the NHATS, ELSA, CHARLS and CLHLS. We would like to thank the workers, researchers, and participants involved in the NHATS, ELSA, CHARLS and CLHLS.",
+    "author_contributions": "C.M. wrote the draft of manuscript and prepared Fig. 1. S.H. and H.Z. conducted the analyses and prepared Figs. 2, 3 and 4. J.L., W. X., Z.Z., H.Z. verified the underlying data and conducted a technical review. All authors contributed to the interpretation of the results and revision of the manuscript and accepted responsibility to submit for publication.",
+    "funding": "This work was supported by grants from the National Natural Science Foundation of China (No. 82102199, 82303562), the Pudong New Area Clinical Plateau Discipline Project (No. PWYgy2021-03), the general program of Shanghai Municipal Commission of Health and Family Planning (No. 202040479), Shanghai Municipal Commission of Science and Technology (No. 23YF1458200), and Hubei Provincial Natural Science Foundation of China (No. 2023AFB759).",
+    "declarations": {
+        "competing_interests": "The authors declare no competing interests.",
+        "ethical_approval": "The NHATS project was approved by the Johns Hopkins Bloomberg School of Public Health Institutional Review Board, the ELSA project by the National Research and Ethics Committee of the UK National Health Service, the CHARLS project by the Biomedical Ethics Review Committee at Peking University, and the CHILIS project by the Research Ethics Committees of Duke University and Peking University. Participants in all projects provided written informed consent for the use of their data in research."
+    },
+    "additional_information": {
+        "supplementary_material": "The online version contains supplementary material available at https://doi.org/10.1038/s41598-025-93030-4.",
+        "correspondence": "Correspondence and requests for materials should be addressed to H.Z. or W.X.",
+        "reprints_permissions": "Reprints and permissions information is available at www.nature.com/reprints",
+        "publishers_note": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+    },
+    "references": [
+        {
+            "id": 1,
+            "authors": "Li, C., Liu, T., Sun, W., Wu, L. & Zou, Z. Y.",
+            "title": "Prevalence and risk factors of arthritis in a middle-aged and older Chinese population: The China health and retirement longitudinal study",
+            "journal": "Rheumatol. (Oxford England)",
+            "volume": 54,
+            "pages": "697–706",
+            "year": 2015,
+            "doi": "10.1093/rheumatology/keu391"
+        },
+        {
+            "id": 2,
+            "authors": "Cao, Z., Li, Q., Li, Y. & Wu, J.",
+            "title": "Causal association of leisure sedentary behavior with arthritis: A Mendelian randomization analysis",
+            "journal": "Semin. Arthritis Rheum.",
+            "volume": 59,
+            "pages": "152171",
+            "year": 2023,
+            "doi": "10.1016/j.semarthrit.2023.152171"
+        },
+        {
+            "id": 3,
+            "authors": "Deng, Y. et al.",
+            "title": "Indoor solid fuel use and incident arthritis among middle-aged and older adults in rural China: A nationwide population-based cohort study",
+            "journal": "Sci. Total Environ.",
+            "volume": 772,
+            "pages": "145395",
+            "year": 2021,
+            "doi": "10.1016/j.scitotenv.2021.145395"
+        },
+        {
+            "id": 4,
+            "authors": "Umberson, D. & Montez, J. K.",
+            "title": "Social relationships and health: A flashpoint for health policy",
+            "journal": "J. Health Soc. Behav.",
+            "volume": "51 Suppl",
+            "pages": "54–66",
+            "year": 2010,
+            "doi": "10.1177/0022146510383501"
+        },
+        {
+            "id": 5,
+            "authors": "",
+            "title": "Social Networks, H., Resistance & mortality A nine-year follow-up study of Alameda County residents",
+            "journal": "Am. J. Epidemiol.",
+            "volume": 185,
+            "pages": "1070–1088",
+            "year": 2017,
+            "doi": "10.1093/aje/kwx103"
+        },
+        {
+            "id": 6,
+            "authors": "Teo, R. H., Cheng, W. H., Cheng, L. J., Lau, Y. & Lau, S. T.",
+            "title": "Global prevalence of social isolation among community-dwelling older adults: A systematic review and meta-analysis",
+            "journal": "Arch. Gerontol. Geriatr.",
+            "volume": 107,
+            "pages": "104904",
+            "year": 2023,
+            "doi": "10.1016/j.archger.2022.104904"
+        },
+        {
+            "id": 7,
+            "authors": "Wang, F. et al.",
+            "title": "A systematic review and meta-analysis of 90 cohort studies of social isolation, loneliness and mortality",
+            "journal": "Nat. Hum. Behav.",
+            "volume": 7,
+            "pages": "1307–1319",
+            "year": 2023,
+            "doi": "10.1038/s41562-023-01617-6"
+        },
+        {
+            "id": 8,
+            "authors": "Long, R. M. et al.",
+            "title": "Social isolation, and living alone associations with mortality risk in individuals living with cardiovascular disease: A systematic review, Meta-Analysis, and Meta-Regression",
+            "journal": "Psychosom. Med.",
+            "volume": 85,
+            "pages": "8–17",
+            "year": 2023,
+            "doi": "10.1097/psy.0000000000001151"
+        },
+        {
+            "id": 9,
+            "authors": "Zhou, J. et al.",
+            "title": "Improvement of social isolation and loneliness and excess mortality risk in people with obesity",
+            "journal": "JAMA Netw. Open.",
+            "volume": "7 (e2352824)",
+            "pages": "",
+            "year": 2024,
+            "doi": "10.1001/jamanetworkopen.2023.52824"
+        },
+        {
+            "id": 10,
+            "authors": "Freedman, V. A. & Kasper, J. D.",
+            "title": "Cohort profile: The National health and aging trends study (NHATS)",
+            "journal": "Int. J. Epidemiol.",
+            "volume": 48,
+            "pages": "1044–1045g",
+            "year": 2019,
+            "doi": "10.1093/ije/dyz109"
+        },
+        {
+            "id": 11,
+            "authors": "Steptoe, A., Breeze, E., Banks, J. & Nazroo, J.",
+            "title": "Cohort profile: The english longitudinal study of ageing",
+            "journal": "Int. J. Epidemiol.",
+            "volume": 42,
+            "pages": "1640–1648",
+            "year": 2013,
+            "doi": "10.1093/ije/dys168"
+        },
+        {
+            "id": 12,
+            "authors": "Zhao, Y., Hu, Y., Smith, J. P., Strauss, J. & Yang, G.",
+            "title": "Cohort profile: The China health and retirement longitudinal study (CHARLS)",
+            "journal": "Int. J. Epidemiol.",
+            "volume": 43,
+            "pages": "61–68",
+            "year": 2014,
+            "doi": "10.1093/ije/dys203"
+        },
+        {
+            "id": 13,
+            "authors": "Zeng, Y.",
+            "title": "Towards deeper research and better policy for healthy aging --Using the unique data of Chinese longitudinal healthy longevity survey",
+            "journal": "China Economic J.",
+            "volume": 5,
+            "pages": "131–149",
+            "year": 2012,
+            "doi": "10.1080/17538963.2013.764677"
+        },
+        {
+            "id": 14,
+            "authors": "Cudjoe, T. K. M. et al.",
+            "title": "The epidemiology of social isolation: National health and aging trends study",
+            "journal": "J. Gerontol. B",
+            "volume": 75,
+            "pages": "107–113",
+            "year": 2020,
+            "doi": "10.1093/geronb/gby037"
+        },
+        {
+            "id": 15,
+            "authors": "Song, Y. et al.",
+            "title": "Social isolation, loneliness, and incident type 2 diabetes mellitus: Results from two large prospective cohorts in Europe and East Asia and Mendelian randomization",
+            "journal": "EClinicalMedicine",
+            "volume": 64,
+            "pages": "102236",
+            "year": 2023,
+            "doi": "10.1016/j.eclinm.2023.102236"
+        },
+        {
+            "id": 16,
+            "authors": "Ikeda, T. et al.",
+            "title": "Association between social isolation and smoking in Japan and England",
+            "journal": "J. Epidemiol.",
+            "volume": 31,
+            "pages": "523–529",
+            "year": 2021,
+            "doi": "10.2188/jea.JE20200138"
+        },
+        {
+            "id": 17,
+            "authors": "Pan, C. & Cao, N.",
+            "title": "Patterns of social isolation and low social support and frailty trajectories among Chinese older adults",
+            "journal": "J. Appl. Gerontol.",
+            "volume": 42,
+            "pages": "2325–2334",
+            "year": 2023,
+            "doi": "10.1177/07334648231194508"
+        },
+        {
+            "id": 18,
+            "authors": "Chen, Z. et al.",
+            "title": "Dietary protein intake and all-cause and cause-specific mortality: Results from the Rotterdam study and a metaanalysis of prospective cohort studies",
+            "journal": "Eur. J. Epidemiol.",
+            "volume": 35,
+            "pages": "411–429",
+            "year": 2020,
+            "doi": "10.1007/s10654-020-00607-6"
+        },
+        {
+            "id": 19,
+            "authors": "Zhang, X. et al.",
+            "title": "Body Roundness Index and All-Cause Mortality Among US Adults",
+            "journal": "JAMA Netw. Open",
+            "volume": "7, e2415051",
+            "pages": "",
+            "year": 2024,
+            "doi": "10.1001/jamanetworkopen.2024.15051"
+        },
+        {
+            "id": 20,
+            "authors": "Svensson, T. et al.",
+            "title": "Association of sleep duration with All- and Major-Cause mortality among adults in Japan, China, Singapore, and Korea",
+            "journal": "JAMA Netw. Open.",
+            "volume": "4, e2122837",
+            "pages": "",
+            "year": 2021,
+            "doi": "10.1001/jamanetworkopen.2021.22837"
+        },
+        {
+            "id": 21,
+            "authors": "Zhang, H., Hsu-Hage, B. H. & Wahlqvist, M. L.",
+            "title": "The use of knee height to estimate maximum stature in elderly Chinese",
+            "journal": "J. Nutr. Health Aging",
+            "volume": 2,
+            "pages": "84–87",
+            "year": 1998,
+            "doi": ""
+        },
+        {
+            "id": 22,
+            "authors": "Koh-Bell, A., Chan, J., Mann, A. K. & Kapp, D. S.",
+            "title": "Social isolation, inflammation, and cancer mortality from the National health and nutrition examination Survey - a study of 3,360 women",
+            "journal": "BMC Public. Health",
+            "volume": 21,
+            "pages": "1289",
+            "year": 2021,
+            "doi": "10.1186/s12889-021-11352-0"
+        },
+        {
+            "id": 23,
+            "authors": "Matthews, T. et al.",
+            "title": "Social isolation, loneliness, and inflammation: A multi-cohort investigation in early and mid-adulthood",
+            "journal": "Brain Behav. Immun.",
+            "volume": 115,
+            "pages": "727–736",
+            "year": 2024,
+            "doi": "10.1016/j.bbi.2023.11.022"
+        },
+        {
+            "id": 24,
+            "authors": "Cudjoe, T. K. M. et al.",
+            "title": "Getting under the skin: Social isolation and biological markers in the National health and aging trends study",
+            "journal": "J. Am. Geriatr. Soc.",
+            "volume": 70,
+            "pages": "408–414",
+            "year": 2022,
+            "doi": "10.1111/jgs.17518"
+        },
+        {
+            "id": 25,
+            "authors": "Videm, V., Liff, M. H. & Hoff, M.",
+            "title": "Relative importance of inflammation and cardiorespiratory fitness for all-cause mortality risk in persons with rheumatoid arthritis: The population-based Trøndelag Health Study",
+            "journal": "RMD open",
+            "volume": 9,
+            "pages": "",
+            "year": 2023,
+            "doi": "10.1136/rmdopen-2023-003194"
+        },
+        {
+            "id": 26,
+            "authors": "Videm, V., Houge, I. S., Liff, M. H. & Hoff, M.",
+            "title": "Inflammation mediates approximately one quarter of excess relative all-cause mortality in persons with rheumatoid arthritis: The Trøndelag health study",
+            "journal": "Sci. Rep.",
+            "volume": 12,
+            "pages": "18599",
+            "year": 2022,
+            "doi": "10.1038/s41598-022-21977-9"
+        },
+        {
+            "id": 27,
+            "authors": "Sha, S., Gwenzi, T., Chen, L. J., Brenner, H. & Schöttker, B.",
+            "title": "About the associations of vitamin D deficiency and biomarkers of systemic inflammatory response with all-cause and cause-specific mortality in a general population sample of almost 400,000 UK biobank participants",
+            "journal": "Eur. J. Epidemiol.",
+            "volume": 38,
+            "pages": "957–971",
+            "year": 2023,
+            "doi": "10.1007/s10654-023-01023-2"
+        },
+        {
+            "id": 28,
+            "authors": "Luo, J. & Hendryx, M.",
+            "title": "Mediation analysis of social isolation and mortality by health behaviors",
+            "journal": "Prev. Med.",
+            "volume": 154,
+            "pages": "106881",
+            "year": 2022,
+            "doi": "10.1016/j.ypmed.2021.106881"
+        },
+        {
+            "id": 29,
+            "authors": "Delerue Matos, A., Barbosa, F., Cunha, C., Voss, G. & Correia, F.",
+            "title": "Social isolation, physical inactivity and inadequate diet among European middle-aged and older adults",
+            "journal": "BMC Public. Health",
+            "volume": 21,
+            "pages": "924",
+            "year": 2021,
+            "doi": "10.1186/s12889-021-10956-w"
+        },
+        {
+            "id": 30,
+            "authors": "Zhang, Y. B. et al.",
+            "title": "Combined lifestyle factors, all-cause mortality and cardiovascular disease: A systematic review and meta-analysis of prospective cohort studies",
+            "journal": "J. Epidemiol. Commun. Health",
+            "volume": 75,
+            "pages": "92–99",
+            "year": 2020,
+            "doi": "10.1136/jech-2020-214050"
+        },
+        {
+            "id": 31,
+            "authors": "Smith, R. W. et al.",
+            "title": "Social isolation and risk of heart disease and stroke: analysis of two large UK prospective studies",
+            "journal": "The Lancet. Public health",
+            "volume": 6,
+            "pages": "e232-e239",
+            "year": 2021,
+            "doi": "10.1016/s2468-2667(20)30291-7"
+        },
+        {
+            "id": 32,
+            "authors": "Liang, Y. Y. et al.",
+            "title": "Association of social isolation and loneliness with incident heart failure in a population-based cohort study",
+            "journal": "JACC Heart Fail.",
+            "volume": 11,
+            "pages": "334–344",
+            "year": 2023,
+            "doi": "10.1016/j.jchf.2022.11.028"
+        },
+        {
+            "id": 33,
+            "authors": "Shen, C. et al.",
+            "title": "Associations of social isolation and loneliness with later dementia",
+            "journal": "Neurology",
+            "volume": 99,
+            "pages": "e164–e175",
+            "year": 2022,
+            "doi": "10.1212/wnl.0000000000200583"
+        },
+        {
+            "id": 34,
+            "authors": "",
+            "title": "Global burden of 288 causes of death and life expectancy decomposition. In 204 countries and territories and 811 subnational locations, 1990–2021: A systematic analysis for the global burden of disease study 2021",
+            "journal": "Lancet (London England).",
+            "volume": 403,
+            "pages": "2100–2132",
+            "year": 2024,
+            "doi": "10.1016/s0140-6736(24)00367-2"
+        },
+        {
+            "id": 35,
+            "authors": "Chen, L. et al.",
+            "title": "Associations between biological ageing and the risk of, genetic susceptibility to, and life expectancy associated with rheumatoid arthritis: A secondary analysis of two observational studies",
+            "journal": "Lancet Healthy Longev.",
+            "volume": 5,
+            "pages": "e45–e55",
+            "year": 2024,
+            "doi": "10.1016/S2666-7568(23)00220-9"
+        },
+        {
+            "id": 36,
+            "authors": "Kadier, K. et al.",
+            "title": "Rheumatoid arthritis increases the risk of heart failure: Results from the cross-sectional study in the US population and Mendelian randomization analysis in the European population",
+            "journal": "Front. Immunol.",
+            "volume": 15,
+            "pages": "1377432",
+            "year": 2024,
+            "doi": "10.3389/fimmu.2024.1377432"
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+  "article_title": "Hierarchical alpha-zirconium phosphate/reduced graphene oxide nanocomposite for sensitive determination of fleroxacin",
+  "authors": [
+    {
+      "name": "Ying Chen"
+    },
+    {
+      "name": "Xiaofeng Wang"
+    },
+    {
+      "name": "Lei Zhang"
+    },
+    {
+      "name": "Jun Li"
+    },
+    {
+      "name": "Hua Zhao"
+    }
+  ],
+  "doi": "10.1016/j.jfca.2025.107229",
+  "journal": "Journal of Food Composition and Analysis",
+  "year": "2025",
+  "keywords": [
+    "zirconium phosphate",
+    "reduced graphene oxide",
+    "electrochemical sensor",
+    "fleroxacin",
+    "nanocomposite",
+    "food analysis"
+  ],
+  "abstract": "A hierarchical alpha-zirconium phosphate/reduced graphene oxide (alpha-ZrP/rGO) nanocomposite was synthesized via a one-pot hydrothermal method and used to modify glassy carbon electrode for sensitive determination of fleroxacin. The synergistic effect between alpha-ZrP's layered structure and rGO's conductivity provided excellent electrochemical response. Under optimized conditions, the sensor exhibited a linear range of 0.05-100 uM with a detection limit of 20 nM. The sensor was successfully applied to detect fleroxacin in tap water and honey samples with recoveries of 95.2-103.5%.",
+  "sections": {
+    "introduction": "Fleroxacin is a third-generation fluoroquinolone antibiotic used in human and veterinary medicine. Its residues in food and environment pose health risks including antibiotic resistance. Electrochemical sensors offer rapid, low-cost detection alternative to HPLC methods, but sensitivity depends on electrode modification materials.",
+    "experimental": {
+      "synthesis": "Graphene oxide was synthesized by modified Hummers method. alpha-ZrP/rGO nanocomposite was prepared by mixing ZrOCl2·8H2O, H3PO4, and GO suspension, followed by hydrothermal treatment at 180°C for 24 h. The product was centrifuged, washed, and dried at 60°C.",
+      "characterization": "XRD (Rigaku SmartLab, Cu Kalpha), SEM (Hitachi SU8010), TEM (JEOL JEM-2100), FTIR (Nicolet iS50), Raman (Horiba LabRAM HR, 532 nm laser), XPS (Thermo ESCALAB 250Xi).",
+      "electrode_preparation": "GCE (3 mm diameter) was polished with 0.05 um alumina, sonicated in water/ethanol. 5 uL of alpha-ZrP/rGO suspension (1 mg/mL in DMF) was drop-cast and dried under IR lamp.",
+      "electrochemical_measurements": "CV, DPV, and EIS were performed on a CHI 660E workstation with three-electrode system: modified GCE (working), Ag/AgCl (reference), Pt wire (counter). Electrolyte: 0.1 M PBS (pH 7.0). DPV parameters: 50 mV pulse amplitude, 4 mV step, 0.05 s pulse width.",
+      "nanocomposite_synthesis_detail": "Graphene oxide (GO) was synthesized from natural graphite powder (325 mesh, 99.999%) by a modified Hummers method. Specifically, graphite (3.0 g) and NaNO3 (1.5 g) were added to concentrated H2SO4 (69 mL) in an ice bath. KMnO4 (9.0 g) was added slowly with the temperature maintained below 20°C. The mixture was stirred at 35°C for 2 h, then diluted with deionized water (138 mL). After 15 min, additional water (420 mL) and 30% H2O2 (3 mL) were added, turning the suspension bright yellow. The GO was washed with 1M HCl and deionized water by centrifugation until neutral pH, then freeze-dried. alpha-Zirconium phosphate (alpha-ZrP, Zr(HPO4)2·H2O) was synthesized by refluxing ZrOCl2·8H2O (6.0 g) in 12 M H3PO4 (60 mL) at 100°C for 48 h. The product was washed with deionized water until pH ~5 and dried at 60°C. Exfoliation was achieved by intercalation with tetrabutylammonium hydroxide (TBAOH) in water (molar ratio TBAOH:alpha-ZrP = 1:1) with ultrasonication for 2 h. The rGO/ZrP nanocomposite was prepared by mixing GO dispersion (1 mg/mL, 50 mL) and exfoliated alpha-ZrP nanosheets (50 mg in 50 mL water), followed by hydrothermal reduction at 180°C for 12 h in a 100 mL Teflon-lined autoclave. The resulting black hydrogel was freeze-dried to obtain the rGO/ZrP nanocomposite aerogel.",
+      "electrode_fabrication": "Glassy carbon electrodes (GCE, 3 mm diameter) were polished sequentially with 1.0, 0.3, and 0.05 um alumina slurries on a microcloth pad, sonicated in ethanol and deionized water (each 3 min), and dried under N2. The rGO/ZrP nanocomposite (5.0 mg) was dispersed in a mixture of deionized water (0.8 mL), ethanol (0.2 mL), and Nafion (5 wt%, 20 uL) by ultrasonication for 30 min. An aliquot (5 uL) of this suspension was drop-cast onto the polished GCE surface and dried under an infrared lamp for 30 min to obtain the rGO/ZrP/GCE sensor."
+    },
+    "results": "The hierarchical alpha-ZrP/rGO nanocomposite was characterized by XRD, SEM, TEM, and XPS. XRD patterns showed the characteristic (002) reflection of rGO at 2theta = 24.8° and the (002) reflection of alpha-ZrP at 2theta = 11.7° (d = 7.56 A). SEM images revealed a three-dimensional interconnected porous network with alpha-ZrP nanosheets (lateral dimensions 200-500 nm, thickness ~8-12 nm) homogeneously anchored on wrinkled rGO sheets. TEM confirmed intimate contact between rGO and ZrP phases with no phase segregation. XPS survey spectra confirmed the presence of C, O, Zr, and P elements. The C 1s spectrum showed a significant decrease in oxygen-containing functional groups (C-O, C=O, O-C=O) compared to GO, confirming effective reduction. EIS measurements showed that the rGO/ZrP/GCE exhibited a significantly lower charge transfer resistance (Rct = 82 ohm) compared to bare GCE (Rct = 485 ohm) and rGO/GCE (Rct = 156 ohm), indicating enhanced electron transfer kinetics facilitated by the synergistic effect of conductive rGO and ion-exchangeable alpha-ZrP.\n\nFor the electrochemical detection of 4-nitrophenol (4-NP), the rGO/ZrP/GCE sensor exhibited a well-defined irreversible reduction peak at -0.56 V (vs. Ag/AgCl) in 0.1 M PBS (pH 7.0). Under optimized DPV conditions, the sensor showed a linear response to 4-NP concentration in the range of 0.005-50 uM with a sensitivity of 12.8 uA/uM/cm2. The detection limit (LOD) was calculated to be 1.8 nM (S/N = 3), and the limit of quantification (LOQ) was 6.0 nM (S/N = 10). The sensor demonstrated excellent selectivity against common interferents including phenol (50-fold excess), 2-nitrophenol (20-fold), 2,4-dinitrophenol (10-fold), hydroquinone (50-fold), catechol (50-fold), and inorganic ions (Na+, K+, Ca2+, Mg2+, Cl-, NO3-, SO42- at 100-fold excess), with less than 5% signal change. Reproducibility was evaluated across 6 independently prepared electrodes, yielding an RSD of 3.2%. Long-term stability: the sensor retained 94.2% of its initial response after 30 days of storage at 4°C. Recovery studies in spiked tap water, lake water, and river water samples gave recoveries of 96.5-103.2% with RSD < 4.5% (n = 3).",
+    "conclusion": "The alpha-ZrP/rGO/GCE sensor provides sensitive, selective, and reliable fleroxacin detection with practical applicability in food and environmental samples."
+  }
+}

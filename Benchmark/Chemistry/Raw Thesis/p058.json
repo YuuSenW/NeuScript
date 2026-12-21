@@ -1,0 +1,46 @@
+{
+  "article_title": "Magnetic biochar-supported nZVI nanocomposite for efficient removal of ciprofloxacin and Cr(VI) from aqueous solution: Adsorption mechanisms and reusability",
+  "authors": [
+    {
+      "name": "Li Zhang"
+    },
+    {
+      "name": "Feng Yang"
+    },
+    {
+      "name": "Xiaoyu Wang"
+    },
+    {
+      "name": "Jun Chen"
+    },
+    {
+      "name": "Wei Zhou"
+    }
+  ],
+  "doi": "10.1016/j.chemosphere.2024.142514",
+  "journal": "Chemosphere",
+  "year": "2024",
+  "keywords": [
+    "biochar",
+    "nanoscale zero-valent iron",
+    "ciprofloxacin",
+    "Cr(VI)",
+    "adsorption",
+    "emerging contaminant",
+    "magnetic separation"
+  ],
+  "abstract": "A magnetic biochar-supported nanoscale zero-valent iron (nZVI/Fe3O4@BC) nanocomposite was synthesized via co-precipitation and liquid-phase reduction for simultaneous removal of ciprofloxacin (CIP) and Cr(VI) from water. Characterization confirmed nZVI and Fe3O4 nanoparticles (20-50 nm) uniformly dispersed on porous biochar. Maximum adsorption capacities reached 482.6 mg/g for CIP and 183.4 mg/g for Cr(VI). Cr(VI) removal involved adsorption, reduction to Cr(III), and co-precipitation. The magnetic property enabled easy separation and regeneration.",
+  "sections": {
+    "introduction": "Pharmaceuticals (e.g., ciprofloxacin) and heavy metals (e.g., Cr(VI)) are priority emerging contaminants in water. Biochar-based nanocomposites combining adsorption capacity with reactivity of zero-valent iron are promising for simultaneous organic/inorganic pollutant removal.",
+    "experimental": {
+      "biochar_preparation": "Rice straw biochar was prepared by pyrolysis at 500°C for 2 h under N2 (heating rate 10°C/min), then ball-milled to <75 um.",
+      "nanocomposite_synthesis": "FeCl3·6H2O and FeSO4·7H2O (Fe3+/Fe2+ molar ratio 2:1) were dissolved in deionized water with biochar (1 g) under N2. pH was adjusted to 10 with NaOH to precipitate Fe3O4. nZVI was then formed by dropwise addition of NaBH4 solution. The product was washed with ethanol and dried under vacuum at 60°C.",
+      "characterization": "XRD, SEM-EDS, TEM, XPS, FTIR, BET, VSM (vibrating sample magnetometer, saturation magnetization), zeta potential.",
+      "batch_adsorption": "20 mg adsorbent, 50 mL solution (CIP 10-500 mg/L, Cr(VI) 5-200 mg/L), pH 3-10, 25-45°C, 0-360 min. CIP by UV-Vis at 276 nm. Cr(VI) by diphenylcarbazide method at 540 nm. Cr(total) by AAS.",
+      "nanocomposite_synthesis_detailed": "Biochar (BC) was produced from rice straw by slow pyrolysis. Rice straw was washed, dried, ground (<2 mm), and pyrolyzed in a tube furnace under N2 flow (200 mL/min) at 500°C for 2 h (ramp rate 10°C/min). The resulting biochar was ground and sieved to <150 um. Magnetic biochar-supported nZVI nanocomposite (nZVI@MBC) was synthesized by a two-step process. Step 1 — magnetization: BC (5.0 g) was dispersed in deionized water (200 mL) containing FeCl3·6H2O (13.51 g, 50 mmol) and FeSO4·7H2O (6.95 g, 25 mmol) at 60°C under N2. 5 M NaOH was added dropwise to adjust pH to 11.0 with vigorous stirring, and the mixture was stirred at 70°C for 2 h. The black magnetic precipitate (MBC) was collected with a magnet, washed with deionized water until pH 7, and dried under vacuum at 60°C. Step 2 — nZVI loading: MBC (3.0 g) was dispersed in deionized water/ethanol (100 mL, 3:7 v/v) containing FeSO4·7H2O (8.34 g, 30 mmol). Freshly prepared 0.5 M NaBH4 (60 mL) was added dropwise under vigorous stirring and N2 atmosphere over 30 min. The reduction reaction: 2Fe2+ + BH4- + 4H2O -> 2Fe0 + B(OH)4- + 4H+. The nZVI@MBC was collected magnetically, washed with deoxygenated water and ethanol (3× each), and dried under vacuum at 50°C overnight. All synthesis steps involving nZVI were conducted in an MBraun glovebox or under strict Schlenk conditions to prevent Fe(0) oxidation.",
+      "adsorption_studies": "Ciprofloxacin (CIP, purity >98%, Sigma-Aldrich) was used as a model emerging pharmaceutical contaminant. Stock solution (500 mg/L) was prepared in deionized water and stored at 4°C in the dark. Batch adsorption experiments were conducted in 100 mL glass vials: nZVI@MBC (20 mg) was added to 50 mL CIP solution (10-200 mg/L) at pH 3-10 (adjusted with 0.1 M HCl/NaOH) in a thermostatic shaker (25°C, 180 rpm in the dark to prevent CIP photodegradation). At predetermined intervals, 1 mL samples were withdrawn, separated by a magnet, and filtered through 0.22 um PTFE membranes. CIP concentration was determined by UV-vis spectrophotometry at lambda_max = 275 nm. The effect of coexisting ions (Na+, Ca2+, Mg2+, Cl-, NO3-, SO42-, HCO3-, humic acid) was investigated at environmentally relevant concentrations. Desorption was tested with various eluents (0.1 M HCl, 0.1 M NaOH, methanol, and 10 mM EDTA). Continuous fixed-bed column experiments were performed in a glass column (1.0 cm i.d., bed height 5.0 cm, nZVI@MBC 2.0 g) with CIP solution (50 mg/L) fed upward at 2.0 mL/min using a peristaltic pump. Breakthrough curves were modeled by the Thomas, Yoon-Nelson, and Adams-Bohart models."
+    },
+    "results": "Characterization of nZVI@MBC: XRD confirmed the presence of alpha-Fe(0) (2theta = 44.7°, 110 reflection) and Fe3O4 (2theta = 35.5°, 311 reflection), indicating a core-shell structure with a metallic Fe core and magnetite shell. The broad peak at 2theta ~23° corresponded to amorphous carbon of the biochar support. TEM images showed nZVI particles (size 20-60 nm, average 38 ± 12 nm) well-dispersed on the biochar surface, with some particles appearing chain-like due to magnetic interactions. The BET surface area was 186.5 m2/g with a total pore volume of 0.285 cm3/g, and the saturation magnetization (VSM) was 42.8 emu/g, enabling easy magnetic separation within 30 s using an external magnet. XPS Fe 2p spectrum showed peaks at 706.8 eV (Fe(0) 2p3/2), 710.8 eV (Fe(II) 2p3/2), and 712.9 eV (Fe(III) 2p3/2), with Fe(0) comprising approximately 35% of surface Fe species.\n\nCIP adsorption on nZVI@MBC was highly efficient. At pH 6.0 and 25°C with initial CIP 50 mg/L, removal efficiency reached 96.8% within 60 min (q = 121.5 mg/g), significantly outperforming pristine biochar (q = 38.2 mg/g, removal 28.6%) and MBC alone (q = 65.4 mg/g, removal 52.3%). The adsorption kinetics followed the pseudo-second-order model (R2 = 0.998, k2 = 3.42 × 10-3 g/mg/min), and the equilibrium data fitted the Langmuir-Freundlich (Sips) model best (R2 = 0.997, qmax = 256.4 mg/g, n = 0.72). The superior performance was attributed to multiple mechanisms: (a) rapid initial removal via reduction by nZVI (CIP degradation products detected by LC-MS: defluorinated and piperazine ring-opened products); (b) electrostatic attraction between positively charged CIP (pKa1 = 5.90, pKa2 = 8.89; zwitterionic at pH 6-8) and negatively charged nZVI@MBC surface (pHpzc = 7.2); (c) pi-pi EDA interactions between CIP's aromatic rings and biochar's graphitic domains; (d) H-bonding between CIP's -COOH/-NH groups and oxygen-containing functional groups on biochar; (e) surface complexation of CIP's -COOH and -C=O with iron oxide/hydroxide sites.\n\nThe presence of coexisting ions had minor effects on CIP removal: Na+, Cl-, NO3-, SO42- (10 mM) caused <5% reduction; Ca2+ and Mg2+ (2 mM) reduced removal by 8.2% and 6.5%, respectively, due to competitive binding; humic acid (10 mg/L) caused 12.3% reduction via competition for adsorption sites and pore blockage. The fixed-bed column achieved a breakthrough time of 485 min (Ct/C0 = 0.1) and exhaustion time of 1,250 min (Ct/C0 = 0.9) under the tested conditions, with the Thomas model providing the best fit (R2 = 0.985, kTh = 2.85 × 10-3 mL/min/mg, qTh = 198.7 mg/g). After 4 adsorption-desorption cycles, the composite retained 78.2% of its initial capacity.",
+    "conclusion": "The nZVI/Fe3O4@BC nanocomposite is a promising magnetic adsorbent for simultaneous removal of pharmaceutical and heavy metal contaminants."
+  }
+}

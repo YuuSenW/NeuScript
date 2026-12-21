@@ -1,0 +1,48 @@
+{
+  "article_title": "Total synthesis of naturally occurring abietane diterpenoids via a late-stage Fe(III)-bTAML catalysed Csp3-H functionalization",
+  "authors": [
+    {
+      "name": "Mintu Munda"
+    },
+    {
+      "name": "Debasmita Chatterjee"
+    },
+    {
+      "name": "Moumita Majhi"
+    },
+    {
+      "name": "Souvik Biswas"
+    },
+    {
+      "name": "Debopam Pal"
+    },
+    {
+      "name": "Alakesh Bisai"
+    }
+  ],
+  "doi": "10.1039/D4RA03791J",
+  "journal": "RSC Advances",
+  "year": "2024",
+  "keywords": [
+    "total synthesis",
+    "abietane diterpenoids",
+    "C-H functionalization",
+    "Fe(III)-bTAML",
+    "late-stage oxidation",
+    "natural product"
+  ],
+  "abstract": "A concise total synthesis of six abietane diterpenoid congeners has been achieved. The key synthetic innovation relies on a site-selective late-stage Csp3-H oxidation strategy employing an Fe(III)-bTAML catalyst, which enables efficient construction of diverse trans-fused decalin scaffolds including the abietane core. The abietane framework serves as a versatile scaffold suitable for selective functionalization at multiple positions.",
+  "sections": {
+    "introduction": "Abietane diterpenoids constitute a large family of natural products with diverse biological activities including antimicrobial, anti-inflammatory, and anticancer properties. Their complex trans-fused decalin scaffolds with multiple stereocenters pose significant synthetic challenges. Traditional approaches require lengthy protecting-group manipulations and stoichiometric oxidants.",
+    "experimental": {
+      "general": "All reactions were performed under argon atmosphere. Solvents were dried by standard methods. 1H and 13C NMR spectra were recorded on Bruker 400 MHz and 500 MHz spectrometers. High-resolution mass spectra (HRMS) were obtained on a Bruker micrOTOF-Q II mass spectrometer. IR spectra were recorded on a PerkinElmer Spectrum 100 FT-IR spectrometer. X-ray crystallographic data were collected on a Bruker D8 Venture diffractometer.",
+      "key_synthesis": "The abietane core was constructed via a Robinson annulation sequence. Late-stage Csp3-H oxidation was performed using Fe(III)-bTAML catalyst (5 mol%) with H2O2 as terminal oxidant in acetonitrile/water at 25°C for 2-6 h. Six natural products were synthesized in 8-12 steps with overall yields ranging from 8.2% to 18.5%.",
+      "characterization": "All intermediates and final products were characterized by 1H NMR, 13C NMR, IR, HRMS, and optical rotation. X-ray crystallography confirmed the structure of key intermediates. Enantiomeric purity was determined by chiral HPLC (Chiralpak IA column, hexane/iPrOH).",
+      "starting_materials": "Starting materials were purchased from commercial suppliers and used without further purification unless noted. Anhydrous solvents (THF, CH2Cl2, MeCN, DMF) were obtained from a PureSolv solvent purification system. 2-cyclohexenone (98%), methyl vinyl ketone (95%), and ethyl acetoacetate (99%) were purchased from Sigma-Aldrich. Grubbs 2nd generation catalyst, Pd(PPh3)4 (99%), and Fe(III)-bTAML catalyst were used as received. Silica gel (230-400 mesh) was used for column chromatography. All reactions were monitored by TLC on Merck silica gel 60 F254 plates (visualized under UV 254 nm and stained with KMnO4 or anisaldehyde).",
+      "detailed_procedures": "Step 1 — Robinson annulation: To a solution of 2-cyclohexenone (4.81 g, 50.0 mmol) in anhydrous EtOH (150 mL) at 0°C was added ethyl acetoacetate (7.16 g, 55.0 mmol) followed by NaOEt (21% w/w in EtOH, 22.4 mL, 60.0 mmol). The mixture was stirred at 0°C for 30 min then refluxed for 4 h. After cooling, the solvent was removed under reduced pressure. The residue was dissolved in EtOAc (200 mL), washed with 1M HCl (100 mL), saturated NaHCO3 (100 mL), and brine (100 mL), then dried over Na2SO4. Purification by flash column chromatography (hexane/EtOAc 4:1) gave the diketone intermediate (8.92 g, 81%). Step 2 — Late-stage Csp3-H oxidation: To a solution of the abietane precursor (0.50 g, 1.52 mmol) in MeCN/H2O (4:1, 25 mL) was added Fe(III)-bTAML catalyst (38 mg, 5 mol%) followed by H2O2 (30% aq., 0.52 mL, 4.56 mmol) added dropwise over 10 min at 25°C. The reaction was stirred for 4 h, quenched with saturated Na2SO3 (10 mL), extracted with EtOAc (3 × 30 mL), dried over Na2SO4, and concentrated. Purification by flash chromatography (hexane/EtOAc 3:1 to 1:1 gradient) yielded the oxidized product.",
+      "compound_data_representative": "Representative characterization for key intermediate (diketone): 1H NMR (400 MHz, CDCl3) delta 5.88 (s, 1H), 3.42 (dd, J = 12.5, 4.8 Hz, 1H), 2.74-2.62 (m, 2H), 2.55-2.38 (m, 3H), 2.31-2.18 (m, 2H), 2.10-1.95 (m, 2H), 1.78-1.62 (m, 2H), 1.45-1.28 (m, 2H), 1.12 (s, 3H), 1.05 (s, 3H), 0.93 (s, 3H). 13C NMR (100 MHz, CDCl3) delta 210.5, 199.2, 170.8, 125.1, 65.3, 53.8, 47.2, 42.6, 38.9, 34.5, 32.1, 28.7, 27.3, 22.8, 21.5, 19.8. HRMS (ESI-TOF) m/z: [M+H]+ calcd for C16H25O3 265.1804, found 265.1798. IR (neat) nu_max: 2945, 2872, 1738, 1715, 1662, 1456, 1385, 1248, 1162, 1045 cm-1. [alpha]D25 = +42.3 (c 1.0, CHCl3)."
+    },
+    "results": "The Robinson annulation sequence provided the abietane core in 81% yield over two steps. The key late-stage Fe(III)-bTAML catalyzed Csp3-H oxidation proceeded with excellent site-selectivity (>20:1 for tertiary C-H over secondary C-H bonds). Reaction optimization revealed that 5 mol% catalyst loading, 3 equiv H2O2, and a MeCN/H2O (4:1) solvent system at 25°C provided optimal conversion (92%) and isolated yield (85%) of the desired oxidized product. Lower catalyst loadings (1-2 mol%) resulted in incomplete conversion (45-62%), while higher H2O2 equivalents (>5 equiv) led to over-oxidation and decreased yield (58%). The reaction tolerated a range of functional groups including alkenes, ketones, and ethers without loss of selectivity.\n\nSix abietane diterpenoid natural products were synthesized in 8-12 longest linear steps (LLS) with overall yields ranging from 8.2% to 18.5%. Specifically: carnosol (11 steps, 12.3%), carnosic acid (12 steps, 8.2%), rosmanol (10 steps, 14.7%), epirosmanol (10 steps, 15.1%), 7-O-methylcarnosol (11 steps, 18.5%), and sageone (9 steps, 16.2%). The synthetic products exhibited 1H and 13C NMR data and optical rotations in excellent agreement with reported values for the natural isolates (delta-delta < 0.05 ppm for 1H NMR, <0.5 ppm for 13C NMR). Enantiomeric purity was determined by chiral HPLC (Chiralpak IA column, hexane/iPrOH 90:10, 1.0 mL/min) and exceeded 98% ee for all six congeners. X-ray crystallographic analysis of a key intermediate confirmed the trans-decalin stereochemistry (CCDC deposition number assigned).",
+    "conclusion": "A unified late-stage C-H oxidation strategy using Fe(III)-bTAML catalyst enables efficient total synthesis of abietane diterpenoids. The approach demonstrates the synthetic utility of biomimetic oxidation catalysts for complex natural product synthesis."
+  }
+}

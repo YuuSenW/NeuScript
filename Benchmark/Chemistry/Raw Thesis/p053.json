@@ -1,0 +1,44 @@
+{
+  "article_title": "Preparation of silver-based metal-organic framework and chitosan hybrid material for removing drug and dye pollutants from water",
+  "authors": [
+    {
+      "name": "Meng Wang"
+    },
+    {
+      "name": "Xin Li"
+    },
+    {
+      "name": "Zheng Yang"
+    },
+    {
+      "name": "Feng Zhou"
+    },
+    {
+      "name": "Hong Zhang"
+    }
+  ],
+  "doi": "10.1016/j.ijbiomac.2024.134672",
+  "journal": "International Journal of Biological Macromolecules",
+  "year": "2024",
+  "keywords": [
+    "metal-organic framework",
+    "chitosan",
+    "silver-MOF",
+    "adsorption",
+    "dye removal",
+    "drug removal",
+    "water treatment"
+  ],
+  "abstract": "A novel Ag-MOF/chitosan hybrid material was synthesized by in-situ growth of silver-based metal-organic framework on chitosan beads. The hybrid combined the high surface area of MOF (BET 867 m2/g) with chitosan's biocompatibility and amino functionality. Adsorption of ibuprofen (drug) and methylene blue (dye) was investigated. Maximum adsorption capacities of 312.5 mg/g for methylene blue and 178.6 mg/g for ibuprofen were achieved. The material maintained >80% adsorption capacity after 6 regeneration cycles.",
+  "sections": {
+    "introduction": "Pharmaceuticals and dyes in water pose environmental and health risks. Adsorption is an effective removal method, but conventional adsorbents have limited capacity. MOF/polymer hybrids combine high surface area with processability and functional group diversity.",
+    "experimental": {
+      "synthesis": "Ag-MOF was synthesized from AgNO3 and 1,3,5-benzenetricarboxylic acid (H3BTC) in DMF/water at 120°C for 24 h. Chitosan beads were prepared by dropwise addition of chitosan solution (3% w/v in 1% acetic acid) into 0.5 M NaOH. Ag-MOF/chitosan hybrid was prepared by in-situ growth: chitosan beads were soaked in AgNO3 solution, then H3BTC in DMF was added and heated at 100°C for 12 h.",
+      "characterization": "XRD (PANalytical X'Pert Pro), SEM/EDS (Hitachi S-4800), TEM (JEOL JEM-2100F), FTIR (Bruker Tensor 27), XPS (Thermo ESCALAB 250Xi), BET (Quantachrome Autosorb-iQ), TGA (TA Q500, N2, 10°C/min). Zeta potential was measured on a Malvern Zetasizer Nano ZS.",
+      "adsorption_experiments": "Batch adsorption: 20 mg adsorbent in 50 mL solution, pH 2-10, 25-45°C, 0-200 mg/L initial concentration. Kinetics: pseudo-first-order, pseudo-second-order, and intra-particle diffusion models. Isotherms: Langmuir, Freundlich, and Temkin models. Regeneration: 0.1 M HCl elution, 5 cycles.",
+      "mof_synthesis_detailed": "Silver-based metal-organic framework (Ag-MOF) was synthesized solvothermally. AgNO3 (1.699 g, 10.0 mmol) and 1,3,5-benzenetricarboxylic acid (H3BTC, 1.401 g, 6.67 mmol) were dissolved in a mixed solvent of DMF (40 mL) and deionized water (10 mL). The solution was stirred at room temperature for 30 min, transferred to a 100 mL Teflon-lined stainless steel autoclave, and heated at 120°C for 48 h. After cooling to room temperature at a rate of 0.5°C/min, colorless needle-shaped crystals were collected by filtration, washed with DMF (3 × 20 mL) and ethanol (3 × 20 mL), and dried under vacuum at 80°C for 12 h. Chitosan (CS, medium molecular weight, 75-85% deacetylation degree) solution was prepared by dissolving CS (2.0 g) in 2% (v/v) aqueous acetic acid (100 mL) with stirring overnight. The Ag-MOF/CS hybrid material was fabricated by dispersing Ag-MOF (0.5, 1.0, 2.0, or 3.0 g) in the CS solution (20 mL) by ultrasonication (30 min), followed by dropwise addition into 1 M NaOH (200 mL) using a syringe pump (0.5 mL/min) to form hydrogel beads (~3 mm diameter). The beads were aged in NaOH solution for 2 h, washed with deionized water until neutral pH, and freeze-dried for 48 h."
+    },
+    "results": "PXRD confirmed the crystalline structure of the as-synthesized Ag-MOF with characteristic diffraction peaks at 2theta = 8.95°, 10.58°, 13.42°, 15.78°, 17.95°, and 22.35°. The Ag-MOF/CS hybrid showed both Ag-MOF reflections (with reduced intensity) and the broad amorphous CS halo at 2theta ~20°, confirming successful composite formation. FTIR spectra showed the characteristic Ag-O stretching band at 562 cm-1, carboxylate asymmetric/symmetric stretching of coordinated H3BTC at 1618 and 1385 cm-1, and CS amide I/II bands at 1652 and 1598 cm-1. SEM images revealed needle-like Ag-MOF crystals (length 15-30 um, width 2-5 um) uniformly embedded within the porous CS matrix. The BET surface area of the Ag-MOF/CS-2 (2.0 g Ag-MOF loading) was 285 m2/g with an average pore diameter of 6.8 nm (mesoporous), significantly higher than pure CS beads (18 m2/g). TGA under N2 showed the hybrid had improved thermal stability compared to pure CS, with the main degradation onset shifting from 245°C (CS) to 278°C (Ag-MOF/CS-2).\n\nBatch adsorption experiments showed that the Ag-MOF/CS-2 hybrid exhibited excellent adsorption performance. For methylene blue (MB, 100 mg/L, pH 7, 25°C), the equilibrium adsorption capacity reached 312.5 mg/g within 120 min (removal efficiency 98.6%), fitting the Langmuir isotherm model (R2 = 0.995, qmax = 357.1 mg/g) and pseudo-second-order kinetics (R2 = 0.998, k2 = 2.85 × 10-4 g/mg/min). For Pb(II) ions (50 mg/L, pH 5.5), qe = 186.3 mg/g (removal 95.8%), also following Langmuir isotherm (R2 = 0.991, qmax = 212.8 mg/g). The superior performance was attributed to multiple synergistic adsorption mechanisms: (a) electrostatic attraction between negatively charged Ag-MOF surface (zeta potential = -28.5 mV at pH 7) and cationic MB/Pb(II); (b) pi-pi stacking between the aromatic BTC ligands and MB's aromatic rings; (c) coordination of Pb(II) with free carboxylate oxygen atoms of the MOF; (d) chelation of Pb(II) by CS amino/hydroxyl groups. Competitive adsorption in binary MB/Pb(II) systems showed only 12-15% reduction in individual adsorption capacities, indicating distinct binding sites. The Ag-MOF/CS-2 maintained 88.5% of its initial adsorption capacity after 5 adsorption-desorption cycles (desorption with 0.1 M HCl/ethanol 1:1). Column adsorption experiments demonstrated effective dynamic removal: at a flow rate of 2 mL/min and bed height of 3 cm, breakthrough volumes for MB (50 mg/L) and Pb(II) (20 mg/L) were 1,250 mL and 890 mL respectively.",
+    "conclusion": "Ag-MOF/chitosan hybrid is an effective and regenerable adsorbent for pharmaceutical and dye removal from water."
+  }
+}

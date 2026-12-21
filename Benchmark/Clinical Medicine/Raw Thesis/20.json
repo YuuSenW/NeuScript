@@ -1,0 +1,603 @@
+{
+    "basic_info": {
+        "title": "Effect of diabetes mellitus type 2 and sulfonylurea on colorectal cancer development: a case-control study",
+        "journal": "BMC Gastroenterology",
+        "year": 2024,
+        "volume": 24,
+        "article_number": 382,
+        "doi": "10.1186/s12876-024-03477-4",
+        "received_date": "2024-06-30",
+        "accepted_date": "2024-10-23",
+        "published_date": "2024-10-28",
+        "authors": [
+            "Mohammad Rezazadeh",
+            "Shahram Agah",
+            "Amirreza Kamyabi",
+            "Abolfazl Akbari",
+            "Ramtin Ghamkhari Pisheh",
+            "Amirhossein Eshraghi",
+            "Alireza Babakhani",
+            "Alireza Ahmadi",
+            "Melika Paseban",
+            "Parnian Heidari",
+            "Ilia Shirinkam",
+            "Amirabbas Mehrdad"
+        ],
+        "corresponding_author": "Shahram Agah",
+        "corresponding_email": "Agah.sh@lums.ac.ir",
+        "affiliations": {
+            "1": "Student Research Committee, Faculty of Medicine, Iran University of Medical Sciences, Tehran, Iran",
+            "2": "Colorectal Research Center, Iran University of Medical Sciences, Tehran, Iran",
+            "3": "Student Research Committee, Shahid Beheshti University of Medical Sciences, Tehran, Iran"
+        },
+        "ethics_code": "IR.IUMS.REC.1402.671",
+        "reporting_guideline": "STROBE (Strengthening the Reporting of Observational Studies in Epidemiology)",
+        "open_access": true,
+        "license": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License"
+    },
+    "abstract": "Background and aims: Colorectal cancer (CRC) is a significant global health concern, with studies estimating a rise in new cases to 2.5 million by 2035. Type 2 diabetes (T2D) is also a growing issue, with an estimated 642 million adults affected by 2040. However, the relationship between T2D, its medications, and CRC remains unclear. Materials and methods: This case-control study includes 810 controls without CRC and 684 cases with CRC admitted to Rasoul-Akram and Firouzgar Hospitals from September 2019 to 2023. Adjusted and unadjusted odds ratios (OR) were calculated to investigate the effect of T2D and sulfonylurea consumption on the chance of CRC development, using univariate and multivariate logistic regression analyses. The relationship between T2D and the clinicopathological features of the tumor was investigated. Results: The results show that the effect of T2D on CRC is significant based on unadjusted OR (OR = 1.39, 95% CI = 1.07, 1.81) and insignificant in adjusted OR (OR = 0.67, 95% CI = 0.37, 1.20). The effect of sulfonylurea consumption on CRC was significant in both unadjusted (OR = 2.39, 95% CI = 1.40, 4.09) and adjusted ORs (OR = 2.35, 95% CI = 1.12, 4.91). All analyses related to the relationship between T2D and tumor clinicopathological characteristics were insignificant. Conclusion: This study found an insignificant association between type 2 diabetes and the chance of CRC development in an adjusted state. Sulfonylurea consumption was also associated with a higher chance of CRC development among patients with T2D. These findings have implications for clinical practice and public health strategies in CRC prevention for patients with T2D.",
+    "keywords": [
+        "Colorectal neoplasms",
+        "Type 2 diabetes",
+        "Sulfonylurea"
+    ],
+    "abbreviations": {
+        "CRC": "Colorectal cancer",
+        "T2D": "Type 2 diabetes",
+        "OR": "Odds ratio",
+        "CI": "Confidence interval",
+        "STROBE": "Strengthening the Reporting of Observational Studies in Epidemiology",
+        "TNM": "Tumor Node Metastasis",
+        "AJCC": "American Joint Committee on Cancer",
+        "BMI": "Body mass index",
+        "CKB": "China Kadoorie Biobank",
+        "HbA1c": "Glycated hemoglobin"
+    },
+    "main_text": {
+        "introduction": "Colorectal cancer (CRC) is the third most common form of cancer globally. It holds the position of the second-highest contributor to cancer-related deaths. Studies suggest that the number of new cases of CRC will escalate to 2.5 million worldwide by the year 2035. Known risk factors for this neoplasm include excessive red and processed meat consumption, high alcohol intake, being overweight, and having a family history of CRC. On the other hand, physical activity, regular consumption of aspirin, use of statins, and having a diet rich in fiber, especially vegetables and fruits, can play a protective role against this disease.\n\nType 2 diabetes (T2D) is characterized by an insufficient production of insulin. It happens due to dysfunction in pancreatic beta cells and resistance to insulin in target tissues. By 2040, it is estimated that approximately 642 million adults worldwide will be affected by diabetes mellitus. Effective management of this condition involves a combination of lifestyle adjustments and pharmacological interventions. Many patients with T2D prefer to take oral drugs rather than have regular insulin injections. Notable studies have highlighted the effectiveness of oral options such as metformin, thiazolidinediones, and sulfonylureas. In this article, the focus will specifically be on sulfonylureas. Sulfonylureas are currently used in daily practice due to their safety and positive effects in cardiovascular and renal diseases. They reduce HbA1c by approximately 1.5–1.6%, which is even more effective than new-generation drugs. Sulfonylurea compounds act through several key mechanisms: 1) increasing or accelerating insulin secretion; 2) increasing tissue sensitivity to insulin; and 3) increasing the availability of insulin by reducing the hepatic extraction of secreted insulin.\n\nThere are inconsistencies regarding the relationship between T2D and CRC. Some studies have shown that T2D is associated with an increased risk of CRC development. Others have concluded that the two have no significant relationship. This discrepancy in the results indicates the need for further studies. Also, diabetes medications are implicated in the chance of developing CRC. Previous studies indicate that insulin use may increase this chance. Meanwhile, metformin and thiazolidinediones may have a protective effect. There is a lack of research on the potential link between sulfonylureas and CRC. As a result, there is still uncertainty surrounding the impact of diabetes medications on CRC. On the other hand, these associations have never been considered in the Iranian population.\n\nAccording to the contradictory results mentioned and the importance of knowing the risk factors of CRC as one of the deadliest cancers, it is necessary to conduct this study. Understanding CRC risk factors aids in prevention, early detection, and tailored screening strategies, ultimately improving outcomes, guiding lifestyle choices, and increasing awareness for at-risk populations. The present study aimed to determine the exact association between T2D and sulfonylureas consumption with the chance of CRC development.",
+        "methods": {
+            "study_design_and_setting": "This case-control study was conducted in Rasoul-Akram and Firouzgar Hospitals, Tehran, Iran. It was approved by the Iran University of Medical Sciences research committee with the ethics code: IR.IUMS.REC.1402.671. The study followed the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) reporting guideline for case-control studies. To avoid selection bias, the required information was extracted from two independent hospitals and through the medical records registered over a period of four years.",
+            "study_participants": "Case and control participants were respectively patients with CRC and hospitalized patients without CRC from September 2019 to 2023 and over 45 years old.\n\nThe exclusion criteria for cases and controls were as follows:\n1) History of cancer in first-order family\n2) Lack of definitive diagnosis in biopsy\n3) Having inflammatory bowel disease\n4) Having Familial Adenomatous Polyposis Syndrome or Lynch Syndrome\n5) History of any neoplastic disease\n\nThe absence of CRC in the controls was confirmed according to the history of the patients and if they had negative colonoscopy results.",
+            "sampling_and_data_collection": "By using simple random selection, 854 patients who met the specified criteria for potentially desirable cases were chosen. Following the application of exclusion criteria, 409 male and 275 female patients were among the 684 eligible cases.\n\nUsing the specified criteria, 841 patients were selected by simple random selection as potentially desirable controls. After applying exclusion criteria, 810 people (631 male and 179 female) were qualified as the control group.\n\nSulfonylurea drugs that were used included Glibenclamide and Gliclazide. CRC stage (according to pTNM AJCC 8th edition), tumor location (proximal, distal, rectosigmoid, and total; which means being in more than 2 of the 3 locations mentioned), grade of the tumor (well differentiated, moderately differentiated, and poorly differentiated), and distant metastasis were selected as clinicopathological features of the tumor.\n\nData were collected from medical records, and for additional investigations over missing data of T2D duration, sulfonylurea consumption, and other drug history, telephone contact was conducted, of which 127 contacts were missed.",
+            "sample_size_calculation": "The sample size in this study was computed using Power and Sample software version 3.1.2 by William D. Dupont and Walton D. Plummer for independent cases and controls with 1 control(s) per case. The study from Azizi H et al. was adopted as it has the most similar criteria and location to this study. With 80% study power, a two-sided α of 0.05, and expected proportions (prevalence of diabetes) in case and control of 0.23 and 0.10, at least 254 cases and controls were required for the investigation. Based on the anticipated amount of missing and excluded data, the number of 854 cases and 841 controls was determined as the selected sample size.",
+            "statistical_analysis": "All statistical analyses were performed with SPSS software version 27.0.1. Descriptive statistics were used to analyze the continuous variables using mean and standard deviation. Qualitative variables were expressed as numbers and percentages. The statistical significance was considered as a p-value < 0.05 and 95% confidence intervals (CI).\n\nThe Shapiro-Wilk test was used to check the normality of quantitative variables. Due to the non-normal distribution of the continuous variables of the study, the Mann-Whitney U test was used. The chi-square test was used for categorical variables.\n\nTo identify factors affecting CRC, first, univariate logistic regression analysis was performed, and then, to control confounders, variables with a p-value less than 0.5 in univariate regression were entered into multivariate regression analysis. Data were adjusted for age, aspirin, metformin, insulin, smoking, sex, T2D, and sulfonylurea. In this study, the main outcome is the chance of CRC development."
+        },
+        "results": {
+            "baseline_characteristics": "Table 1 shows the descriptive statistics of cases and controls according to selected characteristics. The mean (± SD) age of the cases and controls was 58.03 (± 10.28) and 63.27 (± 9.80) years, respectively. The median age of the cases and controls was 56 and 63 years, respectively. From the case and control groups, the duration of T2D was available in 101 and 57 samples, respectively.\n\nThe results of the chi-square test showed that the case and the control populations were similar in terms of T2D duration, use of aspirin, and insulin. In comparison to the control group, cases were older, were more composed of males, had more smokers, had more patients with diabetes, and had more metformin and sulfonylurea consumers.",
+            "association_between_t2d_sulfonylurea_and_crc": "Table 2 shows the univariate and multivariate analyses of the effects of T2D and sulfonylurea consumption and other factors on the chance of developing CRC. The results are also shown in Fig. 1. Univariate analysis yields the unadjusted odds ratio, while multivariate analysis yields the adjusted odds ratio.\n\nThe adjusted odds ratio has an overall rising trend with age (highest OR in 70–75 yrs = 4.89, 95% CI = 2.77–8.62), meaning there is an increased chance of developing CRC as age increases. The female population has a lower chance of developing CRC (OR = 0.41, 95% CI = 0.32–0.52). Smokers have a higher chance of developing CRC (OR = 1.51, 95% CI = 1.10–2.06). Sulfonylurea consumers have a higher chance of developing CRC (OR = 2.35, 95% CI = 1.12–4.91).\n\nHowever, according to the adjusted odds ratios and their confidence intervals, aspirin consumption, metformin consumption, insulin usage, and T2D have no significant effect on the chance of developing CRC (respectively, OR = 0.97, 95% CI = 0.68–1.40; OR = 1.33, 95% CI = 0.71–2.49; OR = 1.44, 95% CI = 0.66–3.10; and OR = 0.67, 95% CI = 0.37–1.20). A comparison of adjusted and unadjusted odds ratios is shown in Fig. 2.",
+            "effect_of_t2d_duration_on_crc": "For analyzing the effect of T2D duration on the chance of developing CRC, the Mann-Whitney U test was used. The mean of T2D duration for 101 cases was 9.25 (SD = 7.52) years, and the mean for 57 controls was 10.72 (SD = 7.86) years. No significant difference was observed between the case and control groups (p-value = 0.158), indicating that the duration of T2D did not affect the chance of CRC occurrence.",
+            "association_between_t2d_and_tumor_characteristics": "Table 3 shows the characteristics of colorectal tumors. The frequency of stage of non-metastatic CRC samples based on TNM classification is shown in Fig. 2.\n\nTable 4 displays the analysis of the association of T2D with the clinicopathological characteristics of CRC based on the chi-square test. According to the results, there is no significant association between T2D and the grade of tumor, distant metastasis, stage, or tumor location.\n\nIn patients with and without diabetes, the least common stage of CRC was 2c (respectively 1.9% and 2.1% of each population). The most common stage was 2a (22.3%) and 4 (23.0%), respectively. The most common tumor location was rectosigmoid (respectively 52.7% and 63.3% of each population). In the patients with diabetes, the distal location was the least common (11.1%), whereas overall location (6.8%) was the least prevalent for patients without diabetes."
+        },
+        "discussion": {
+            "main_findings": "In this case-control study, an insignificant association between T2D and the chance of CRC development based on adjusted OR was found. It could be explained by study limitations, including a small sample size and a control group consisting of hospitalized individuals. Results suggest that sulfonylurea consumption may be associated with a higher chance of developing CRC among patients with T2D. In spite of the fact that there was a higher percentage of poor differentiation and invasion of tumors in the diabetic group than in the non-diabetic group, there was no statistically significant difference between the two groups.",
+            "comparison_with_previous_studies": "The observed positive association between T2D and the chance of developing CRC is consistent with findings from several previous studies. Several key pathophysiological explanations have been proposed regarding the relationship between these two diseases. These include hyperglycemia leading to increased oxidative stress, chronic hyperinsulinemia, adipose tissue disorders, and changes in the intestinal microbiome. New studies suggest genetic associations, such as higher expression of KRAS mRNA in T2D patients, mitochondrial protein dysregulation, and inflammation-related genes.\n\nAlso, some other studies have reported different findings. In a retrospective cohort study (n = 1800), there was no significant association between diabetes mellitus and the chance of developing colorectal adenomatous polyps (OR = 1.25, p = 0.09) after adjusting for confounders such as gender, age, race/ethnicity, and body mass index (BMI). Also, no significant association was found between the type or duration of T2D treatment, HbA1c levels, and adenomatous polyps. Additionally, Pan et al. conducted a prospective investigation published in 2018, analyzing data from the China Kadoorie Biobank (CKB) to explore the association between T2D and cancer chance in Chinese adults (n = 508,892). Although participants with T2D faced an increased chance of total cancer (HR = 1.13, 95% CI: 1.07, 1.19), there was no significant association between CRC and T2D (HR = 0.91, 95% CI: 0.73, 1.13).\n\nOur finding of a potential positive effect of sulfonylurea on the chance of developing CRC among patients with T2D aligns with previous findings. These findings suggest that sulfonylureas, which are secretagogues that lower blood glucose levels by stimulating insulin release from the pancreas, could potentially contribute to carcinogenesis, possibly due to an increase in circulating insulin levels. In a prospective population-based cohort study conducted in 2019 by Shin and colleagues, they examined 4,228 cases and an equal number of controls matched to the cases. Their findings suggest a significant positive association between the use of sulfonylurea consumption and an increased chance of developing CRC (OR = 1.14, 95% CI: 1.05, 1.25). Some sulfonylurea compounds, such as gliclazide, are reported to have a protective role against CRC.",
+            "limitations": "This study has several limitations that should be considered.\n1. Case-control design: the case-control design precludes the establishment of temporal relationships and causal inferences.\n2. Recall bias: the use of self-reported data for assessing T2D status, duration, and medication use may be subject to recall bias.\n3. Unmeasured confounders: information was not available on other potential confounding factors, such as physical activity level, BMI, and dietary habits, that could influence the observed association.\n4. Generalizability: while this study focused on the Iranian population, the findings may be generalizable to other populations with similar demographic and lifestyle characteristics. However, caution should be exercised when extrapolating the results to populations with substantially different genetic backgrounds, environmental exposures, or healthcare systems.\n5. Control group source: the control group of this study was selected from only one of the studied hospitals, although efforts have been made to mitigate the bias caused by this limitation by random selection and a large sample frame.\n6. Missing data: the high number of missing data during phone calls to collect the duration of diabetes is another limitation of this study.",
+            "clinical_implications": "The findings of this study have implications for clinical practice and public health strategies related to CRC prevention in patients with T2D or taking sulfonylureas. These results may guide future research into the mechanisms underlying the observed associations and the development of tailored screening and prevention strategies for individuals with these risk factors. Enhanced screening for CRC may be advisable, especially in sulfonylurea-treated patients with T2D, given the potential risks associated with these drugs."
+        },
+        "conclusions": "This study confirmed a positive association between sulfonylurea consumption and an increased chance of developing CRC. No significant relationship between T2D and CRC was observed in the adjusted state. While the diabetic group showed a higher percentage of poor differentiation and invasion of tumor compared to the non-diabetic group, there was no statistically significant difference between the two groups. Disentangling the effects of individual medications remains challenging, as patients with T2D often use combinations, and disease severity itself may act as a confounder. While contributing evidence to the T2D-CRC link, establishing causality requires further prospective studies with comprehensive data on medication use, dosages, and disease severity."
+    },
+    "tables": {
+        "table_1": {
+            "title": "Descriptive statistics and analysis of characteristics of the cases and controls using chi-square test",
+            "data": {
+                "age_years": {
+                    "45_50": { "control": "237 (29.3%)", "case": "67 (9.8%)", "p_value": "< 0.001" },
+                    "51_55": { "control": "170 (20.9%)", "case": "91 (13.4%)", "p_value": "< 0.001" },
+                    "56_60": { "control": "123 (15.2%)", "case": "123 (17.9%)", "p_value": "< 0.001" },
+                    "61_65": { "control": "98 (12.1%)", "case": "136 (19.8%)", "p_value": "< 0.001" },
+                    "66_70": { "control": "86 (10.6%)", "case": "116 (16.9%)", "p_value": "< 0.001" },
+                    "71_75": { "control": "40 (4.9%)", "case": "70 (10.3%)", "p_value": "< 0.001" },
+                    "ge_76": { "control": "56 (7%)", "case": "81 (11.9%)", "p_value": "< 0.001" },
+                    "total": { "control": "810 (100%)", "case": "684 (100%)", "p_value": "< 0.001" }
+                },
+                "sex": {
+                    "female": { "control": "179 (22.0%)", "case": "275 (40.2%)", "p_value": "< 0.001" },
+                    "male": { "control": "631 (78.0%)", "case": "409 (59.8%)", "p_value": "< 0.001" },
+                    "total": { "control": "810 (100%)", "case": "684 (100%)", "p_value": "< 0.001" }
+                },
+                "aspirin": {
+                    "no": { "control": "700 (86.4%)", "case": "566 (82.7%)", "p_value": "0.057" },
+                    "yes": { "control": "110 (13.6%)", "case": "118 (17.3%)", "p_value": "0.057" },
+                    "total": { "control": "810 (100%)", "case": "684 (100%)", "p_value": "0.057" }
+                },
+                "metformin": {
+                    "no": { "control": "729 (90.0%)", "case": "588 (85.9%)", "p_value": "0.020" },
+                    "yes": { "control": "81 (10.0%)", "case": "96 (14.1%)", "p_value": "0.020" },
+                    "total": { "control": "810 (100%)", "case": "684 (100%)", "p_value": "0.020" }
+                },
+                "insulin": {
+                    "no": { "control": "783 (96.6%)", "case": "653 (95.4%)", "p_value": "0.232" },
+                    "yes": { "control": "27 (3.4%)", "case": "31 (4.6%)", "p_value": "0.232" },
+                    "total": { "control": "810 (100%)", "case": "684 (100%)", "p_value": "0.232" }
+                },
+                "sulfonylurea": {
+                    "no": { "control": "789 (97.4%)", "case": "643 (94.0%)", "p_value": "0.001" },
+                    "yes": { "control": "21 (2.6%)", "case": "41 (6.0%)", "p_value": "0.001" },
+                    "total": { "control": "810 (100%)", "case": "684 (100%)", "p_value": "0.001" }
+                },
+                "type_2_diabetes": {
+                    "no": { "control": "680 (83.9%)", "case": "540 (78.9%)", "p_value": "0.012" },
+                    "yes": { "control": "130 (16.1%)", "case": "144 (21.1%)", "p_value": "0.012" },
+                    "total": { "control": "810 (100%)", "case": "684 (100%)", "p_value": "0.012" }
+                },
+                "t2d_duration_years": {
+                    "2_to_5": { "control": "20 (35.1%)", "case": "40 (39.6%)", "p_value": "0.700" },
+                    "5_to_10": { "control": "17 (29.8%)", "case": "32 (31.7%)", "p_value": "0.700" },
+                    "gt_10": { "control": "20 (35.1%)", "case": "29 (28.7%)", "p_value": "0.700" },
+                    "total": { "control": "57 (100%)", "case": "101 (100%)", "p_value": "0.700" }
+                },
+                "cigarette": {
+                    "no": { "control": "606 (74.8%)", "case": "548 (80.1%)", "p_value": "0.016" },
+                    "yes": { "control": "204 (25.2%)", "case": "136 (19.9%)", "p_value": "0.016" },
+                    "total": { "control": "810 (100%)", "case": "684 (100%)", "p_value": "0.016" }
+                }
+            }
+        },
+        "table_2": {
+            "title": "Results of logistic regression to identify colorectal predictors",
+            "note": "Data are adjusted for age, aspirin (never vs. ever), metformin (never vs. ever), insulin (never vs. ever), cigarette smoking (never vs. ever), sex (female vs. male), Type 2 diabetes (never vs. ever) and sulfonylurea (never vs. ever). In each of the variables, one of the subgroups is considered as a reference category, and the odds ratio of the subgroup/other subgroups is calculated. OR value higher than one is considered as a risk factor and less than one as a protective factor.",
+            "data": {
+                "age_years": {
+                    "45_50": { "unadjusted_or_ci": "Reference", "adjusted_or_ci": "Reference" },
+                    "51_55": { "unadjusted_or_ci": "1.89 (1.30, 2.74)", "adjusted_or_ci": "1.64 (1.06, 2.53)" },
+                    "56_60": { "unadjusted_or_ci": "3.53 (2.44, 5.11)", "adjusted_or_ci": "3.55 (2.30, 5.50)" },
+                    "61_65": { "unadjusted_or_ci": "4.91 (3.37, 7.15)", "adjusted_or_ci": "4.43 (2.83, 6.94)" },
+                    "66_70": { "unadjusted_or_ci": "4.77 (3.23, 7.04)", "adjusted_or_ci": "4.41 (2.77, 7.00)" },
+                    "71_75": { "unadjusted_or_ci": "6.19 (3.85, 9.94)", "adjusted_or_ci": "4.89 (2.77, 8.62)" },
+                    "ge_75": { "unadjusted_or_ci": "5.12 (3.31, 7.91)", "adjusted_or_ci": "4.04 (2.39, 6.84)" }
+                },
+                "sex": {
+                    "male": { "unadjusted_or_ci": "Reference", "adjusted_or_ci": "Reference" },
+                    "female": { "unadjusted_or_ci": "0.41 (0.32, 0.51)", "adjusted_or_ci": "0.41 (0.32, 0.52)" }
+                },
+                "aspirin": {
+                    "no": { "unadjusted_or_ci": "Reference", "adjusted_or_ci": "Reference" },
+                    "yes": { "unadjusted_or_ci": "1.31 (0.99, 1.74)", "adjusted_or_ci": "0.97 (0.68, 1.40)" }
+                },
+                "metformin": {
+                    "no": { "unadjusted_or_ci": "Reference", "adjusted_or_ci": "Reference" },
+                    "yes": { "unadjusted_or_ci": "1.45 (1.06, 1.99)", "adjusted_or_ci": "1.33 (0.71, 2.49)" }
+                },
+                "insulin": {
+                    "no": { "unadjusted_or_ci": "Reference", "adjusted_or_ci": "Reference" },
+                    "yes": { "unadjusted_or_ci": "1.38 (0.81, 2.33)", "adjusted_or_ci": "1.44 (0.66, 3.10)" }
+                },
+                "sulfonylurea": {
+                    "no": { "unadjusted_or_ci": "Reference", "adjusted_or_ci": "Reference" },
+                    "yes": { "unadjusted_or_ci": "2.39 (1.40, 4.09)", "adjusted_or_ci": "2.35 (1.12, 4.91)" }
+                },
+                "type_2_diabetes": {
+                    "no": { "unadjusted_or_ci": "Reference", "adjusted_or_ci": "Reference" },
+                    "yes": { "unadjusted_or_ci": "1.39 (1.07, 1.81)", "adjusted_or_ci": "0.67 (0.37, 1.20)" }
+                },
+                "cigarette": {
+                    "no": { "unadjusted_or_ci": "Reference", "adjusted_or_ci": "Reference" },
+                    "yes": { "unadjusted_or_ci": "0.73 (0.57, 0.94)", "adjusted_or_ci": "1.51 (1.10, 2.06)" }
+                }
+            }
+        },
+        "table_3": {
+            "title": "Clinicopathological characteristics of colorectal cancer tumors",
+            "data": {
+                "distant_metastasis": {
+                    "yes": "144 (21.1%)",
+                    "no": "534 (78.1%)",
+                    "total": "678 (99.1%)",
+                    "missing": "7 (0.9%)"
+                },
+                "grade_of_tumor": {
+                    "well_differentiated": "169 (24.7%)",
+                    "moderate_differentiated": "84 (12.3%)",
+                    "poor_differentiated": "42 (6.1%)",
+                    "total": "295 (43.1%)",
+                    "missing": "389 (56.9%)"
+                },
+                "stage": {
+                    "1": "36 (5.1%)",
+                    "2a": "144 (21.1%)",
+                    "2b": "83 (12.1%)",
+                    "2c": "15 (2.2%)",
+                    "3a": "76 (11.1%)",
+                    "3b": "112 (16.4%)",
+                    "3c": "67 (9.8%)",
+                    "4": "152 (22.2%)",
+                    "total": "684 (100%)",
+                    "missing": "0 (0%)"
+                },
+                "tumor_location": {
+                    "proximal": "149 (21.8%)",
+                    "distal": "63 (9.2%)",
+                    "rectosigmoid": "417 (61.0%)",
+                    "overall": "54 (7.9%)",
+                    "total": "683 (99.9%)",
+                    "missing": "1 (0.1%)"
+                }
+            }
+        },
+        "table_4": {
+            "title": "Chi-square test results in investigating the relationship between type 2 diabetes and tumor clinicopathological characteristics",
+            "data": {
+                "distant_metastasis": {
+                    "no": { "t2d_positive": "117 (81.8%)", "t2d_negative": "417 (77.9%)", "p_value": "0.332" },
+                    "yes": { "t2d_positive": "26 (19.2%)", "t2d_negative": "118 (12.1%)", "p_value": "0.332" }
+                },
+                "grade_of_tumor": {
+                    "well_differentiated": { "t2d_positive": "35 (56.5%)", "t2d_negative": "134 (57.5%)", "p_value": "0.643" },
+                    "moderate_differentiated": { "t2d_positive": "16 (25.8%)", "t2d_negative": "68 (29.1%)", "p_value": "0.643" },
+                    "poor_differentiated": { "t2d_positive": "11 (17.7%)", "t2d_negative": "31 (13.4%)", "p_value": "0.643" }
+                },
+                "stage": {
+                    "1": { "t2d_positive": "14 (9.2%)", "t2d_negative": "22 (4.0%)", "p_value": "0.082" },
+                    "2a": { "t2d_positive": "34 (22.3%)", "t2d_negative": "110 (20.0%)", "p_value": "0.082" },
+                    "2b": { "t2d_positive": "21 (13.8%)", "t2d_negative": "62 (11.2%)", "p_value": "0.082" },
+                    "2c": { "t2d_positive": "3 (1.9%)", "t2d_negative": "12 (2.1%)", "p_value": "0.082" },
+                    "3a": { "t2d_positive": "19 (12.5%)", "t2d_negative": "67 (12.1%)", "p_value": "0.082" },
+                    "3b": { "t2d_positive": "22 (14.4%)", "t2d_negative": "90 (16.3%)", "p_value": "0.082" },
+                    "3c": { "t2d_positive": "15 (9.5%)", "t2d_negative": "61 (11.0%)", "p_value": "0.082" },
+                    "4": { "t2d_positive": "25 (16.4%)", "t2d_negative": "127 (23.0%)", "p_value": "0.082" }
+                },
+                "tumor_location": {
+                    "proximal": { "t2d_positive": "35 (24.3%)", "t2d_negative": "114 (21.2%)", "p_value": "0.091" },
+                    "distal": { "t2d_positive": "16 (11.1%)", "t2d_negative": "47 (8.7%)", "p_value": "0.091" },
+                    "rectosigmoid": { "t2d_positive": "76 (52.7%)", "t2d_negative": "341 (63.3%)", "p_value": "0.091" },
+                    "overall": { "t2d_positive": "17 (11.9%)", "t2d_negative": "37 (6.8%)", "p_value": "0.091" }
+                }
+            }
+        }
+    },
+    "figures": {
+        "fig_1": {
+            "title": "Forest plot of univariate and multivariate analysis of effect of type 2 diabetes and sulfonylurea consumption on the chance of developing colorectal cancer",
+            "description": "Forest plot displaying unadjusted and adjusted odds ratios for cigarette, diabetes, sulfonylurea, insulin, metformin, aspirin, and sex in relation to CRC risk."
+        },
+        "fig_2": {
+            "title": "Frequency of stage of non-metastatic colorectal cancer samples according to TNM classification",
+            "description": "Bar chart showing the frequency distribution of T1N0, T1N1, T2N0, T2N1, T2N2, T2N3, T3N0, T3N1, T3N2, T3N3, T4N0, T4N1, T4N2, T4N3 stages in non-metastatic CRC samples."
+        }
+    },
+    "supplementary_information": "The online version contains supplementary material available at https://doi.org/10.1186/s12876-024-03477-4. Supplementary Material 1.",
+    "acknowledgements": "We extend our sincere appreciation to Rasool Akram and Firoozgar Hospitals and its dedicated staff for their invaluable support and collaboration throughout this study. We are also grateful to the Student Research Committee of the Iran University of Medical Sciences, and Colorectal Research Center of Hazrat Rasool Akram Hospital for their support and assistance in carrying out the project (Project Number: 1402-3-15-26705).",
+    "author_contributions": "M.R designed the work, collected some data, performed part of the statistical analyses and edited part of the body of the article. S.H supervised the implementation of the plan and edited main manuscript text. A.K designed of the work, collected some data and wrote the main manuscript text. A.A (Abolfazl Akbari) supervised the implementation of the plan and edited main manuscript text. R.G.P collected some data and wrote the main manuscript text. A.E collected some data and wrote the main manuscript text. A.B collected some data and wrote the main manuscript text. A.A (Alireza Ahmadi) collected some data and wrote the main manuscript text. M.P collected some data and wrote the main manuscript text. P.H collected some data and wrote the main manuscript text. I.S collected some data and wrote the main manuscript text. A.M performed part of the statistical analyses.",
+    "funding": "This study was financially supported by the Student Research Committee of Iran University of Medical Sciences. This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.",
+    "data_availability": "The datasets used and/or analyzed during the current study are available from the corresponding author on reasonable request.",
+    "declarations": {
+        "ethics_approval": "This study is approved by the Iran University of Medical Sciences research committee with the ethics code: IR.IUMS.REC.1402.671. It is hereby announced that informed consent has been obtained from all the participants to conduct the study and the personal information of the patients will not be disclosed in any way. Informed consent for the use of patient information was obtained from all the patients who were contacted by telephone. The patient consent form is the official form of Rasool Akram and Firozgar hospitals and is available for all patients. Ethical approval for this study was provided by the Research Ethics Committee of Iran university of medical sciences, Tehran, Iran on 2023-11-05.",
+        "consent_for_publication": "Not applicable.",
+        "competing_interests": "The authors declare no competing interests."
+    },
+    "references": [
+        {
+            "id": 1,
+            "authors": "Sung H, Ferlay J, Siegel RL, Laversanne M, Soerjomataram I, Jemal A, Bray F",
+            "title": "Global cancer statistics 2020: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries",
+            "journal": "Cancer J Clin",
+            "volume": "71",
+            "issue": "3",
+            "pages": "209–249",
+            "year": 2021
+        },
+        {
+            "id": 2,
+            "authors": "Arnold M, Sierra MS, Laversanne M, Soerjomataram I, Jemal A, Bray F",
+            "title": "Global patterns and trends in colorectal cancer incidence and mortality",
+            "journal": "Gut",
+            "volume": "66",
+            "issue": "4",
+            "pages": "683–691",
+            "year": 2017
+        },
+        {
+            "id": 3,
+            "authors": "Sninsky JA, Shore BM, Lupu GV, Crockett SD",
+            "title": "Risk factors for colorectal polyps and cancer",
+            "journal": "Gastrointest Endosc Clin N Am",
+            "volume": "32",
+            "issue": "2",
+            "pages": "195–213",
+            "year": 2022
+        },
+        {
+            "id": 4,
+            "authors": "Poynter JN, Gruber SB, Higgins PD, Almog R, Bonner JD, Rennert HS, Low M, Greenson JK, Rennert G",
+            "title": "Statins and the risk of colorectal cancer",
+            "journal": "N Engl J Med",
+            "volume": "352",
+            "issue": "21",
+            "pages": "2184–2192",
+            "year": 2005
+        },
+        {
+            "id": 5,
+            "authors": "Rezende LF, Lee DH, Keum N, Nimptsch K, Song M, Lee IM, Eluf-Neto J, Ogino S, Fuchs C, Meyerhardt J, Chan AT",
+            "title": "Physical activity during adolescence and risk of colorectal adenoma later in life: results from the nurses’ Health Study II",
+            "journal": "Br J Cancer",
+            "volume": "121",
+            "issue": "1",
+            "pages": "86–94",
+            "year": 2019
+        },
+        {
+            "id": 6,
+            "authors": "Guo CG, Ma W, Drew DA, Cao Y, Nguyen LH, Joshi AD, Ng K, Ogino S, Meyerhardt JA, Song M, Leung WK",
+            "title": "Aspirin use and risk of colorectal cancer among older adults",
+            "journal": "JAMA Oncol",
+            "volume": "7",
+            "issue": "3",
+            "pages": "428–435",
+            "year": 2021
+        },
+        {
+            "id": 7,
+            "authors": "Hullings AG, Sinha R, Liao LM, Freedman ND, Graubard BI, Loftfield E",
+            "title": "Whole grain and dietary fiber intake and risk of colorectal cancer in the NIH-AARP Diet and Health Study cohort",
+            "journal": "Am J Clin Nutr",
+            "volume": "112",
+            "issue": "3",
+            "pages": "603–612",
+            "year": 2020
+        },
+        {
+            "id": 8,
+            "authors": "Chatterjee S, Khunti K, Davies MJ",
+            "title": "Type 2 diabetes",
+            "journal": "Lancet",
+            "volume": "389",
+            "issue": "10085",
+            "pages": "2239–2251",
+            "year": 2017
+        },
+        {
+            "id": 9,
+            "authors": "Zheng Y, Ley SH, Hu FB",
+            "title": "Global aetiology and epidemiology of type 2 diabetes mellitus and its complications",
+            "journal": "Nat Reviews Endocrinol",
+            "volume": "14",
+            "issue": "2",
+            "pages": "88–98",
+            "year": 2018
+        },
+        {
+            "id": 10,
+            "authors": "Qaseem A, Barry MJ, Humphrey LL, Forciea MA, Clinical Guidelines Committee of the American College of Physicians",
+            "title": "Oral pharmacologic treatment of type 2 diabetes mellitus: a clinical practice guideline update from the American College of Physicians",
+            "journal": "Ann Intern Med",
+            "volume": "166",
+            "issue": "4",
+            "pages": "279–290",
+            "year": 2017
+        },
+        {
+            "id": 11,
+            "authors": "Centers for Disease Control and Prevention",
+            "title": "National Diabetes fact sheet: national estimates and general information on diabetes and prediabetes in the United States, 2011",
+            "journal": "Centers Disease Control Prev",
+            "volume": "201",
+            "issue": "1",
+            "pages": "2568–2569",
+            "year": 2011
+        },
+        {
+            "id": 12,
+            "authors": "DeMarsilis A, Reddy N, Boutari C, Filippaios A, Sternthal E, Katsiki N, Mantzoros C",
+            "title": "Pharmacotherapy of type 2 diabetes: an update and future directions",
+            "journal": "Metabolism",
+            "volume": "137",
+            "pages": "155332",
+            "year": 2022
+        },
+        {
+            "id": 13,
+            "authors": "Larsson SC, Orsini N, Wolk A",
+            "title": "Diabetes mellitus and risk of colorectal cancer: a meta-analysis",
+            "journal": "J Natl Cancer Inst",
+            "volume": "97",
+            "issue": "22",
+            "pages": "1679–1687",
+            "year": 2005
+        },
+        {
+            "id": 14,
+            "authors": "La Vecchia C, Negri E, Decarli A, Franceschi S",
+            "title": "Diabetes mellitus and colorectal cancer risk",
+            "journal": "Cancer Epidemiol Biomarkers Prevention",
+            "volume": "6",
+            "issue": "12",
+            "pages": "1007–1010",
+            "year": 1997
+        },
+        {
+            "id": 15,
+            "authors": "Jiang Y, Ben Q, Shen H, Lu W, Zhang Y, Zhu J",
+            "title": "Diabetes mellitus and incidence and mortality of colorectal cancer: a systematic review and meta-analysis of cohort studies",
+            "journal": "Eur J Epidemiol",
+            "volume": "26",
+            "pages": "863–876",
+            "year": 2011
+        },
+        {
+            "id": 16,
+            "authors": "Sun L, Yu S",
+            "title": "Diabetes mellitus is an independent risk factor for colorectal cancer",
+            "journal": "Dig Dis Sci",
+            "volume": "57",
+            "pages": "1586–1597",
+            "year": 2012
+        },
+        {
+            "id": 17,
+            "authors": "Murphy N, Song M, Papadimitriou N, Carreras-Torres R, Langenberg C, Martin RM, Tsilidis KK, Barroso I, Chen J, Frayling TM, Bull CJ",
+            "title": "Associations between glycemic traits and colorectal cancer: a mendelian randomization analysis",
+            "journal": "JNCI: J Natl Cancer Inst",
+            "volume": "114",
+            "issue": "5",
+            "pages": "740–752",
+            "year": 2022
+        },
+        {
+            "id": 18,
+            "authors": "Pan XF, He M, Yu C, Lv J, Guo Y, Bian Z, Yang L, Chen Y, Wu T, Chen Z, Pan A",
+            "title": "Type 2 diabetes and risk of incident cancer in China: a prospective study among 0.5 million Chinese adults",
+            "journal": "Am J Epidemiol",
+            "volume": "187",
+            "issue": "7",
+            "pages": "1380–1391",
+            "year": 2018
+        },
+        {
+            "id": 19,
+            "authors": "Singh S, Singh H, Singh PP, Murad MH, Limburg PJ",
+            "title": "Antidiabetic medications and the risk of colorectal cancer in patients with diabetes mellitus: a systematic review and meta-analysis",
+            "journal": "Cancer Epidemiol Biomarkers Prev",
+            "volume": "22",
+            "issue": "12",
+            "pages": "2258–2268",
+            "year": 2013
+        },
+        {
+            "id": 20,
+            "authors": "Bu WJ, Song L, Zhao DY, Guo B, Liu J",
+            "title": "Insulin therapy and the risk of colorectal cancer in patients with type 2 diabetes: a meta-analysis of observational studies",
+            "journal": "Br J Clin Pharmacol",
+            "volume": "78",
+            "issue": "2",
+            "pages": "301–309",
+            "year": 2014
+        },
+        {
+            "id": 21,
+            "authors": "Ng CA, Jiang AA, Toh EM, Ng CH, Ong ZH, Peng S, Tham HY, Sundar R, Chong CS, Khoo CM",
+            "title": "Metformin and colorectal cancer: a systematic review, meta-analysis and meta-regression",
+            "journal": "Int J Colorectal Dis",
+            "volume": "35",
+            "pages": "1501–1512",
+            "year": 2020
+        },
+        {
+            "id": 22,
+            "authors": "Bosetti C, Rosato V, Buniato D, Zambon A, La Vecchia C, Corrao G",
+            "title": "Cancer risk for patients using thiazolidinediones for type 2 diabetes: a meta-analysis",
+            "journal": "Oncologist",
+            "volume": "18",
+            "issue": "2",
+            "pages": "148–156",
+            "year": 2013
+        },
+        {
+            "id": 23,
+            "authors": "Azizi H, Delpisheh A, Sayehmiri K, Asadollahi K, Esmaeili ED, Sharbafi J",
+            "title": "Risk of Colorectal Cancer in Type2 Diabetic patients",
+            "journal": "Med J Tabriz Univ Med Sci",
+            "volume": "38",
+            "issue": "4",
+            "pages": "56–65",
+            "year": 2016
+        },
+        {
+            "id": 24,
+            "authors": "Overbeek JA, Kuiper JG, van der Heijden AA, Labots M, Haug U, Herings RM, Nijpels G",
+            "title": "Sex-and site-specific differences in colorectal cancer risk among people with type 2 diabetes",
+            "journal": "Int J Colorectal Dis",
+            "volume": "34",
+            "pages": "269–276",
+            "year": 2019
+        },
+        {
+            "id": 25,
+            "authors": "Lawler T, Walts ZL, Steinwandel M, Lipworth L, Murff HJ, Zheng W, Andersen SW",
+            "title": "Type 2 diabetes and colorectal cancer risk",
+            "journal": "JAMA Netw Open",
+            "volume": "6",
+            "issue": "11",
+            "pages": "e2343333",
+            "year": 2023
+        },
+        {
+            "id": 26,
+            "authors": "Ma Y, Yang W, Song M, Smith-Warner SA, Yang J, Li Y, Ma W, Hu Y, Ogino S, Hu FB, Wen D",
+            "title": "Type 2 diabetes and risk of colorectal cancer in two large US prospective cohorts",
+            "journal": "Br J Cancer",
+            "volume": "119",
+            "issue": "11",
+            "pages": "1436–1442",
+            "year": 2018
+        },
+        {
+            "id": 27,
+            "authors": "Grega T, Vojtechova G, Gregova M, Zavoral M, Suchanek S",
+            "title": "Pathophysiological characteristics linking type 2 diabetes Mellitus and Colorectal Neoplasia",
+            "journal": "Physiol Res",
+            "volume": "70",
+            "issue": "4",
+            "pages": "509",
+            "year": 2021
+        },
+        {
+            "id": 28,
+            "authors": "Al-Qahtani WS, Al-Olayan E, Albani FG, Suliman RS, Aljarba NH, AlHumaidhi EM, Almurshedi AS, Domiaty DM, Alduwish MA, Al-Otaibi AM, Elasbali AM",
+            "title": "Utility of KRAS gene and clinicopathological features in the assessment of the risk of type 2 diabetes in the etiology of colon cancer",
+            "journal": "Global Med Genet",
+            "volume": "7",
+            "issue": "02",
+            "pages": "035–040",
+            "year": 2020
+        },
+        {
+            "id": 29,
+            "authors": "Del Puerto-Nevado L, Santiago‐Hernandez A, Solanes‐Casado S, Gonzalez N, Ricote M, Corton M, Prieto I, Mas S, Sanz AB, Aguilera O, Gomez-Guerrero C",
+            "title": "Diabetes-mediated promotion of colon mucosa carcinogenesis is associated with mitochondrial dysfunction",
+            "journal": "Mol Oncol",
+            "volume": "13",
+            "issue": "9",
+            "pages": "1887–1897",
+            "year": 2019
+        },
+        {
+            "id": 30,
+            "authors": "Peng WF, Bai F, Shao K, Shen LS, Li HH, Huang S",
+            "title": "The key genes underlying pathophysiology association between the type 2-diabetic and colorectal cancer",
+            "journal": "J Cell Physiol",
+            "volume": "233",
+            "issue": "11",
+            "pages": "8551–8557",
+            "year": 2018
+        },
+        {
+            "id": 31,
+            "authors": "Budzynska K, Passerman D, White-Perkins D, Rees DA, Xu J, Lamerato L, Schooley S",
+            "title": "Diabetes mellitus and hyperglycemia control on the risk of colorectal adenomatous polyps: a retrospective cohort study",
+            "journal": "BMC Fam Pract",
+            "volume": "19",
+            "pages": "1–8",
+            "year": 2018
+        },
+        {
+            "id": 32,
+            "authors": "Yarmolinsky J, Bouras E, Constantinescu A, Burrows K, Bull CJ, Vincent EE, Martin RM, Dimopoulou O, Lewis SJ, Moreno V, Vujkovic M",
+            "title": "Genetically proxied glucose-lowering drug target perturbation and risk of cancer: a mendelian randomisation analysis",
+            "journal": "Diabetologia",
+            "volume": "66",
+            "issue": "8",
+            "pages": "1481–1500",
+            "year": 2023
+        },
+        {
+            "id": 33,
+            "authors": "Shin CM, Kim N, Han K, Kim B, Jung JH, Oh TJ, Lee DH",
+            "title": "Anti-diabetic medications and the risk for colorectal cancer: a population-based nested case-control study",
+            "journal": "Cancer Epidemiol",
+            "volume": "64",
+            "pages": "101658",
+            "year": 2020
+        },
+        {
+            "id": 34,
+            "authors": "Li S, Wang Y, Zhang D, Wang H, Cui X, Zhang C, Xin Y",
+            "title": "Gliclazide reduces Colitis-Associated Colorectal Cancer formation by Deceasing Colonic inflammation and regulating AMPK-NF-κB signaling pathway",
+            "journal": "Dig Dis Sci",
+            "volume": "69",
+            "issue": "2",
+            "pages": "453–462",
+            "year": 2024
+        }
+    ]
+}

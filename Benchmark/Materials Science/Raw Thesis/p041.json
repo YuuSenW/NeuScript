@@ -1,0 +1,48 @@
+{
+  "title": "Development of Cerium Oxide-Laden GelMA/PCL Scaffolds for Periodontal Tissue Engineering",
+  "authors": [
+    "Sahar Aminmansour",
+    "Lais M. Cardoso",
+    "Caroline Anselmi",
+    "Ana Beatriz Gomes de Carvalho",
+    "Maedeh Rahimnejad",
+    "Marco C. Bottino"
+  ],
+  "journal": "Materials",
+  "year": 2024,
+  "volume": 17,
+  "issue": 16,
+  "article_number": 3904,
+  "doi": "10.3390/ma17163904",
+  "abstract": "This study investigated gelatin methacryloyl (GelMA) and polycaprolactone (PCL) blend scaffolds incorporating cerium oxide (CeO) nanoparticles at concentrations of 0%, 5%, and 10% w/w via electrospinning for periodontal tissue engineering. The impact of photocrosslinking on these scaffolds was evaluated by comparing crosslinked (C) and non-crosslinked (NC) versions. Methods included Fourier transform infrared spectroscopy (FTIR) for chemical analysis, scanning electron microscopy (SEM) for fiber morphology/diameters, and assessments of swelling capacity, degradation profile, and biomechanical properties. Biological evaluations with alveolar bone-derived mesenchymal stem cells (aBMSCs) and human gingival fibroblasts (HGFs) encompassed tests for cell viability, mineralized nodule deposition (MND), and collagen production (CP). Statistical analysis was performed using Kruskal-Wallis or ANOVA/post-hoc tests. Results indicate that C scaffolds had larger fiber diameters (~250 nm) compared with NC scaffolds (~150 nm). NC scaffolds exhibited higher swelling capacities than C scaffolds, while both types demonstrated significant mass loss (~50%) after 60 days. C scaffolds containing CeO showed increased Young's modulus and tensile strength than NC scaffolds. Cells cultured on C scaffolds with 10% CeO exhibited significantly higher metabolic activity (>400%) after 7 days among all groups. Furthermore, CeO-containing scaffolds promoted enhanced MND by aBMSCs (>120%) and increased CP in 5% CeO scaffolds for both variants (>180%). These findings underscore the promising biomechanical properties, biodegradability, cytocompatibility, and enhanced tissue regenerative potential of CeO-loaded GelMA/PCL scaffolds for periodontal applications.",
+  "keywords": [
+    "periodontium",
+    "gelatin methacryloyl",
+    "polycaprolactone",
+    "cerium oxide",
+    "electrospinning"
+  ],
+  "sections": {
+    "introduction": "Periodontal disease is a major public health concern characterized as a multifactorial condition with contributions from genetic predispositions, microbial activity, and environmental influences. Periodontal tissue engineering approaches endeavor to enhance patient care by facilitating the restoration of damaged and lost tissues through various strategies, including the use of scaffolds. This study aimed to develop and characterize a blend of GelMA/PCL nanofibers scaffolds associated with CeO using electrospinning technique for periodontal tissue regeneration.",
+    "materials_and_methods": {
+      "gelma_synthesis": "GelMA was synthesized using gelatin type A-sourced porcine skin dissolved in PBS, followed by the addition of methacrylic anhydride, dialysis, freezing, and lyophilization.",
+      "fabrication_of_electrospun_nanofiber_scaffolds": "GelMA and PCL solutions were blended (50:50 v/v), combined with LAP photoinitiator and CeO nanoparticles (0%, 5%, and 10% w/w), and processed via electrospinning. Scaffolds were then subjected to an optional photocrosslinking procedure using 85% isopropanol and 405 nm LED light.",
+      "characterization_methods": [
+        "Fourier transform infrared spectroscopy (FTIR-ATR) for chemical analysis",
+        "Scanning electron microscopy (SEM) for morphology and fiber diameter measurements",
+        "Biodegradation and swelling characterization using PBS and collagenase type A",
+        "Mechanical testing via uniaxial tensile testing",
+        "Biological evaluations including cytocompatibility (AlamarBlue assay), osteogenic potential (Alizarin Red assay), and collagen analysis (Sircol assay) using aBMSCs and HGF cells"
+      ]
+    },
+    "results": {
+      "chemical_characterization": "FTIR confirmed the successful blending of GelMA and PCL polymers with characteristic peaks. Immersed NC scaffolds showed unpronounced GelMA peaks over time due to high hydrophilicity and aqueous solubility.",
+      "morphological_characterization": "Scaffolds exhibited a porous network of randomly oriented nanofibers. Crosslinked scaffolds generally showed larger fiber diameters (~250 nm) compared to non-crosslinked scaffolds (~150 nm).",
+      "biodegradation_and_swelling": "NC scaffolds lost ~50% of their mass after 1 day and ~60% at day 60. Crosslinked CeO-laden scaffolds showed slowed degradation (~30-40% mass loss). NC scaffolds exhibited higher swelling capacities than crosslinked ones.",
+      "mechanical_properties": "Crosslinked scaffolds containing CeO showed significantly higher Young's modulus and tensile strength compared to non-crosslinked counterparts, indicating enhanced structural stability and reinforcement.",
+      "cytocompatibility": "All scaffolds were cytocompatible, supporting the proliferation and metabolic activity of both aBMSCs and HGF cells over 7 days, with C GelMA/PCL + 10% CeO showing high cell viability.",
+      "collagen_synthesis_and_mineralized_nodules": "Scaffolds incorporated with 5% CeO significantly enhanced collagen production by HGF cells. CeO-containing scaffolds also promoted increased mineralized nodule deposition by aBMSCs."
+    },
+    "conclusion": "The CeO-laden GelMA/PCL scaffolds exhibit significant promise as a viable approach for tissue engineering-based therapy aimed at periodontal tissue regeneration, demonstrating favorable biomechanical properties, biodegradability, biocompatibility, and support for cell proliferation and differentiation."
+  }
+}

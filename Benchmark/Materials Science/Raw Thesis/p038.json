@@ -1,0 +1,60 @@
+{
+    "document_info": {
+        "title": "Mechanical Characterization of Additive-Manufactured Ti-6Al-4V Processed via Bound Metal Deposition",
+        "journal": "Experimental Mechanics (2025) 65:573–596",
+        "authors": [
+            "E. Devine",
+            "M. Lester",
+            "T. McElroy",
+            "T. Valenzuela",
+            "W. LePage"
+        ],
+        "doi": "10.1007/s11340-025-01178-x"
+    },
+    "abstract": {
+        "Background": "Additive manufacturing (AM) is rapidly growing, with new AM methods continually in development. Alloys processed with novel methods require systematic characterization to understand and validate the materials, especially for demanding fields.",
+        "Objective": "This study characterized the mechanical properties and failure mechanisms of a Ti-6Al-4V alloy manufactured with bound metal deposition (BMD), a form of metal extrusion (MEX) AM.",
+        "Methods": "Specimens made of Ti64 were printed via Desktop Metal’s Studio System 2 through a printing, debinding, and sintering process. The microstructure was analyzed with optical metallography and a newly developed open-source porosity analysis tool. Scanning electron microscopy (SEM), optical microscopy, and compositional analysis of green, brown, and sintered parts were conducted to study the material and its failure modes. Sintered specimens were tensile and hardness tested.",
+        "Results": "As-sintered specimens exhibited ductility more than 10 times lower than wrought Ti64, partially due to contamination/impurity that formed brittle α-case titanium. Sources of contamination may have included the sacrificial Al2O3 interlayer, the wax/polymer binder, and/or impurity introduction from the furnace. Fractography imaging found quasi-cleavage fracture initiating at areas of high surface roughness along the ceramic interlayer surface of the parts and transitioning into dimple rupture and intergranular decohesion.",
+        "Conclusions": "Elevated contamination levels, high surface roughness, and internal porosity led to low elongation and ultimate strength in the Ti64 BMD alloy. With the processing route presented here, BMD for Ti64 may not be suitable for applications that demand high ductility and strength with minimal impurities, although with process refinement, the method may be promising for certain applications."
+    },
+    "keywords": [
+        "Additive manufacturing",
+        "Material extrusion",
+        "Titanium",
+        "Contamination",
+        "Fracture",
+        "Elongation"
+    ],
+    "main_body": {
+        "Introduction": [
+            "Conventional/wrought Ti-6Al-4V (Ti64) is known for its low density, high specific strength, and high corrosion resistance, making it essential to many sectors such as aerospace, automotive, biomedical, energy, and others.",
+            "Ti64 is not as easily produced and machined with conventional methods as other common alloys, making it a good candidate for additive manufacturing (AM) techniques.",
+            "An indirect MEX method, termed bound metal deposition (BMD) has been developed by Desktop Metal using their Studio System 2 for the production of metal alloys. It offers a lower startup cost and lower production volume option than many other AM methods, while being safer and more accessible.",
+            "This work is the first to characterize the mechanical properties of 'as-printed' Ti64 samples produced via BMD without machining after sintering. Tests include optical/SEM imaging, porosity measurement, EDS for composition, hardness testing, tensile testing, and fractography."
+        ],
+        "Methods": {
+            "Materials and Processing": "AM samples were produced via the Desktop Metal Studio System 2 using BMD. The process includes printing layers using a polymer-wax matrix bound Ti64 powder, chemical debinding to remove wax, and thermal debinding/sintering in a furnace under ultra high purity argon (UHPA). BMD tensile samples were produced in accordance with ASTM E8. Control samples of grade 5 titanium sheet were also used.",
+            "Composition Analysis": "Energy dispersive spectroscopy (EDS) was performed to obtain elemental content. Inert gas fusion characterized hydrogen, nitrogen, and oxygen contamination, while combustion method measured carbon. EDS point analysis was also used on unsintered ceramic interface rods.",
+            "Optical Metallography, Microscopy, and Porosity Analysis": "Cross sections were prepared, polished, and etched. A newly developed MATLAB script was used to measure overall and interlayer porosity. SEM inspected green, brown, and sintered parts.",
+            "Mechanical Testing": "Knoop and Vickers microhardness measurements were performed to determine bulk hardness and hardness through depth. Tensile testing was performed on an MTI load frame with stereo optical digital image correlation (DIC) used to measure strain fields. Fracture surfaces were imaged using SEM."
+        },
+        "Results_and_Discussion": {
+            "Part Shrinkage and Mass Loss": "Specimens exhibited an average mass loss of 9.7% between printing and sintering. Average volumetric shrinkage was 14.1%, with the highest shrinkage in the Z direction (18.0%) due to gravity and porosity concentration between print layers.",
+            "Composition": "EDS showed overall alloy composition within Grade 5 limits (89.52 wt% Ti, 6.74 wt% Al, 3.75 wt% V). However, BMD samples had high oxygen and carbon contamination. The extra contamination most likely comes from the Al2O3 ceramic interface material, leading to α-case formation.",
+            "Structure": "BMD samples displayed a fine, equiaxed α-β structure post-sintering, while Furnace Treated (FT) sheet samples formed much coarser grains with columnar α laths due to recrystallization heat treatment without initial powder constraints.",
+            "Porosity": "Overall porosity for BMD samples was 1.52%, corresponding to a 98.48% relative density, which is comparable to MIM Ti64 values. Most of this was lack-of-fusion retained porosity between print layers.",
+            "Mechanical Testing": "BMD samples exhibited an extreme reduction in ductility (mean strain to failure 0.65%) and a lower mean UTS (655 MPa) compared to wrought or direct AM Ti64. Hardness testing revealed significant α-case titanium formation at the ceramic interlayer surface up to 0.2 mm deep (reaching 549 Knoop), which is extremely brittle.",
+            "Fractography": "BMD fractures initiated at the highly rough ceramic interface surface (where α-case was present) showing brittle quasi-cleavage fracture, transitioning into dimple rupture and intergranular decohesion. Control sheet samples showed expected ductile dimple rupture."
+        },
+        "Summary_and_Conclusions": [
+            "1. The BMD samples produced in this work experienced a total 9.7% mass reduction from green to sintered state.",
+            "2. Average volumetric reduction was 14.1% with severe anisotropic shrinkage in the Z direction (18.0%).",
+            "3. Overall porosity averaged 1.52%, typical for MIM, but contributes to reduced strength.",
+            "4. Hardness increased significantly at the ceramic interface surface (up to 448 Vickers/549 Knoop), indicating brittle α-case titanium formation up to 0.2 mm deep.",
+            "5. High contamination from the Al2O3 interlayer and binder stabilized the α phase, leading to early crack nucleation, with elongation >10x lower and UTS 34% lower than wrought Ti64.",
+            "6. FT sheet samples experienced significant α colony growth and high local strains leading to cleavage and decohesion fracture.",
+            "BMD for Ti64 may not currently be suitable for applications demanding high strength and ductility without process refinement and post-machining."
+        ]
+    }
+}

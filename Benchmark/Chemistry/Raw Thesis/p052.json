@@ -1,0 +1,45 @@
+{
+  "article_title": "Optimizing corncob pretreatment with eco-friendly deep eutectic solvents to enhance lignin extraction and enzymatic hydrolysis",
+  "authors": [
+    {
+      "name": "Lin Zhang"
+    },
+    {
+      "name": "Wei Chen"
+    },
+    {
+      "name": "Jing Liu"
+    },
+    {
+      "name": "Yong Wang"
+    },
+    {
+      "name": "Hui Zhou"
+    }
+  ],
+  "doi": "10.1016/j.ijbiomac.2024.136452",
+  "journal": "International Journal of Biological Macromolecules",
+  "year": "2024",
+  "keywords": [
+    "deep eutectic solvent",
+    "corncob",
+    "lignin extraction",
+    "pretreatment",
+    "enzymatic hydrolysis",
+    "biomass valorization"
+  ],
+  "abstract": "Choline chloride-based deep eutectic solvents (DES) were evaluated for corncob pretreatment to extract lignin and enhance enzymatic hydrolysis. ChCl/lactic acid (1:2) achieved the highest lignin removal (78.5%) at 120°C for 6 h. The extracted lignin showed high purity (92.3%) and preserved beta-O-4 linkages as confirmed by 2D HSQC NMR. After DES pretreatment, enzymatic hydrolysis yield increased from 22.3% to 85.7%. The DES was recycled 5 times with only 8% loss in pretreatment efficiency.",
+  "sections": {
+    "introduction": "Lignocellulosic biomass is abundant renewable feedstock, but lignin recalcitrance limits enzymatic saccharification. Deep eutectic solvents (DES) have emerged as green alternatives to conventional pretreatment solvents. ChCl-based DES are attractive due to low cost, biodegradability, and tunable properties.",
+    "experimental": {
+      "materials": "Corncob was milled to 40-60 mesh, extracted with ethanol/benzene, and dried. Choline chloride (ChCl, 98%), lactic acid (LA, 85%), oxalic acid (OA, 98%), glycerol (Gly, 99%), and urea (99%) were used for DES preparation.",
+      "des_preparation": "DES were prepared by mixing ChCl with hydrogen bond donor (HBD) at molar ratios of 1:1 to 1:3, heated at 80°C for 2 h until homogeneous transparent liquid formed.",
+      "pretreatment": "Corncob (2 g) was mixed with DES (20 g) and stirred at 100-140°C for 2-8 h. After reaction, 20 mL of acetone/water (1:1) was added, filtered, and the solid residue was washed thoroughly.",
+      "lignin_characterization": "Extracted lignin was characterized by GPC (THF), 2D HSQC NMR (Bruker 600 MHz, DMSO-d6), FTIR (Nicolet iS50), TGA (Netzsch STA 449, N2, 10°C/min), and elemental analysis.",
+      "enzymatic_hydrolysis": "Pretreated corncob (2% w/v) was hydrolyzed with Cellic CTec2 (15 FPU/g glucan) in 50 mM citrate buffer (pH 4.8) at 50°C, 150 rpm for 72 h. Glucose was quantified by HPLC (Agilent 1260, Aminex HPX-87H column).",
+      "pretreatment_protocol": "Corncob was collected from a local farm (Jilin Province, China), washed, dried at 60°C for 48 h, ground, and sieved to 40-60 mesh. Compositional analysis of untreated corncob (NREL/TP-510-42618): cellulose 37.5 ± 1.2%, hemicellulose 32.8 ± 0.9%, lignin 18.2 ± 0.7%, ash 2.5%, extractives 6.8%. Pretreatment was conducted in a 100 mL sealed glass reactor with corncob (5.0 g, dry weight) and DES (50 g, 10:1 DES:biomass w/w) at temperatures of 80-140°C for 2-12 h with magnetic stirring at 400 rpm. After pretreatment, the slurry was cooled, mixed with 50 mL acetone/water (1:1 v/v) to reduce viscosity, and vacuum-filtered through a filter paper (Whatman No.1). The solid residue (cellulose-rich fraction, CRF) was washed thoroughly with deionized water (3 × 100 mL) until neutral pH and dried at 50°C for 24 h. The filtrate was collected, and acetone was removed by rotary evaporation to precipitate dissolved lignin (regenerated lignin, RL). The remaining aqueous phase containing hemicellulose-derived sugars was retained for analysis."
+    },
+    "results": "A series of 15 DESs with different HBA/HBD combinations and molar ratios were screened for corncob pretreatment. The ChCl:LA (1:2) system at 120°C for 6 h gave the best performance: 85.3% lignin removal, 92.7% hemicellulose removal, and 92.1% cellulose retention. The DES viscosity (critical for mass transfer) was 45.2 mPa·s at 25°C for ChCl:LA (1:2), significantly lower than ChCl:Gly (1:2, 178.6 mPa·s) and ChCl:EG (1:2, 156.3 mPa·s), facilitating better biomass penetration. FTIR of pretreated CRF showed near-complete disappearance of lignin characteristic peaks at 1512 cm-1 (aromatic skeletal vibration) and 1245 cm-1 (guaiacyl C-O), and the hemicellulose acetyl C=O peak at 1735 cm-1, confirming efficient delignification and hemicellulose removal. XRD crystallinity index (CrI) increased from 38.5% (untreated) to 62.8% (pretreated CRF), due to removal of amorphous lignin and hemicellulose. SEM images revealed dramatic morphological changes: untreated corncob showed smooth, rigid, highly ordered fiber bundles, while pretreated CRF displayed a loose, porous, and disrupted structure with exposed cellulose microfibrils (diameter 5-15 um).\n\nEnzymatic hydrolysis of ChCl:LA-pretreated CRF gave a 72-h glucose yield of 88.7%, which was 5.2-fold higher than untreated corncob (17.1%). This markedly exceeded the glucose yields from other DES systems: ChCl:Gly (65.3%), ChCl:EG (58.9%), ChCl:urea (42.1%), and ChCl:OA (glucose yield <10% due to excessive cellulose degradation from the strong acidic DES). The regenerated lignin from ChCl:LA pretreatment showed a weight-average molecular weight (Mw) of 3,250 g/mol (GPC, polystyrene standards), polydispersity index of 2.1, and maintained the native beta-O-4 linkage content (as assessed by 2D HSQC NMR: 28.5 per 100 aromatic units), indicating the DES selectively cleaved lignin-carbohydrate complex (LCC) bonds while largely preserving the lignin structure for potential downstream valorization. The ChCl:LA DES was successfully recycled and reused for 4 consecutive pretreatment cycles with only marginal performance loss (glucose yield decreasing from 88.7% to 81.2% after 4 cycles), and the recovered DES showed minimal changes in FTIR spectra, demonstrating excellent reusability.",
+    "conclusion": "ChCl/LA DES is an effective, recyclable green solvent for corncob pretreatment, achieving high lignin removal while preserving lignin structure for downstream valorization."
+  }
+}
