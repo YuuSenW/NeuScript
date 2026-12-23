@@ -2,9 +2,6 @@
 
 **Scientific Writing Hallucination: A Taxonomy, a Benchmark, and a Framework**
 
-Yuxuan Wang, Sha Yang, Yvsha Liu, Jiecheng Ren, and Xiaochu Zhang  
-University of Science and Technology of China · Hefei, China
-
 [Benchmark](#benchmark) · [Quick start](#quick-start) · [Agent documentation](NeuScript-Agent/README.md) · [Results](#results) · [Citation](#citation)
 
 Can a generated manuscript reproduce a statistical estimate accurately and still mislead readers? Consider a finding observed only in a subgroup. A draft that repeats the estimate but extends the conclusion to the full population changes the scientific claim without changing the number.
