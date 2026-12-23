@@ -83,33 +83,3 @@ python main.py
 ```
 
 The agent plans the manuscript, drafts the sections, annotates citations, and renders the draft. By default, `Result/` contains the saved state, LaTeX source, and PDF when compilation succeeds. Rerun the same command to resume an interrupted study. See the [agent guide](NeuScript-Agent/README.md) for retrieval settings, ablations, and troubleshooting.
-
-## Results
-
-The paper compares four systems on 60 source studies, yielding 240 generated manuscripts. The table reproduces the mean overall scores from Table 2, averaged across GPT-5.5 and DeepSeek-V4-Flash. Higher scores indicate greater fidelity under the rubric.
-
-| Domain | VCG | Nature-skill | DeepSeek-V4-Pro | Gemini3.1-Pro |
-| --- | ---: | ---: | ---: | ---: |
-| Neuroscience | **0.945** | 0.856 | 0.754 | 0.757 |
-| Clinical medicine | **0.923** | 0.826 | 0.725 | 0.741 |
-| Materials science | **0.917** | 0.810 | 0.716 | 0.674 |
-| Chemistry | **0.894** | 0.778 | 0.669 | 0.666 |
-
-VCG had the highest mean overall score in each domain. The ranking varied by dimension. In clinical medicine, Nature-skill scored 0.813 on coherence and completeness, compared with 0.807 for VCG.
-
-The numerical and citation checks overlap with the criteria used during drafting. A ceiling score on retained statements does not establish that every relevant result was reported. In a blind review of one neuroscience draft, all five expert comments concerned reporting completeness.
-
-## Citation
-
-If you use the benchmark or agent, please cite the accompanying manuscript.
-
-```bibtex
-@misc{wang_neuscript,
-  title  = {Scientific Writing Hallucination: A Taxonomy, a Benchmark, and a Framework},
-  author = {Wang, Yuxuan and Yang, Sha and Liu, Yvsha and Ren, Jiecheng and Zhang, Xiaochu},
-  note   = {Manuscript},
-  url    = {https://github.com/YuuSenW/NeuScript}
-}
-```
-
-When using individual studies, please also credit the original publications. For repository issues, include the study ID and the relevant error message, omitting credentials and confidential study data.
