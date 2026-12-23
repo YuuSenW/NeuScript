@@ -26,16 +26,14 @@ The paper reports the four scores separately and uses their unweighted mean as a
 
 The [benchmark](Benchmark/) contains 60 study inputs drawn from published papers. Each domain contributes 15 inputs. The identifiers below refer to source studies, not generated manuscripts.
 
-| Domain | Study IDs | Study inputs | Source article records |
-| --- | --- | --- | --- |
-| Neuroscience | p001–p015 | [Raw Input](Benchmark/Neuroscience/Raw%20Input/) | Not included separately |
-| Clinical medicine | p016–p030 | [Raw Input](Benchmark/Clinical%20Medicine/Raw%20Input/) | [Raw Thesis](Benchmark/Clinical%20Medicine/Raw%20Thesis/) |
-| Materials science | p031–p045 | [Raw Input](Benchmark/Materials%20Science/Raw%20Input/) | [Raw Thesis](Benchmark/Materials%20Science/Raw%20Thesis/) |
-| Chemistry | p046–p060 | [Raw Input](Benchmark/Chemistry/Raw%20Input/) | [Raw Thesis](Benchmark/Chemistry/Raw%20Thesis/) |
+| Domain | Study IDs | Study inputs | 
+| --- | --- | --- |
+| Neuroscience | p001–p015 | [Raw Input](Benchmark/Neuroscience/Raw%20Input/) 
+| Clinical medicine | p016–p030 | [Raw Input](Benchmark/Clinical%20Medicine/Raw%20Input/) 
+| Materials science | p031–p045 | [Raw Input](Benchmark/Materials%20Science/Raw%20Input/) 
+| Chemistry | p046–p060 | [Raw Input](Benchmark/Chemistry/Raw%20Input/) 
 
 The agent reads `raw_input` for study details and `paper_config.results_type` for the Results layout. Other fields vary by domain. Keep source article text separate from the writing prompt when evaluating generation from study data. Clinical source records use numeric filenames, so `p016.json` corresponds to `16.json`.
-
-**Known data issue.** The clinical input [p030.json](Benchmark/Clinical%20Medicine/Raw%20Input/p030.json) currently fails strict JSON parsing on line 5. Account for this before processing the full collection.
 
 ### Inspect a study without installing the agent
 
